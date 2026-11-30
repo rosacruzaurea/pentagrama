@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.11.30 · Em revisão
+
+- Seleção LOGON atualizada com “Epifania: uma experiência aqui e agora” (24/11/2026), com imagem local, crédito e link para o original.
+- Mantidas as oito leituras mais recentes da seleção, sem alterações em livros, revistas ou rotas do site.
+
 ## 2026.11.10 · Em revisão
 
 - Links de redes sociais com ícones SVG locais e nomes acessíveis.

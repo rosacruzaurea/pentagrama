@@ -1,8 +1,22 @@
 {
   "reference": "https://web.archive.org/web/20260710194631/https://pentagrama.org.br/blog/",
-  "updated": "2026-11-06",
+  "updated": "2026-11-30",
   "year": "2026",
   "entries": [
+    {
+      "url": "https://logon.media/pt-br/logon_article/epifania-uma-experiencia-aqui-e-agora/",
+      "title": "Epifania: uma experiência aqui e agora",
+      "date": "2026-11-24",
+      "image_url": "https://logon.media/wp-content/uploads/2022/02/IMG_20220207_092635-1.jpg",
+      "source_sha256": "d01dac23906b01dcdba28cdec1475f5031daee2d0d758d7112f8c51d3bf9bbc2",
+      "summary": "Uma reflexão sobre a epifania no cotidiano, o silêncio interior e a possibilidade de reconhecer o divino no encontro com outro ser humano.",
+      "author": "Isabel Lehnen (Germany)",
+      "image": "/assets/logon-2026-60f00b9ac851.jpg",
+      "image_credit": "Marion Pellikaan/Benita Kleiberg",
+      "image_sha256": "60f00b9ac851c4abed76d6bdec2a5be4196a3b111e4b3467ba33f59adc774880",
+      "date_source": "https://logon.media/pt-br/",
+      "collected_at": "2026-11-30"
+    },
     {
       "url": "https://logon.media/pt-br/logon_article/torii-o-portal-para-o-santuario-de-uma-nova-visao/",
       "title": "Torii – o portal para o santuário de uma nova visão",
@@ -98,20 +112,6 @@
       "image": "/assets/logon-2026-ab73bee1b57f.jpg",
       "image_credit": "Brenkee from Pixabay CC0",
       "image_sha256": "ab73bee1b57f55c3bcb997157a611366738282a5815e79b011065b22168cf5d7",
-      "date_source": "https://logon.media/pt-br/",
-      "collected_at": "2026-11-06"
-    },
-    {
-      "url": "https://logon.media/pt-br/logon_article/a-vida-quer-florescer-a-poesia-como-beleza-criativa/",
-      "title": "A vida quer florescer – A poesia como beleza criativa",
-      "date": "2026-08-05",
-      "image_url": "https://logon.media/wp-content/uploads/2025/03/orchids-Bild-von-Carola68-Die-Welt-ist-bunt-auf-Pixabay_HD-1024x682.jpg",
-      "source_sha256": "6128b275abe81780fca45901926b528778dc6f491036c1c78db78f9a71e4157b",
-      "summary": "Uma orquídea que floresce abre uma reflexão sobre a poesia e a beleza criativa da vida.",
-      "author": "Mike Kauschke (Germany)",
-      "image": "/assets/logon-2026-0e8e606a7039.jpg",
-      "image_credit": "orchids-Bild-von-Carola68-Die-Welt-ist-bunt-auf-Pixabay_CC0",
-      "image_sha256": "0e8e606a7039bf2d94c0c1192b2fc830058cf01e6a0025451a82e9b4da830ce5",
       "date_source": "https://logon.media/pt-br/",
       "collected_at": "2026-11-06"
     }
