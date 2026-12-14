@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.14 · Em revisão
+
+- Seleção LOGON atualizada com “A coragem de buscar a verdade” e “As três vidas de Eatalot” (10/12/2026), com imagens locais, créditos e links para os originais.
+- Mantidas as oito leituras mais recentes da seleção; livros, revistas, PDFs e rotas preservados.
+
 ## 2026.11.30 · Em revisão
 
 - Seleção LOGON atualizada com “Epifania: uma experiência aqui e agora” (24/11/2026), com imagem local, crédito e link para o original.
