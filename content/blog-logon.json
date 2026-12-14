@@ -1,8 +1,36 @@
 {
   "reference": "https://web.archive.org/web/20260710194631/https://pentagrama.org.br/blog/",
-  "updated": "2026-11-30",
+  "updated": "2026-12-14",
   "year": "2026",
   "entries": [
+    {
+      "url": "https://logon.media/pt-br/logon_article/a-coragem-de-buscar-a-verdade/",
+      "title": "A coragem de buscar a verdade",
+      "date": "2026-12-10",
+      "image_url": "https://logon.media/wp-content/uploads/2025/04/source-Bild-von-Manfred-Antranias-Zimmer-auf-Pixabay_HD.jpg",
+      "source_sha256": "5f6100ffb41eb917b30fd10fe5cfde245e348c8a405153902abbed51a1e66d20",
+      "summary": "Uma reflexão sobre o chamado interior da verdade e a coragem de se entregar a ele, para além das tentativas de capturá-lo pelo esforço ou pela inércia.",
+      "author": "Olga Rosenkranzová (Czech Republic)",
+      "image": "/assets/logon-2026-575b002813b2.jpg",
+      "image_credit": "source-Bild-von-Manfred-Antranias-Zimmer-auf-Pixabay_CC0",
+      "image_sha256": "575b002813b28bf57e1f1db5232baede091f9e9a44597e47c9e10982c7df294d",
+      "date_source": "https://logon.media/pt-br/logon_article/a-coragem-de-buscar-a-verdade/",
+      "collected_at": "2026-12-14"
+    },
+    {
+      "url": "https://logon.media/pt-br/logon_article/as-tres-vidas-de-eatalot/",
+      "title": "As três vidas de Eatalot",
+      "date": "2026-12-10",
+      "image_url": "https://logon.media/wp-content/uploads/2026/11/ip7aue_osqi.jpg",
+      "source_sha256": "61b21b9597f3263e3c8709b53d6951eea9014af305e42b5759e7f34bdfdb1e25",
+      "summary": "A metamorfose da lagarta em borboleta como imagem da transformação interior, em diálogo com Eckartshausen, as fases da alquimia e os templos de iniciação.",
+      "author": "Sylvain Gillier-Imbs (France)",
+      "image": "/assets/logon-2026-2bcd72e37ed5.jpg",
+      "image_credit": "Haberdoedas on Unsplash CC0",
+      "image_sha256": "2bcd72e37ed5e9e2e6a8a4fa6cfcf2fa4c1732727679b8a9584a97f289386ea6",
+      "date_source": "https://logon.media/pt-br/logon_article/as-tres-vidas-de-eatalot/",
+      "collected_at": "2026-12-14"
+    },
     {
       "url": "https://logon.media/pt-br/logon_article/epifania-uma-experiencia-aqui-e-agora/",
       "title": "Epifania: uma experiência aqui e agora",
@@ -84,34 +112,6 @@
       "image": "/assets/logon-2026-1fbbc4889967.jpg",
       "image_credit": "Winnie Geurtsen / Peter Randall",
       "image_sha256": "1fbbc48899679eea143db0b43d51508dc141035f177ffff90d45eba76a6ba21d",
-      "date_source": "https://logon.media/pt-br/",
-      "collected_at": "2026-11-06"
-    },
-    {
-      "url": "https://logon.media/pt-br/logon_article/se-eu-pudesse-silenciar-o-tempo/",
-      "title": "Se eu pudesse silenciar o tempo",
-      "date": "2026-09-11",
-      "image_url": "https://logon.media/wp-content/uploads/2026/09/mystraysoul-caucasus-5299607-150x150.jpg",
-      "source_sha256": "1fc3ec8abf71a50b1bcff2989515001adc09d166cf1d8e2a5a046e065b089299",
-      "summary": "Um poema sobre o tempo, o movimento das horas e o desejo de silêncio.",
-      "author": "Group of LOGON authors (Brazil)",
-      "image": "/assets/logon-2026-4357b50f29b4.jpg",
-      "image_credit": "by mystraysoul from Pixabay CC0",
-      "image_sha256": "4357b50f29b40783a96929948e4e63cbdfa70d81ae20a7a97302f36a6ed21421",
-      "date_source": "https://logon.media/pt-br/",
-      "collected_at": "2026-11-06"
-    },
-    {
-      "url": "https://logon.media/pt-br/logon_article/nao-quero-falar-sobre-a-natureza/",
-      "title": "Não quero falar sobre a natureza",
-      "date": "2026-08-25",
-      "image_url": "https://logon.media/wp-content/uploads/2026/08/brenkee-happy-holidays-1281245-150x150.jpg",
-      "source_sha256": "4deec73f21deecb6705fff4673120c3c89a1f0d7dc656a507e472b8ff0886a43",
-      "summary": "Poesia sobre a natureza, a ilusão e o despertar.",
-      "author": "Group of LOGON authors (Brazil)",
-      "image": "/assets/logon-2026-ab73bee1b57f.jpg",
-      "image_credit": "Brenkee from Pixabay CC0",
-      "image_sha256": "ab73bee1b57f55c3bcb997157a611366738282a5815e79b011065b22168cf5d7",
       "date_source": "https://logon.media/pt-br/",
       "collected_at": "2026-11-06"
     }
