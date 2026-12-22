@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.22 · Inventário de livros para EPUB · Em revisão
+
+- Atualizada a análise de faltantes com 69 livros/tomos, amostras, 6 PDFs em imagem sem texto e 9 com OCR.
+- Separadas integralidade, representação, capa, edições alternativas e 3 fontes com cópia restrita; CSV para planejamento.
+- Acrescentada análise dos 53 PDFs com texto extraído, 14 parciais, com indicadores e exemplos de problemas de cópia.
+- Página de faltantes substituída pela versão atual, sem cópia histórica separada; revistas identificadas como não reauditadas nesta etapa.
+- Nenhuma alteração em conteúdo publicado, arquivos de livros, URLs ou automações.
+
 ## 2026.12.14 · Em revisão
 
 - Seleção LOGON atualizada com “A coragem de buscar a verdade” e “As três vidas de Eatalot” (10/12/2026), com imagens locais, créditos e links para os originais.

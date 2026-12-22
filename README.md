@@ -4,7 +4,7 @@ Site estático de livros, revistas e leituras LOGON.
 
 - Produção: https://pentagrama.org.br/
 - Staging: https://rosacruzaurea.github.io/pentagrama-staging/
-- [Contexto técnico](ESTADO.md) · [Changelog](CHANGELOG.md) · [Pendências do acervo](docs/FALTANTES.md) · [SEO e indexação](docs/SEO.md)
+- [Contexto técnico](ESTADO.md) · [Changelog](CHANGELOG.md) · [Pendências do acervo](docs/FALTANTES.md) · [Planejamento EPUB](docs/ACERVO-EPUB.md) · [SEO e indexação](docs/SEO.md)
 
 ## Desenvolvimento
 
