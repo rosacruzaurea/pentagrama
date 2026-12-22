@@ -22,3 +22,9 @@ Mudanças por versão: [CHANGELOG.md](CHANGELOG.md). Evidências transitórias f
 Autoria Book derivada do catálogo em `tools/seo.py`; critérios e relação completa em [REVISAO-AUTORIA](docs/REVISAO-AUTORIA.md). 62 registros elegíveis, oito preservados sem autor estruturado. Sem alterações de rotas, PDFs ou conteúdo visível.
 
 Complemento de interface no mesmo candidato: ícones SVG locais nas redes sociais, com aria-label/title e destinos preservados. Sem novas dependências ou páginas.
+
+## Inventário editorial para EPUB
+
+Conferência de 22/12/2026: [pendências](docs/FALTANTES.md), [método/inventário](docs/ACERVO-EPUB.md) e [CSV](docs/ACERVO-EPUB.csv). Distingue faltantes, amostras, imagem sem texto, imagem com OCR, edição/capa e fontes com restrição. Apenas documentação de planejamento; PDFs, EPUBs, catálogo, rotas e produção preservados. Conversão e publicação exigem etapas próprias.
+
+Análise complementar: [qualidade de texto/extração](docs/QUALIDADE-TEXTO.md). O arquivo `content/missing-publications.json` permanece como registro histórico de disponibilidade, não como controle atual de preparação EPUB.
