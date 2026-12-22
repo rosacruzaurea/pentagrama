@@ -2,7 +2,7 @@
 
 Atualização:** 22/12/2026**. Base do catálogo: commit `0b1d2b4596a19746cba9eee346e81a74a871362a`. Escopo:** 70 fichas da seção Livros = 69 livros/tomos + Agenda 2016**. Agenda excluída das contagens editoriais. Não é inventário completo dos lançamentos da editora.
 
-Esta revisão substitui a lista anterior para **livros**, preservada [integralmente no histórico](historico/FALTANTES-2026-11-07.md). Revistas/avisos abaixo conservam a data original. Nenhum PDF, EPUB, vínculo, página ou publicação foi alterado.
+Esta revisão substitui a lista anterior para **livros**. Revistas/avisos abaixo conservam a data original. Nenhum PDF, EPUB, vínculo, página ou publicação foi alterado.
 
 ## Resumo e dimensões independentes
 
