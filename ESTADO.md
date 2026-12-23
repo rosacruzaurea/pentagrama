@@ -19,6 +19,8 @@ Mudanças por versão: [CHANGELOG.md](CHANGELOG.md). Evidências transitórias f
 
 ## Acesso ao Lectio
 
+A página inicial inclui o JPG original `site/assets/lectio-banner.jpg` abaixo da Fênix, em link nativo para `/lectio/`. Mantém a proporção 1280 × 606 sem corte, com dimensões declaradas, descrição alternativa, chamada textual legível e foco por teclado. CSS restrito à classe do banner; não depende de JavaScript.
+
 `tools/lectio.py` gera `/lectio/` para o destino fixo `https://lectio.apppentagramapublicacoes.workers.dev/`. Redirecionamento HTML via meta refresh, não HTTP 301/302, com link manual sem JavaScript e sem envio de referrer, parâmetros ou fragmentos. Nenhum ajuste de DNS, domínio, app externo ou navegação principal. Página intermediária sem indexação e fora dos sitemaps; destino externo indicado como canonical. Mudança sujeita ao fluxo de PR/revisão antes da produção.
 
 ## Candidato SEO
