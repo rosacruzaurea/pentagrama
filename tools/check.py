@@ -6,6 +6,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from site_config import BASE, NOINDEX
 from content_search import ENGINE_ID, SEARCH_ROUTES, content_security_policy
+from lectio import render as render_lectio
 from seo import ORIGIN, NS, absolute, pdf_paths
 from xml.etree import ElementTree as ET
 from urllib.parse import unquote,urlsplit
@@ -35,7 +36,7 @@ class Check(HTMLParser):
             if attrs.get('content')!=content_security_policy(bool(ENGINE_ID) and route in SEARCH_ROUTES):errors.append(f'{self.path}: unexpected CSP')
         if tag=='input' and attrs.get('type')=='search' and attrs.get('name')=='q' and attrs.get('maxlength')!='300':errors.append(f'{self.path}: search input must limit length to 300')
         if tag=='meta' and attrs.get('name')=='robots':
-            expected='noindex,follow' if NOINDEX or self.path in {'404.html','buscar/index.html'} else 'index,follow'
+            expected='noindex,follow' if NOINDEX or self.path in {'404.html','buscar/index.html','lectio/index.html'} else 'index,follow'
             if attrs.get('content')!=expected:errors.append(f'{self.path}: wrong indexing policy')
         if tag in {'iframe','object','embed','base'}:errors.append(f'{self.path}: forbidden {tag}')
         if tag=='script' and not (attrs.get('src')==BASE+'/assets/app.js' or (self.path in {'buscar/index.html','livros/index.html','revistas/index.html'} and attrs.get('src')==BASE+'/assets/content-search.js') or (attrs.get('type')=='application/ld+json' and not attrs.get('src'))):errors.append(f'{self.path}: unexpected script')
@@ -60,12 +61,14 @@ if (SITE/'sobre-o-acervo'/'index.html').exists():errors.append('Retired reconstr
 expected_robots='User-agent: *\n'+('Disallow: /\n' if NOINDEX else 'Allow: /\nSitemap: '+ORIGIN+'/sitemap.xml\n')
 if (SITE/'robots.txt').read_text()!=expected_robots:errors.append('robots.txt does not match indexing policy')
 
-expected_routes={'index.html','404.html','blog/index.html','livros/index.html','revistas/index.html','buscar/index.html','contato/index.html'}
+expected_routes={'index.html','404.html','blog/index.html','livros/index.html','revistas/index.html','buscar/index.html','contato/index.html','lectio/index.html'}
 for e in content['entries']:
     for route in [e['path'],*e.get('aliases',[])]:expected_routes.add(route.strip('/')+'/index.html')
 if (SITE/'demo-busca').exists():errors.append('Demo directory must not be present in ordinary/production artifacts')
 actual_routes={str(p.relative_to(SITE)) for p in SITE.rglob('*.html')}
 if actual_routes != expected_routes:errors.append({'unexpected_routes':sorted(actual_routes-expected_routes),'missing_routes':sorted(expected_routes-actual_routes)})
+lectio_page=SITE/'lectio/index.html'
+if lectio_page.is_file() and lectio_page.read_text()!=render_lectio(BASE):errors.append('/lectio/: redirect, fallback or security metadata does not match the fixed destination contract')
 
 # Verify canonical pages, duplicate aliases and discovery of every linked PDF.
 canonical_routes={'/','/blog/','/livros/','/revistas/','/contato/'}
