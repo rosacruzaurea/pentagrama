@@ -7,6 +7,7 @@ from site_config import BASE, NOINDEX
 from icons import social_link
 from content_search import ENGINE_ID, SEARCH_ROUTES, content_security_policy
 from blog import render_blog
+from lectio import render as render_lectio
 from seo import metadata as seo_metadata, write_sitemaps, google_search, ORIGIN
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -139,6 +140,9 @@ for e in ENTRIES:
 (SITE/'sobre-o-acervo'/'index.html').unlink(missing_ok=True)
 write('/contato/','Contato',f'<article class="reading about"><h1>Contato</h1><div class="prose"><p>Pentagrama Publicações</p><p><a href="mailto:livros@pentagrama.org.br">livros@pentagrama.org.br</a></p><p>{social_link('https://www.facebook.com/pentagramapublicacoes/','facebook','Facebook')} {social_link('https://www.instagram.com/pentagramapublicacoes/','instagram','Instagram')}</p><p>Entre em contato pelo e-mail acima.</p></div></article>','contato')
 write('404.html','Página não encontrada',f'<section class="reading about"><p class="eyebrow">PENTAGRAMA</p><h1>Esta página não está no acervo.</h1><p>O endereço pode ter mudado. Encontre a publicação pela busca ou volte ao início.</p><a class="button" href="{BASE}/buscar/">Buscar no acervo</a> <a href="{BASE}/">Voltar ao início</a></section>')
+# External redirect is not a canonical Pentagrama content page or sitemap entry.
+(SITE/'lectio').mkdir(exist_ok=True)
+(SITE/'lectio/index.html').write_text(render_lectio(BASE))
 (SITE/'.nojekyll').write_text('')
 (SITE/'robots.txt').write_text('User-agent: *\n' + ('Disallow: /\n' if NOINDEX else 'Allow: /\nSitemap: '+ORIGIN+'/sitemap.xml\n'))
 write_sitemaps(SITE,CANONICAL_ROUTES,ENTRIES)

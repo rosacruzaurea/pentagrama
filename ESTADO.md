@@ -17,6 +17,10 @@
 
 Mudanças por versão: [CHANGELOG.md](CHANGELOG.md). Evidências transitórias ficam fora da árvore versionada; não registrar conversas, nomes de solicitantes ou histórico de execução aqui.
 
+## Acesso ao Lectio
+
+`tools/lectio.py` gera `/lectio/` para o destino fixo `https://lectio.apppentagramapublicacoes.workers.dev/`. Redirecionamento HTML via meta refresh, não HTTP 301/302, com link manual sem JavaScript e sem envio de referrer, parâmetros ou fragmentos. Nenhum ajuste de DNS, domínio, app externo ou navegação principal. Página intermediária sem indexação e fora dos sitemaps; destino externo indicado como canonical. Mudança sujeita ao fluxo de PR/revisão antes da produção.
+
 ## Candidato SEO
 
 Autoria Book derivada do catálogo em `tools/seo.py`; critérios e relação completa em [REVISAO-AUTORIA](docs/REVISAO-AUTORIA.md). 62 registros elegíveis, oito preservados sem autor estruturado. Sem alterações de rotas, PDFs ou conteúdo visível.

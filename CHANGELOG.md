@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.23 · Acesso ao Lectio · Em revisão
+
+- Nova rota `/lectio/`, com redirecionamento HTML imediato para `https://lectio.apppentagramapublicacoes.workers.dev/` e link manual na mesma aba, sem JavaScript.
+- Destino fixo; parâmetros e fragmentos recebidos não são encaminhados. Sem alteração de DNS ou criação de subdomínio.
+- Página intermediária com `noindex,follow`, canonical externo e fora do sitemap; rotas existentes, livros e revistas preservados.
+
 ## 2026.12.22 · Inventário de livros para EPUB · Em revisão
 
 - Atualizada a análise de faltantes com 69 livros/tomos, amostras, 6 PDFs em imagem sem texto e 9 com OCR.
