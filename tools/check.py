@@ -72,6 +72,7 @@ if lectio_page.is_file() and lectio_page.read_text()!=render_lectio(BASE):errors
 
 # The home banner is a native link, valid with JavaScript disabled and subpaths.
 home_source=(SITE/'index.html').read_text()
+if home_source.count('<div class="lectio-banner">')!=1:errors.append('Home: Lectio banner must span full width without the content wrap')
 if 'Acessar a biblioteca digital Lectio →' in home_source:errors.append('Home: removed Lectio caption must not return')
 if home_source.count(f'<a class="lectio-banner-link" href="{BASE}/lectio/">')!=1:errors.append('Home: missing or incorrect Lectio banner link')
 if home_source.count(f'<img src="{BASE}/assets/lectio-banner.jpg" width="1280" height="606"')!=1:errors.append('Home: missing original Lectio banner dimensions/source')
