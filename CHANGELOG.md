@@ -3,7 +3,7 @@
 ## 2026.12.23 · Banner Lectio · Em revisão
 
 - Imagem original do Lectio na página inicial, logo abaixo da Fênix, inteira e clicável para `/lectio/`.
-- Link nativo na mesma aba, texto de acesso legível no celular, descrição alternativa e foco por teclado.
+- Link nativo na mesma aba, descrição alternativa e foco por teclado; sem frase adicional abaixo da imagem.
 - Sem novas páginas, alterações de DNS, livros, revistas ou sitemaps; novo asset `/assets/lectio-banner.jpg`.
 
 ## 2026.12.23 · Acesso ao Lectio · Em revisão
