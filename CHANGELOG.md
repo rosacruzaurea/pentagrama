@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.29 · Reveille Rev3 para revisão
+
+- PDF e EPUB da prova Rev3 recebida, sem incorporar a proposta textual J1. Aviso de revisão pendente na ficha.
+- URL do PDF e páginas preservados; novo download EPUB. [Escopo, hashes e limites](docs/REVEILLE-REV3.md). Sem produção.
+
 ## 2026.12.29 · Cadastro completo do acervo · Em revisão
 
 - Ampliado o CSV existente para 72 registros: 69 do catálogo e 3 externos, com 60 campos de autoria, exemplares, formatos, extração e revisão. Dados públicos históricos preservados.

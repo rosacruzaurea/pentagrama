@@ -48,3 +48,7 @@ Análise complementar: [qualidade de texto/extração](docs/QUALIDADE-TEXTO.md).
 ## Candidato: reconstruções integrais
 
 PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O mistério da vida e da morte, O mistério das bem-aventuranças, Dei gloria intacta, Gnosis II e Gnosis IV, com atualização do controle existente do acervo. [Escopo, limites e hashes](docs/PDF-RECONSTRUCOES.md). Somente PDFs/documentação, sem alteração de URLs ou HTML; revisão em staging, sem produção antes de merge autorizado.
+
+## Reveille Rev3
+
+[Prova recebida e limites](docs/REVEILLE-REV3.md): PDF e EPUB incorporados ao candidato para revisão; publicação em staging conferida no recibo de cada entrega. Sem homologação histórica ou merge.

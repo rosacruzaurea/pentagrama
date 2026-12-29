@@ -29,7 +29,7 @@ O controle principal é [ACERVO-EPUB.csv](ACERVO-EPUB.csv): uma linha por obra/t
 1. Identificar obra, volume, edição, fonte e hash; preservar a versão anterior. Conciliar os manifestos de arquivos, sem duplicar a obra por formato ou revisão.
 2. Atualizar esta mesma linha do CSV. Preencher somente o que foi observado; deixar desconhecidos explícitos. Manter o inventário público datado até uma nova conferência do arquivo servido.
 3. Preservar os campos de decisão humana: `original_editorial_editavel_status`, `parecer_qualidade_editorial`, `revisao_humana_status`, `pendencia_editorial_manual` e `evidencia_editorial_manual`. Troca de exemplar exige reavaliar a aplicabilidade da decisão anterior; não transferir aprovação entre hashes.
-4. Conferir contagens, integridade dos arquivos, formatos, links e limites de revisão. Atualizar as vistas internas de consulta a partir deste controle; caminhos privados ficam fora do repositório.
+4. Vincular testes e estado de publicação ao hash exato de cada formato; uma atualização do cadastro não deve apagar uma verificação registrada nem transferi-la para outra versão. Conferir contagens, integridade dos arquivos, formatos, links e limites de revisão. Atualizar as vistas internas de consulta a partir deste controle; caminhos privados ficam fora do repositório.
 5. Executar `python3 tools/check_acervo.py` e revisar o diff. Não publicar informações privadas ou fórmulas embutidas em células.
 6. Para uma nova entrega validada, atualizar o PR e o staging autorizados; conferir os bytes servidos e só então registrar o resultado. Produção continua dependendo de autorização específica.
 
