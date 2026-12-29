@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.29 · Não há espaço vazio: EPUB integral
+
+- EPUB refluível da fonte cotejada, com duas notas, sumário navegável e provas de leitura verificadas.
+- PDF textual e DOCX anteriores preservados; fonte EPUB arquivada. Mesmo PDF, novo EPUB e aviso de revisão pendente na ficha.
+- [Escopo, hashes e limites](docs/NAO-HA-ESPACO-VAZIO-FORMATOS.md). Cadastro atualizado; sem produção.
+
 ## 2026.12.29 · Shamballa: EPUB integral e PDF v2
 
 - EPUB refluível, sumário navegável e seis notas com retorno; provas de leitura e texto verificadas.

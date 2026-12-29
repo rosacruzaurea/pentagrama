@@ -56,3 +56,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## Shamballa: formatos para revisão
 
 [PDF v2 e EPUB integral](docs/SHAMBALLA-FORMATOS.md), com errata rastreável de um acento, navegação e provas de leitura verificadas. A revisão de formatos amplia o lote inicial dos sete PDFs; mantém as URLs existentes e acrescenta o EPUB. Controle de publicação no CSV, aceite editorial e produção separados.
+
+## Não há espaço vazio: formatos para revisão
+
+[EPUB integral](docs/NAO-HA-ESPACO-VAZIO-FORMATOS.md) derivado da fonte cotejada, sem mudar PDF/DOCX. Navegação, notas e leitura em três tamanhos verificadas. Cadastro e aviso editorial atualizados; PR/staging não equivalem a aceite editorial ou produção.
