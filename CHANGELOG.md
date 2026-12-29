@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.29 · Metadados dos PDFs · Em revisão
+
+- Corrigidos títulos de 29 PDFs e coautoria de A veste-de-luz do novo homem; 1.775 páginas e diagramação preservadas.
+- Nove arquivos protegidos permanecem pendentes, incluindo Gnosis original egípcia II/IV.
+- Sem alterações de URLs, HTML, catálogo ou sitemaps. [Detalhes e hashes](docs/PDF-METADADOS.md).
+
 ## 2026.12.23 · Banner Lectio · Em revisão
 
 - Imagem original do Lectio na página inicial, logo abaixo da Fênix, com a mesma largura total da página, inteira e clicável para `/lectio/`.

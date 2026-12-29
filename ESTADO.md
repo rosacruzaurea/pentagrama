@@ -34,3 +34,7 @@ Complemento de interface no mesmo candidato: ícones SVG locais nas redes sociai
 Conferência de 22/12/2026: [pendências](docs/FALTANTES.md), [método/inventário](docs/ACERVO-EPUB.md) e [CSV](docs/ACERVO-EPUB.csv). Distingue faltantes, amostras, imagem sem texto, imagem com OCR, edição/capa e fontes com restrição. Apenas documentação de planejamento; PDFs, EPUBs, catálogo, rotas e produção preservados. Conversão e publicação exigem etapas próprias.
 
 Análise complementar: [qualidade de texto/extração](docs/QUALIDADE-TEXTO.md). O arquivo `content/missing-publications.json` permanece como registro histórico de disponibilidade, não como controle atual de preparação EPUB.
+
+## Candidato: metadados de PDFs
+
+29 PDFs com títulos corrigidos, sem alterar URLs, páginas ou diagramação. Nove protegidos permanecem intactos. [Escopo, verificação, hashes e pendências](docs/PDF-METADADOS.md). Revisão por PR e staging; produção depende de merge autorizado.
