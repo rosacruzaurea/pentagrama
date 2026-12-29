@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.29 · Sexta prova integral · Em revisão
+
+- Acrescentado Gnosis II,354folhas, edição1986, ao candidato do PR13. Título histórico preservado; metadados com o título atual.
+- Texto selecionável,44marcadores/269links, capas e ilustração preservadas; DOCX/fonte editável entregues, regeneração354/354verificada. Revisão humana pendente.
+- Registrados15números pares ausentes na fonte e divergências históricas do índice, sem inventar conteúdo ou alterar silenciosamente a edição.
+- Controle existente atualizado; auditoria histórica de produção preservada. Sem URLs/HTML/catálogo/sitemaps/scripts/dependências alterados; sem merge.
+
 ## 2026.12.29 · Quinta prova integral · Em revisão
 
 - Acrescentado Dei gloria intacta,239 folhas, edição2003, ao candidato do PR13.
