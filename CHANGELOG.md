@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.29 · Quinta prova integral · Em revisão
+
+- Acrescentado Dei gloria intacta,239 folhas, edição2003, ao candidato do PR13.
+- Texto selecionável,20destinos de sumário, capas e ornamentos históricos preservados. Fonte editável regenerada e comparada; revisão humana pendente.
+- Fonte nativa digital, sem OCR. PDF de2,1MB; aumento frente ao original devido à recomposição, sem promessa de redução de tamanho.
+- Controle existente atualizado; retrato histórico de produção preservado. Sem URLs/HTML/catálogo/sitemaps/scripts/dependências alterados; sem merge.
+
 ## 2026.12.29 · Quarta prova integral · Em revisão
 
 - Acrescentado O mistério das bem-aventuranças,104 folhas, edição2007, ao candidato do PR13.
