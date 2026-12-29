@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.29 · Quarta prova integral · Em revisão
+
+- Acrescentado O mistério das bem-aventuranças,104 folhas, edição2007, ao candidato do PR13.
+- PDF com texto selecionável,15 destinos de sumário, capas e logotipo preservados; pacote editável regenerado e conferido. Revisão humana pendente.
+- Atualizados os campos internos do controle existente; auditoria histórica de produção preservada.
+- Sem mudança de URLs, HTML, catálogo, sitemaps, scripts ou dependências; sem merge.
+
 ## 2026.12.29 · Terceira prova integral · Em revisão
 
 - Acrescentado O mistério da vida e da morte, 96 folhas, edição de 2006, ao mesmo candidato do PR13.

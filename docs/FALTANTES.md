@@ -138,14 +138,15 @@ A extração integral encontrou hifens de fim de linha em 50 desses PDFs, caract
 
 ## Estado interno atualizado em 29/12/2026
 
-As três provas verificadas de Shamballa, Não há espaço vazio e O mistério da vida e da morte integram o candidato do PR13 para revisão em staging. [Escopo e verificações](PDF-RECONSTRUCOES.md). A auditoria de produção abaixo continua datada; ainda não houve merge.
+As quatro provas verificadas de Shamballa, Não há espaço vazio, O mistério da vida e da morte e O mistério das bem-aventuranças integram o candidato do PR13 para revisão em staging. [Escopo e verificações](PDF-RECONSTRUCOES.md). A auditoria de produção abaixo continua datada; ainda não houve merge.
 
 Este controle continua sendo a referência de faltantes e parciais. Os campos públicos acima e no CSV conservam a data da auditoria: receber, recompor ou entregar uma prova internamente não significa substituir o arquivo público. Os novos campos `data_estado_interno`, `estado_interno` e `proxima_acao_interna` do mesmo CSV distinguem essas dimensões.
 
 - **L028, A Fraternidade de Shamballa:** prova integral recomposta de 98 folhas, com DOCX cotejado e fonte editável, entregue para revisão. Referências e páginas recompostas inspecionadas; pacote regenerado e comparado. Falta aceite editorial humano. Não publicada em produção. Autoria visualmente conferida: J. van Rijckenborgh e Catharose de Petri.
 - **L039, Não há espaço vazio:** prova integral recomposta de 82 folhas, com DOCX cotejado e fonte editável, entregue para revisão. Referências e páginas recompostas inspecionadas; pacote regenerado e comparado. Falta aceite editorial humano. Não publicada em produção.
 - **L036, O mistério da vida e da morte:** prova integral recomposta de 96 folhas da terceira edição revista de 2006; PDF, DOCX cotejado e fonte editável entregues. Cotejo por folha e regeneração do pacote verificados. Revisão editorial humana pendente; sem publicação em produção.
-- **L032, O mistério das bem-aventuranças; L037, Dei gloria intacta; L023 e L024, Gnosis original egípcia II e IV:** fila autorizada de reconstrução integral, sem novos pilotos. Fontes preservadas; revisões e entregas ainda pendentes.
+- **L032, O mistério das bem-aventuranças:** prova integral recomposta de104 folhas da terceira edição revista e corrigida de2007; PDF, DOCX cotejado e fonte editável entregues. Cotejo por folha e regeneração do pacote verificados. Revisão editorial humana pendente; sem publicação em produção.
+- **L037, Dei gloria intacta; L023 e L024, Gnosis original egípcia II e IV:** fila autorizada de reconstrução integral, sem novos pilotos. Fontes preservadas; revisões e entregas ainda pendentes.
 - **L015, Reveille:** prova Rev3 recebida, PDF de 94 folhas, DOCX e EPUB preservados; proposta posterior de correções em DOCX, sem PDF correspondente. Comparação integral com a edição histórica ainda pendente. Não confundir a amostra pública, a prova Rev3 e a proposta de texto corrigido.
 - **Ausências, parciais e bloqueios:** nenhum novo exemplar dos cinco livros sem download foi recuperado nesta etapa. Os três bloqueios de cópia continuam pendentes. Reconstruir sete livros já integrais não resolve as amostras restantes.
 
