@@ -1,15 +1,15 @@
 # Pentagrama: pendências do acervo de livros
 
-Atualização:** 22/12/2026**. Base do catálogo: commit `0b1d2b4596a19746cba9eee346e81a74a871362a`. Escopo:** 70 fichas da seção Livros = 69 livros/tomos + Agenda 2016**. Agenda excluída das contagens editoriais. Não é inventário completo dos lançamentos da editora.
+**Atualização editorial: 29/12/2026. Auditoria dos downloads: 22/12/2026.** Base do catálogo: commit `0b1d2b4596a19746cba9eee346e81a74a871362a`. Escopo:** 70 fichas da seção Livros = 69 livros/tomos + Agenda 2016**. Agenda excluída das contagens editoriais. Não é inventário completo dos lançamentos da editora.
 
-Esta revisão substitui a lista anterior para **livros**. Revistas/avisos abaixo conservam a data original. Nenhum PDF, EPUB, vínculo, página ou publicação foi alterado.
+Esta revisão substitui a lista anterior para **livros**. Revistas/avisos abaixo conservam a data original. Esta atualização documental não altera PDFs, EPUBs, vínculos ou páginas. O lote separado de 29 correções de metadados está descrito em [PDF-METADADOS](PDF-METADADOS.md).
 
 ## Resumo e dimensões independentes
 
 - **Disponibilidade:** 5 livros sem download; 62 com PDF; 2 com EPUB.
 - **Integralidade dos 62 PDFs publicados:** 40 integrais por conferência estrutural (um deles com duplicação); 1 miolo integral sem capa; 21 amostras/parciais.
 - **Representação dos 62 PDFs:** 6 em imagem sem texto; 9 em imagem com camada textual/OCR; 44 com texto extraível sem predomínio de imagem; 3 com cópia restrita, sem extração textual nesta rodada.
-- **Recuperação interna:** 2 das 21 amostras têm candidato integral já localizado; 19 ainda precisam de exemplar integral nas fontes examinadas. Uma terceira alternativa interna é edição diferente de um livro já integral no site.
+- **Recuperação interna:** 2 das 21 amostras têm candidato integral já localizado; 19 ainda não têm edição integral homologada nas fontes examinadas; entre eles, Reveille tem uma prova recebida posteriormente, conforme o estado interno abaixo. Uma terceira alternativa interna é edição diferente de um livro já integral no site.
 
 As categorias se cruzam: os 6 PDFs sem texto são também amostras; dos 9 com OCR, 8 são integrais estruturais (um com duplicação) e 1 é amostra. Não somar essas listas como faltantes distintos. Integralidade não garante OCR correto nem EPUB pronto.
 
@@ -97,7 +97,7 @@ A relação abaixo considera o **arquivo que o público recebe**, não uma cópi
 | A Confessio da Fraternidade da Rosacruz |15 folhas, amostra |100 folhas, edição digital 2017 |Integral estrutural localizado; exige cotejo/aceite antes de substituir/publicar |
 | O evangelho dos doze santos |36 folhas, amostra 2012 |203 folhas, edição digital 2016 |Integral estrutural localizado; exige cotejo/aceite antes de substituir/publicar |
 
-Os candidatos internos foram reconferidos por hash. Localização não significa autorização de publicação; arquivos e caminhos privados não são incluídos no repositório. As outras 19 amostras continuam sem candidato integral confirmado nas fontes examinadas.
+Os candidatos internos foram reconferidos por hash. Localização não significa autorização de publicação; arquivos e caminhos privados não são incluídos no repositório. As outras 19 amostras continuam sem edição integral homologada. Reveille passou a ter uma prova interna de 94 folhas, sem homologação integral contra a edição histórica; isso não altera o download público.
 
 ## 5. Pendências de edição, capa e reutilização
 
@@ -135,6 +135,20 @@ Não são livros faltantes. Validar conteúdo, edição, sumário, metadados, na
 A extração integral encontrou hifens de fim de linha em 50 desses PDFs, caracteres de controle em 2, uso privado em 14 e ligaturas em 13. As categorias se cruzam; hifenização e ligaturas não são erros por si. A conferência visual confirmou exemplos de letras perdidas, símbolos não portáveis e rodapé entrando no texto corrido.
 
 [Análise, exemplos e limites](QUALIDADE-TEXTO.md). O [CSV](ACERVO-EPUB.csv) agora inclui indicadores por livro e próximas ações. Sem teste de copiar/colar em todos os aplicativos e sem certificação editorial palavra a palavra; nenhum PDF foi modificado.
+
+## Estado interno atualizado em 29/12/2026
+
+As duas provas verificadas de Shamballa e Não há espaço vazio integram o candidato do PR13 para revisão em staging. [Escopo e verificações](PDF-RECONSTRUCOES.md). A auditoria de produção abaixo continua datada; ainda não houve merge.
+
+Este controle continua sendo a referência de faltantes e parciais. Os campos públicos acima e no CSV conservam a data da auditoria: receber, recompor ou entregar uma prova internamente não significa substituir o arquivo público. Os novos campos `data_estado_interno`, `estado_interno` e `proxima_acao_interna` do mesmo CSV distinguem essas dimensões.
+
+- **L028, A Fraternidade de Shamballa:** prova integral recomposta de 98 folhas, com DOCX cotejado e fonte editável, entregue para revisão. Referências e páginas recompostas inspecionadas; pacote regenerado e comparado. Falta aceite editorial humano. Não publicada em produção. Autoria visualmente conferida: J. van Rijckenborgh e Catharose de Petri.
+- **L039, Não há espaço vazio:** prova integral recomposta de 82 folhas, com DOCX cotejado e fonte editável, entregue para revisão. Referências e páginas recompostas inspecionadas; pacote regenerado e comparado. Falta aceite editorial humano. Não publicada em produção.
+- **L036, O mistério da vida e da morte; L032, O mistério das bem-aventuranças; L037, Dei gloria intacta; L023 e L024, Gnosis original egípcia II e IV:** fila autorizada de reconstrução integral, sem novos pilotos. Fontes preservadas; revisões e entregas ainda pendentes. A fonte de L036 nesta fila é a edição pública de 2006, não a alternativa de 2017.
+- **L015, Reveille:** prova Rev3 recebida, PDF de 94 folhas, DOCX e EPUB preservados; proposta posterior de correções em DOCX, sem PDF correspondente. Comparação integral com a edição histórica ainda pendente. Não confundir a amostra pública, a prova Rev3 e a proposta de texto corrigido.
+- **Ausências, parciais e bloqueios:** nenhum novo exemplar dos cinco livros sem download foi recuperado nesta etapa. Os três bloqueios de cópia continuam pendentes. Reconstruir sete livros já integrais não resolve as amostras restantes.
+
+**Manutenção:** a cada entrada ou entrega, reconciliar por ID de obra, edição e hash; atualizar este documento e os campos internos do CSV, mantendo a evidência e a data dos downloads públicos. O acervo interno guarda os caminhos e versões; caminhos privados, transcrições e documentos internos não entram no repositório. Só encerrar uma pendência de publicação após autorização e verificação do arquivo efetivamente servido. Revistas não foram reauditadas nesta atualização.
 
 ## 10. Pendências históricas de revistas e avisos
 
@@ -174,4 +188,4 @@ O conteúdo identificado era somente “Temporariamente indisponível”. Preser
 
 ## Limites
 
-Conferência técnica e reconciliação de exemplares; não leitura editorial palavra a palavra de todos os livros. Catálogo, downloads, integralidade, edição, representação gráfica e direito de publicação são campos distintos. Não afirma cobertura de lançamentos ainda fora do site. OCR/conversão/publicação são etapas futuras, não executadas nesta atualização. Sem URLs novas, alteradas ou removidas no site.
+Conferência técnica e reconciliação de exemplares; não leitura editorial palavra a palavra de todos os livros. Catálogo, downloads, integralidade, edição, representação gráfica e direito de publicação são campos distintos. Não afirma cobertura de lançamentos ainda fora do site. As novas reconstruções internas estão discriminadas acima; conversão EPUB e publicação são etapas separadas, não executadas por esta atualização documental. Sem URLs novas, alteradas ou removidas no site.

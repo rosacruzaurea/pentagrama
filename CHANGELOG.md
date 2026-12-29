@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.29 · Acervo e duas provas integrais · Em revisão
+
+- Reconciliados estados internos de Shamballa, Reveille e da fila de sete reconstruções no controle existente de faltantes e CSV.
+- Preservados indicadores e datas da auditoria pública; recebimento, entrega, homologação e publicação permanecem separados.
+- Acrescentadas ao candidato as provas integrais de Shamballa(98folhas) e Não há espaço vazio(82folhas), com revisão humana pendente.
+- Sem alteração de URLs, HTML, catálogo ou sitemaps; produção inalterada. [Reconstruções](docs/PDF-RECONSTRUCOES.md).
+
 ## 2026.12.29 · Metadados dos PDFs · Em revisão
 
 - Corrigidos títulos de 29 PDFs e coautoria de A veste-de-luz do novo homem; 1.775 páginas e diagramação preservadas.
