@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.29 · Sétima prova integral · Em revisão
+
+- Acrescentado Gnosis IV,236folhas, edição1991, ao candidato do PR13. Sete provas integrais entregues; revisão humana e aceite ainda pendentes.
+- Texto selecionável,40marcadores/163links, capas e ilustração preservadas. DOCX/fonte editável entregues; regeneração236/236verificada.
+- Preservadas a duplicação histórica150–151, as lacunas de numeração e divergências do sumário. Leitura danificada na folha74 registrada para revisão.
+- Controle existente atualizado sem alterar a auditoria histórica de produção. Nenhuma URL, HTML, catálogo, sitemap, script ou dependência mudou. Sem merge.
+
 ## 2026.12.29 · Sexta prova integral · Em revisão
 
 - Acrescentado Gnosis II,354folhas, edição1986, ao candidato do PR13. Título histórico preservado; metadados com o título atual.

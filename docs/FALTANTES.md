@@ -138,7 +138,7 @@ A extração integral encontrou hifens de fim de linha em 50 desses PDFs, caract
 
 ## Estado interno atualizado em 29/12/2026
 
-As seis provas verificadas de Shamballa, Não há espaço vazio, O mistério da vida e da morte, O mistério das bem-aventuranças, Dei gloria intacta e Gnosis II integram o candidato do PR13 para revisão em staging. [Escopo e verificações](PDF-RECONSTRUCOES.md). A auditoria de produção abaixo continua datada; ainda não houve merge.
+As sete provas verificadas de Shamballa, Não há espaço vazio, O mistério da vida e da morte, O mistério das bem-aventuranças, Dei gloria intacta, Gnosis II e Gnosis IV integram o candidato do PR13 para revisão em staging. [Escopo e verificações](PDF-RECONSTRUCOES.md). A auditoria de produção abaixo continua datada; ainda não houve merge.
 
 Este controle continua sendo a referência de faltantes e parciais. Os campos públicos acima e no CSV conservam a data da auditoria: receber, recompor ou entregar uma prova internamente não significa substituir o arquivo público. Os novos campos `data_estado_interno`, `estado_interno` e `proxima_acao_interna` do mesmo CSV distinguem essas dimensões.
 
@@ -148,7 +148,7 @@ Este controle continua sendo a referência de faltantes e parciais. Os campos p�
 - **L032, O mistério das bem-aventuranças:** prova integral recomposta de104 folhas da terceira edição revista e corrigida de2007; PDF, DOCX cotejado e fonte editável entregues. Cotejo por folha e regeneração do pacote verificados. Revisão editorial humana pendente; sem publicação em produção.
 - **L037, Dei gloria intacta:** prova integral recomposta de239 folhas da terceira edição brasileira revisada e corrigida de2003; PDF, DOCX e fonte editável entregues. Extração digital sem OCR; fontes/provas inspecionadas, texto e regeneração verificados. Revisão humana pendente; sem publicação em produção.
 - **L023, Gnosis original egípcia II:** prova integral recomposta354folhas, edição1986; PDF, DOCX e fonte editável entregues, regeneração354/354verificada. Saltos de numeração e divergências do índice histórico registrados. Revisão humana pendente; sem produção.
-- **L024, Gnosis original egípcia IV:** reconstrução integral pendente, sem novo piloto. Fonte preservada; duplicação das páginas150–151 e divergência de sumário continuam para cotejo, sem exclusão por inferência.
+- **L024, Gnosis original egípcia IV:** prova integral recomposta de236folhas, edição1991; PDF, DOCX e fonte editável entregues, regeneração236/236verificada. Duplicação150–151 preservada,19números pares ausentes registrados e sete destinos divergentes do sumário documentados. Leitura danificada na folha74 depende de revisão editorial. Sem produção.
 - **L015, Reveille:** prova Rev3 recebida, PDF de 94 folhas, DOCX e EPUB preservados; proposta posterior de correções em DOCX, sem PDF correspondente. Comparação integral com a edição histórica ainda pendente. Não confundir a amostra pública, a prova Rev3 e a proposta de texto corrigido.
 - **Ausências, parciais e bloqueios:** nenhum novo exemplar dos cinco livros sem download foi recuperado nesta etapa. Os três bloqueios de cópia continuam pendentes. Reconstruir sete livros já integrais não resolve as amostras restantes.
 

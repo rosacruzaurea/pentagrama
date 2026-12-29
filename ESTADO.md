@@ -43,4 +43,4 @@ Análise complementar: [qualidade de texto/extração](docs/QUALIDADE-TEXTO.md).
 
 ## Candidato: reconstruções integrais
 
-PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O mistério da vida e da morte, O mistério das bem-aventuranças, Dei gloria intacta e Gnosis II, com atualização do controle existente do acervo. [Escopo, limites e hashes](docs/PDF-RECONSTRUCOES.md). Somente PDFs/documentação, sem alteração de URLs ou HTML; revisão em staging, sem produção antes de merge autorizado.
+PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O mistério da vida e da morte, O mistério das bem-aventuranças, Dei gloria intacta, Gnosis II e Gnosis IV, com atualização do controle existente do acervo. [Escopo, limites e hashes](docs/PDF-RECONSTRUCOES.md). Somente PDFs/documentação, sem alteração de URLs ou HTML; revisão em staging, sem produção antes de merge autorizado.
