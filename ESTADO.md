@@ -52,3 +52,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## Reveille Rev3
 
 [Prova recebida e limites](docs/REVEILLE-REV3.md): PDF e EPUB incorporados ao candidato para revisão; publicação em staging conferida no recibo de cada entrega. Sem homologação histórica ou merge.
+
+## Shamballa: formatos para revisão
+
+[PDF v2 e EPUB integral](docs/SHAMBALLA-FORMATOS.md), com errata rastreável de um acento, navegação e provas de leitura verificadas. A revisão de formatos amplia o lote inicial dos sete PDFs; mantém as URLs existentes e acrescenta o EPUB. Controle de publicação no CSV, aceite editorial e produção separados.

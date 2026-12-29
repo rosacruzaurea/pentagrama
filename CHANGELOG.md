@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.29 · Shamballa: EPUB integral e PDF v2
+
+- EPUB refluível, sumário navegável e seis notas com retorno; provas de leitura e texto verificadas.
+- Corrigida perda de acento confirmada na folha 8 do PDF; outras 97 folhas preservadas. DOCX e fontes arquivados.
+- Mesmo download PDF, novo EPUB e aviso de revisão pendente. [Escopo e limites](docs/SHAMBALLA-FORMATOS.md). Cadastro atualizado; sem produção.
+
 ## 2026.12.29 · Reveille Rev3 para revisão
 
 - PDF e EPUB da prova Rev3 recebida, sem incorporar a proposta textual J1. Aviso de revisão pendente na ficha.
