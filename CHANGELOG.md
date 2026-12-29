@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.29 · Cadastro completo do acervo · Em revisão
+
+- Ampliado o CSV existente para 72 registros: 69 do catálogo e 3 externos, com 60 campos de autoria, exemplares, formatos, extração e revisão. Dados públicos históricos preservados.
+- Separados exemplar publicado, original editorial editável, qualidade técnica, cotejo, revisão linguística e aceite humano; desconhecidos explícitos.
+- Dicionário de campos, procedimento de atualização e verificador com testes de regressão. Nenhum caminho privado incluído no controle público.
+- Alteração documental, sem mudança de PDFs, EPUBs, HTML ou URLs nesta consolidação. Sem produção.
+
+
 ## 2026.12.29 · Sétima prova integral · Em revisão
 
 - Acrescentado Gnosis IV,236folhas, edição1991, ao candidato do PR13. Sete provas integrais entregues; revisão humana e aceite ainda pendentes.

@@ -4,6 +4,8 @@
 
 Esta revisão substitui a lista anterior para **livros**. Revistas/avisos abaixo conservam a data original. Esta atualização documental não altera PDFs, EPUBs, vínculos ou páginas. O lote separado de 29 correções de metadados está descrito em [PDF-METADADOS](PDF-METADADOS.md).
 
+O [CSV principal](ACERVO-EPUB.csv) também reúne três registros externos ao catálogo, identificados separadamente, e campos internos de formatos e revisão. [Definições e manutenção](ACERVO-CAMPOS.md). As contagens públicas abaixo mantêm o universo e a data da auditoria.
+
 ## Resumo e dimensões independentes
 
 - **Disponibilidade:** 5 livros sem download; 62 com PDF; 2 com EPUB.

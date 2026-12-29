@@ -29,6 +29,10 @@ Autoria Book derivada do catálogo em `tools/seo.py`; critérios e relação com
 
 Complemento de interface no mesmo candidato: ícones SVG locais nas redes sociais, com aria-label/title e destinos preservados. Sem novas dependências ou páginas.
 
+## Cadastro principal do acervo
+
+[docs/ACERVO-EPUB.csv](docs/ACERVO-EPUB.csv) é o controle principal, com 72 registros e campos separados por identidade, exemplares, formatos e revisão. [Campos e atualização](docs/ACERVO-CAMPOS.md). `python3 tools/check_acervo.py` valida o CSV. Atualizar por obra/versão a cada entrada ou entrega; preservar as datas do inventário público. Caminhos privados e fontes de trabalho ficam fora do repositório.
+
 ## Inventário editorial para EPUB
 
 Conferência de 22/12/2026: [pendências](docs/FALTANTES.md), [método/inventário](docs/ACERVO-EPUB.md) e [CSV](docs/ACERVO-EPUB.csv). Distingue faltantes, amostras, imagem sem texto, imagem com OCR, edição/capa e fontes com restrição. Apenas documentação de planejamento; PDFs, EPUBs, catálogo, rotas e produção preservados. Conversão e publicação exigem etapas próprias.
