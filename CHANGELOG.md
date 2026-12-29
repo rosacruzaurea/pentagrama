@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.29 · Terceira prova integral · Em revisão
+
+- Acrescentado O mistério da vida e da morte, 96 folhas, edição de 2006, ao mesmo candidato do PR13.
+- PDF recomposto com texto selecionável, 13 destinos de sumário, capas e ilustrações preservadas; pacote editável regenerado e conferido. Revisão humana pendente.
+- Atualizados os campos internos do controle existente, preservando a auditoria histórica de produção.
+- Sem alteração de URLs, HTML, catálogo, sitemaps, scripts ou dependências; sem merge.
+
 ## 2026.12.29 · Acervo e duas provas integrais · Em revisão
 
 - Reconciliados estados internos de Shamballa, Reveille e da fila de sete reconstruções no controle existente de faltantes e CSV.
