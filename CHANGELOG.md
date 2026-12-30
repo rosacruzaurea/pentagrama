@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · Gnosis IV: EPUB integral
+
+- Fonte cotejada de 1991, índice, dez notas com 14 chamadas e texto integral verificados em três tamanhos.
+- PDF/DOCX anteriores preservados, EPUB/fontes arquivados e cadastro atualizado. [Escopo e limites](docs/GNOSIS-IV-FORMATOS.md). Sem produção.
+
 ## 2026.12.30 · Gnosis II: EPUB integral
 
 - Fonte cotejada de 1986, índice, 11 notas e texto integral verificados em três tamanhos.

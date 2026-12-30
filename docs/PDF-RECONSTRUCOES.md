@@ -32,3 +32,5 @@ Atualização posterior: [O mistério das bem-aventuranças, PDF v2 e EPUB](MIST
 Atualização posterior: [Dei gloria intacta, EPUB integral](DEI-GLORIA-FORMATOS.md), sem alteração do PDF/DOCX cotejado.
 
 Atualização posterior: [Gnosis II, EPUB integral](GNOSIS-II-FORMATOS.md), sem alteração do PDF/DOCX cotejado.
+
+Atualização posterior: [Gnosis IV, EPUB integral](GNOSIS-IV-FORMATOS.md), sem alteração do PDF/DOCX cotejado.

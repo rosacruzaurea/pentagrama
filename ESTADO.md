@@ -76,3 +76,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## Gnosis II: EPUB para revisão
 
 [EPUB integral](docs/GNOSIS-II-FORMATOS.md) da fonte cotejada de 1986; PDF/DOCX preservados. Texto completo, 11 notas, índice e leitura ampliada verificados. Editáveis arquivados; ressalvas históricas e revisão humana pendentes. Sem produção.
+
+## Gnosis IV: EPUB para revisão
+
+[EPUB integral](docs/GNOSIS-IV-FORMATOS.md) da fonte cotejada de 1991; PDF/DOCX preservados. Texto completo, dez notas, índice e leitura ampliada verificados. Editáveis arquivados; duplicação de páginas, ressalvas históricas e revisão humana pendentes. Sem produção.
