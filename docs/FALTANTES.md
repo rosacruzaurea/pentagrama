@@ -255,3 +255,7 @@ PDF de 104 folhas com mapeamento corrigido e EPUB verificado; DOCX bruto/estrutu
 ### L029: recomposição integral de 1985
 
 PDF com miolo em texto e EPUB integral; DOCX bruto/cotejado e fontes arquivados. [Escopo, paginação e pendências editoriais](GNOSIS-UNIVERSAL-FORMATOS.md). A classificação de digitalização do inventário anterior refere-se ao original preservado. A nova prova não equivale a revisão de português ou homologação. Sem produção.
+
+### L030: formatos integrais de 2010
+
+PDF original textual preservado e EPUB integral verificado; extração conciliada em DOCX estruturado, além do bruto histórico. [Escopo, verificação e pendências](GNOSIS-CHINESA-FORMATOS.md). Sem revisão geral de português ou produção.

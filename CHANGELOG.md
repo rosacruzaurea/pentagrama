@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · A Gnosis Chinesa: EPUB integral
+
+- PDF original de 498 folhas preservado; EPUB com ilustrações, glossário e notas. Extrações conciliadas e leitura em três tamanhos verificadas.
+- DOCX estruturado e editáveis arquivados; cadastro atualizado. [Escopo e limites](docs/GNOSIS-CHINESA-FORMATOS.md). Revisão humana pendente; sem produção.
+
 ## 2026.12.30 · A Gnosis universal: PDF recomposto e EPUB
 
 - PDF textual de 225 folhas e EPUB integral da edição de 1985, com glossário e notas.

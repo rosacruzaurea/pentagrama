@@ -140,3 +140,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## A Gnosis universal: formatos para revisão
 
 [PDF recomposto e EPUB integral](docs/GNOSIS-UNIVERSAL-FORMATOS.md), edição de 1985, 225 folhas cotejadas. DOCX/fontes arquivados, leitura em três tamanhos e regeneração verificadas. Redação e grafia preservadas; danos e dúvidas da fonte registrados. Revisão editorial humana pendente. Sem produção.
+
+## A Gnosis Chinesa: formatos para revisão
+
+[EPUB integral](docs/GNOSIS-CHINESA-FORMATOS.md) da edição de 2010; PDF original de 498 folhas preservado. Extrações conciliadas, leitura em três tamanhos e regeneração verificadas. DOCX bruto/estruturado e fontes arquivados. Inspeção visual amostral, sem revisão linguística geral ou aceite editorial. Produção intacta.
