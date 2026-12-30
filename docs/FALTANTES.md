@@ -279,3 +279,7 @@ Segunda edição brasileira, de 2007, de J. van Rijckenborgh, corrigida e revisa
 ### L038: formatos integrais
 
 Primeira edição digital, de 2018, de J. van Rijckenborgh, com prefácio de Catharose de Petri. PDF textual de 320 folhas com restaurações dirigidas; EPUB refluível com notas, sumário e glossário navegáveis. O exemplar anterior permanece arquivado. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](PISTIS-SOPHIA-FORMATOS.md). Revisão humana pendente; sem produção.
+
+### L040: formatos integrais
+
+Segunda edição brasileira revisada e corrigida, de 2003, de J. van Rijckenborgh. PDF textual original de 74 folhas preservado; EPUB refluível com oito capítulos, índice e quatro notas navegáveis. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](REMEDIO-UNIVERSAL-FORMATOS.md). Revisão humana pendente; sem produção.

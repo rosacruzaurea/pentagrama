@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · O remédio universal: EPUB integral
+
+- EPUB integral verificado; PDF textual original preservado.
+- DOCX e fontes arquivados; [evidências e limites](docs/REMEDIO-UNIVERSAL-FORMATOS.md). Revisão humana pendente; sem produção.
+
 ## 2026.12.30 · Os mistérios gnósticos da Pistis Sophia: EPUB integral
 
 - EPUB integral verificado; PDF textual com restauração dirigida.

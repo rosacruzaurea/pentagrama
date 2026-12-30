@@ -14,3 +14,6 @@ PDF SHA256 `db5e2c5f3bb926ef4aa4686865a9a41941f6dfddd4f7fec3f4990eb1888edf51`, e
 EPUB SHA256 `06f898669a42113965d809ef1c18ef92067f52d4cf457a8c323fa84b68e1abbd`, novo arquivo `/assets/media/06f898669a42-os-misterios-gnosticos-da-pistis-sophia.epub`.
 Página `/produto/os-misterios-gnosticos-da-pistis-sophia-ebook/` e aliases /produto/os-misterios-gnosticos-da-pistis-sophia/ preservados. Sem nova página ou remoção de rota; sitemap preservado.
 [Cadastro](ACERVO-EPUB.csv). Somente PR/staging, sem merge ou produção. Recuperação por reversão do commit e republicação do artefato anterior preservado.
+
+## Publicação de revisão verificada
+Fonte `c6f876a`, staging `7e9f0b8`; [deploy](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52829463968), duas CIs e quatro HTTP200/hash conferidos. Produção intacta. Revisão editorial humana pendente; página web não inspecionada visualmente nesta etapa.
