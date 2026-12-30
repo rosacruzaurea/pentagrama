@@ -215,3 +215,7 @@ PDF textual com mapeamento corrigido e EPUB integral verificado; DOCX bruto/estr
 ### L011: formatos integrais de 2003
 
 PDF textual com autoria corrigida e EPUB integral; DOCX bruto/estruturado e fontes arquivados. [Escopo e pendências](TRANSFIGURACAO-FORMATOS.md). Sem capa externa no exemplar, revisão geral de português ou produção.
+
+### L012: recomposição integral de 2003
+
+PDF com miolo em texto e EPUB integral; DOCX bruto/cotejado e fontes arquivados. [Escopo, paginação e pendências editoriais](FILOSOFIA-ELEMENTAR-FORMATOS.md). A condição de digitalização do inventário anterior refere-se ao original, preservado no histórico. A nova prova não equivale a revisão de português ou homologação. Sem produção.

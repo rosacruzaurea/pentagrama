@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · Filosofia elementar: PDF recomposto e EPUB
+
+- PDF textual de 235 folhas e EPUB integral, com texto cotejado, glossário, apêndice e notas.
+- DOCX bruto/cotejado e fontes arquivados; cadastro atualizado. [Escopo e limites](docs/FILOSOFIA-ELEMENTAR-FORMATOS.md). Revisão humana pendente; sem produção.
+
 ## 2026.12.30 · Transfiguração: PDF textual e EPUB
 
 - PDF textual de 64 folhas com autoria corrigida e aparência/texto preservados; EPUB integral, sete capítulos e duas notas.

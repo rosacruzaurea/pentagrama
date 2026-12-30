@@ -100,3 +100,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## Transfiguração: formatos para revisão
 
 [PDF textual e EPUB integral](docs/TRANSFIGURACAO-FORMATOS.md) da segunda edição de 2003. Autoria corrigida, 64 folhas preservadas; DOCX/fontes arquivados, leitura em três tamanhos e regeneração verificadas. Fonte sem capa externa; revisão humana pendente. Produção intacta.
+
+## Filosofia elementar: formatos para revisão
+
+[PDF recomposto e EPUB integral](docs/FILOSOFIA-ELEMENTAR-FORMATOS.md) da quinta edição de 2003, 235 folhas cotejadas. DOCX/fontes arquivados, leitura em três tamanhos e regeneração verificadas. Redação e grafia preservadas; revisão editorial humana pendente. Sem produção.
