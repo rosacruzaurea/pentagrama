@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · Gnosis II: EPUB integral
+
+- Fonte cotejada de 1986, índice, 11 notas e texto integral verificados em três tamanhos.
+- PDF/DOCX anteriores preservados, EPUB/fontes arquivados e cadastro atualizado. [Escopo e limites](docs/GNOSIS-II-FORMATOS.md). Sem produção.
+
 ## 2026.12.30 · Dei gloria intacta: EPUB integral
 
 - Fonte cotejada de 2003, índice e três notas navegáveis, texto integral verificado em três tamanhos.

@@ -72,3 +72,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## Dei gloria intacta: EPUB para revisão
 
 [EPUB integral](docs/DEI-GLORIA-FORMATOS.md), fonte cotejada de 2003; PDF e DOCX anteriores preservados. Três notas, índice e leitura ampliada verificados. Editáveis arquivados; uma grafia histórica pendente de decisão editorial. Sem produção.
+
+## Gnosis II: EPUB para revisão
+
+[EPUB integral](docs/GNOSIS-II-FORMATOS.md) da fonte cotejada de 1986; PDF/DOCX preservados. Texto completo, 11 notas, índice e leitura ampliada verificados. Editáveis arquivados; ressalvas históricas e revisão humana pendentes. Sem produção.

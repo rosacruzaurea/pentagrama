@@ -30,3 +30,5 @@ Revisão em staging: abrir os sete downloads a partir de Livros, conferir o cont
 Atualização posterior: [O mistério das bem-aventuranças, PDF v2 e EPUB](MISTERIO-BEM-AVENTURANCAS-FORMATOS.md), com acento recuperado por cotejo da folha 58.
 
 Atualização posterior: [Dei gloria intacta, EPUB integral](DEI-GLORIA-FORMATOS.md), sem alteração do PDF/DOCX cotejado.
+
+Atualização posterior: [Gnosis II, EPUB integral](GNOSIS-II-FORMATOS.md), sem alteração do PDF/DOCX cotejado.
