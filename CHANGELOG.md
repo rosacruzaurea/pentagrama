@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · O selo da renovação: PDF textual e EPUB
+
+- PDF de 104 folhas com aparência preservada e correção de mapeamento de caracteres; EPUB integral da edição de 2011, com quatro notas navegáveis.
+- DOCX bruto/estruturado e fontes arquivados; cadastro atualizado. [Escopo e limites](docs/SELO-RENOVACAO-FORMATOS.md). Sem revisão linguística geral ou produção.
+
 ## 2026.12.30 · A Fraternidade Mundial: PDF recomposto e EPUB
 
 - Prova PDF de 58 folhas com fontes livres e EPUB integral da edição de 2010, duas notas navegáveis.

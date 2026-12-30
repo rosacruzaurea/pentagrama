@@ -132,3 +132,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## A Fraternidade Mundial: formatos para revisão
 
 [PDF recomposto e EPUB integral](docs/FRATERNIDADE-MUNDIAL-FORMATOS.md), edição de 2010, 58 folhas. DOCX e fontes arquivados; texto completo em três tamanhos e regeneração verificados. Original intacto; datas conflitantes e erros impressos sinalizados. Sem revisão linguística geral, homologação ou produção.
+
+## O selo da renovação: formatos para revisão
+
+[PDF textual corrigido e EPUB integral](docs/SELO-RENOVACAO-FORMATOS.md), 2ª edição de 2011, 104 folhas. DOCX e fontes arquivados. Aparência do PDF, leitura integral em três layouts e regeneração EPUB/DOCX verificadas. Fonte sem capa externa; divergências impressas preservadas para revisão humana. Sem produção.

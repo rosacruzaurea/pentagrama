@@ -247,3 +247,7 @@ PDF textual com 52 restaurações dirigidas e EPUB integral verificado; DOCX bru
 ### L022: formatos integrais de 2010
 
 Novo PDF textual de 58 folhas e EPUB verificado; DOCX bruto/estruturado arquivados. [Escopo e pendências](FRATERNIDADE-MUNDIAL-FORMATOS.md). Original e restrições preservados. Datas conflitantes e grafias impressas sinalizadas para revisão humana. Sem produção.
+
+### L027: formatos integrais de 2011
+
+PDF de 104 folhas com mapeamento corrigido e EPUB verificado; DOCX bruto/estruturado arquivados. [Escopo e limites](SELO-RENOVACAO-FORMATOS.md). Sem capa externa na fonte; divergências bibliográficas e tipográficas preservadas. Revisão editorial pendente; sem produção.
