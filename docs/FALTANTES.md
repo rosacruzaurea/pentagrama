@@ -223,3 +223,7 @@ PDF com miolo em texto e EPUB integral; DOCX bruto/cotejado e fontes arquivados.
 ### L014: recomposição integral de 1985
 
 PDF com miolo em texto e EPUB integral; DOCX bruto/cotejado e fontes arquivados. [Escopo, paginação e pendências editoriais](CHRISTIANOPOLIS-FORMATOS.md). A classificação de digitalização do inventário anterior refere-se ao original, preservado no histórico. A nova prova não equivale a revisão de português ou homologação. Sem produção.
+
+### L016: formatos integrais de 2014
+
+PDF textual com mapeamento corrigido e EPUB integral verificado; DOCX bruto/estruturado arquivados, originais preservados. [Escopo, verificação e pendências](NOVO-SINAL-FORMATOS.md). Sem capa externa no exemplar; erros já impressos exigem revisão editorial. Sem revisão linguística geral ou produção.

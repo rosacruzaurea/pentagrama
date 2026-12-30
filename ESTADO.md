@@ -108,3 +108,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## Christianopolis: formatos para revisão
 
 [PDF recomposto e EPUB integral](docs/CHRISTIANOPOLIS-FORMATOS.md), edição de 1985, 121 folhas cotejadas. DOCX/fontes arquivados, leitura em três tamanhos e regeneração verificadas. Redação e grafia preservadas; revisão editorial humana pendente. Sem produção.
+
+## O novo sinal: formatos para revisão
+
+[PDF textual e EPUB integral](docs/NOVO-SINAL-FORMATOS.md) da edição de 2014; 180 letras recuperadas no mapeamento, aparência de 164 folhas preservada. DOCX e fontes arquivados, leitura em três tamanhos e regeneração verificadas. Fonte sem capa externa; erros impressos preservados e sinalizados. Sem revisão linguística geral, aceite editorial ou produção.

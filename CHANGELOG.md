@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · O novo sinal: PDF textual e EPUB
+
+- PDF de 164 folhas com mapeamento textual corrigido, aparência preservada; EPUB com 17 capítulos, 20 notas e glossário navegável.
+- DOCX bruto/estruturado e fontes arquivados; cadastro atualizado. [Escopo e limites](docs/NOVO-SINAL-FORMATOS.md). Erros impressos sinalizados para revisão; sem produção.
+
 ## 2026.12.30 · Christianopolis: PDF recomposto e EPUB
 
 - PDF textual de 121 folhas e EPUB integral da edição de 1985, com comentários, glossário, ilustrações e notas.
