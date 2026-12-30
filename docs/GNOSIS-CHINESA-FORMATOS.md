@@ -24,3 +24,6 @@ O texto selecionável do PDF pode variar conforme o extrator; as recuperações 
 - Página `/produto/a-gnosis-chinesa-ebook/` e alias `/produto/gnosis-chinesa/` preservados. Nenhuma nova página ou rota removida; sitemap preservado.
 - [Cadastro principal](ACERVO-EPUB.csv). DOCX bruto/estruturado, fontes e histórico arquivados internamente.
 - Somente PR/staging, sem merge/produção. Recuperação por reversão do commit e republicação do artefato anterior.
+
+## Publicação de revisão verificada
+Fonte `40a197a`, staging `faa77584`; deploy 52793450838 e duas CIs concluídos. Quatro arquivos HTTP 200/hash conferidos, incluindo EPUB, PDF e duas páginas. Produção intacta. Revisão editorial humana pendente.

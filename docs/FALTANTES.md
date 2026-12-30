@@ -259,3 +259,7 @@ PDF com miolo em texto e EPUB integral; DOCX bruto/cotejado e fontes arquivados.
 ### L030: formatos integrais de 2010
 
 PDF original textual preservado e EPUB integral verificado; extração conciliada em DOCX estruturado, além do bruto histórico. [Escopo, verificação e pendências](GNOSIS-CHINESA-FORMATOS.md). Sem revisão geral de português ou produção.
+
+### L031: formatos integrais de 2014
+
+PDF textual com aparência preservada e EPUB integral verificados. DOCX bruto/estruturado e editáveis arquivados. [Escopo e pendências](TRIPLICE-ALIANCA-FORMATOS.md). Fonte sem capa externa; revisão humana pendente. Semprodução.

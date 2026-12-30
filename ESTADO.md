@@ -144,3 +144,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## A Gnosis Chinesa: formatos para revisão
 
 [EPUB integral](docs/GNOSIS-CHINESA-FORMATOS.md) da edição de 2010; PDF original de 498 folhas preservado. Extrações conciliadas, leitura em três tamanhos e regeneração verificadas. DOCX bruto/estruturado e fontes arquivados. Inspeção visual amostral, sem revisão linguística geral ou aceite editorial. Produção intacta.
+
+## A Tríplice Aliança da Luz: formatos para revisão
+
+[PDF textual e EPUB integral](docs/TRIPLICE-ALIANCA-FORMATOS.md), edição de 2014,72 folhas sem capa externa. DOCX/editáveis arquivados; leitura em três tamanhos e regeneração verificadas. Sem revisão linguística geral ou aceite editorial; produção intacta.

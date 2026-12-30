@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · A Tríplice Aliança da Luz: PDF e EPUB
+
+- PDF de 72 folhas com aparência preservada e mapeamento textual corrigido; EPUB integral com notas e sumário.
+- DOCX e editáveis arquivados; [verificações e limites](docs/TRIPLICE-ALIANCA-FORMATOS.md). Revisão humana pendente, sem produção.
+
 ## 2026.12.30 · A Gnosis Chinesa: EPUB integral
 
 - PDF original de 498 folhas preservado; EPUB com ilustrações, glossário e notas. Extrações conciliadas e leitura em três tamanhos verificadas.
