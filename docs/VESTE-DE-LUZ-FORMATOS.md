@@ -30,3 +30,7 @@ EPUBCheck, Word/Writer e homologação universal de leitores não executados. In
 - EPUB SHA256: `7e1f0380d9dbb152dec9490e4ba4b85e2cb9fa83e35b39b8a5266d61a994613a`. Novo download: `/assets/media/7e1f0380d9db-a-veste-de-luz-do-novo-homem.epub`.
 - Página `/produto/veste-de-luz-do-novo-homem-ebook/` e alias `/produto/veste-de-luz-do-novo-homem/` preservados. Nenhuma página removida ou acrescentada; sitemap de páginas inalterado.
 - [Cadastro principal](ACERVO-EPUB.csv) atualizado; somente PR/staging. Recuperação por reversão do commit e republicação do artefato anterior. Sem merge ou produção.
+
+## Publicação de revisão verificada
+
+Fonte `bbbd5325`, staging `fd830055`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52728313193), duas CIs e quatro arquivos HTTP/hash conferidos. Produção anterior intacta. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/produto/veste-de-luz-do-novo-homem-ebook/). Revisão humana pendente.
