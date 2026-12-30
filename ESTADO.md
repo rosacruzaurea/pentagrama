@@ -136,3 +136,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## O selo da renovação: formatos para revisão
 
 [PDF textual corrigido e EPUB integral](docs/SELO-RENOVACAO-FORMATOS.md), 2ª edição de 2011, 104 folhas. DOCX e fontes arquivados. Aparência do PDF, leitura integral em três layouts e regeneração EPUB/DOCX verificadas. Fonte sem capa externa; divergências impressas preservadas para revisão humana. Sem produção.
+
+## A Gnosis universal: formatos para revisão
+
+[PDF recomposto e EPUB integral](docs/GNOSIS-UNIVERSAL-FORMATOS.md), edição de 1985, 225 folhas cotejadas. DOCX/fontes arquivados, leitura em três tamanhos e regeneração verificadas. Redação e grafia preservadas; danos e dúvidas da fonte registrados. Revisão editorial humana pendente. Sem produção.

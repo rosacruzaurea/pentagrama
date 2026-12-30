@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · A Gnosis universal: PDF recomposto e EPUB
+
+- PDF textual de 225 folhas e EPUB integral da edição de 1985, com glossário e notas.
+- DOCX bruto/cotejado e fontes arquivados; cadastro atualizado. [Escopo e limites](docs/GNOSIS-UNIVERSAL-FORMATOS.md). Revisão humana pendente; sem produção.
+
 ## 2026.12.30 · O selo da renovação: PDF textual e EPUB
 
 - PDF de 104 folhas com aparência preservada e correção de mapeamento de caracteres; EPUB integral da edição de 2011, com quatro notas navegáveis.
