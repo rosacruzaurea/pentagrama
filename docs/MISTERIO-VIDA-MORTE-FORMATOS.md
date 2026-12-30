@@ -25,3 +25,7 @@ Prova técnica da terceira edição revista de 2006, J. van Rijckenborgh. PDF de
 - Novo EPUB: `/assets/media/205c4b2e3ac8-misterio-vida-morte.epub`.
 - Páginas mantidas: `/produto/o-misterio-da-vida-e-da-morte-ebook/` e alias `/produto/o-misterio-da-vida-e-da-morte/`. Nenhuma URL removida.
 - Controle: [ACERVO-EPUB.csv](ACERVO-EPUB.csv). Histórico/editáveis no acervo interno. PR e staging são revisão; produção depende de autorização de merge. Recuperação por reversão do commit e republicação do artefato anterior.
+
+## Publicação de revisão verificada
+
+Fonte `12d4e00`, staging `04541e2`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52643543117), duas CIs e quatro arquivos HTTP/hash conferidos. Produção anterior preservada. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/produto/o-misterio-da-vida-e-da-morte-ebook/). Revisão humana pendente.
