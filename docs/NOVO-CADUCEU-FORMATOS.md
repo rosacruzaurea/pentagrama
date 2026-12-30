@@ -24,3 +24,7 @@ A fonte não inclui capa externa; nenhuma foi inventada. DOCX não reproduz diag
 - Página `/livros/o-novo-caduceu-de-mercurio/` e aliases `/produto/o-novo-caduceu-de-mercurio-ebook/` e `/produto/o-novo-caduceu-de-mercurio/` preservados. Nenhuma página ou rota removida; sitemap de páginas inalterado.
 - [Cadastro principal](ACERVO-EPUB.csv). DOCX bruto/estruturado, fontes e histórico preservados no acervo interno.
 - Somente PR/staging. Recuperação por reversão do commit e republicação do artefato anterior. Sem merge ou produção.
+
+## Publicação de revisão verificada
+
+Fonte `d6d60be2`, staging `af591a12`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52709517249), duas CIs e cinco arquivos HTTP/hash conferidos. Produção anterior intacta. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/livros/o-novo-caduceu-de-mercurio/). Revisão humana pendente.
