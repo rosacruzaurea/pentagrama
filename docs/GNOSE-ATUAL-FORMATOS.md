@@ -14,3 +14,6 @@ PDF SHA256 `df896ca5142239ddcac9884a706c84d1355bf97e14b9af109b9517db1fc57a67`, e
 EPUB SHA256 `ed3542b66cad73aa91847b3f8f07d920a9b08a52e7cdebfacc19311908c2d9fc`, novo arquivo `/assets/media/ed3542b66cad-a-gnose-em-sua-atual-manifestacao.epub`.
 Página `/produto/gnose-em-sua-atual-manifestacao-ebook/` e aliases /produto/gnose-em-sua-atual-manifestacao/ preservados. Sem nova página ou remoção de rota; sitemap preservado.
 [Cadastro](ACERVO-EPUB.csv). Somente PR/staging, sem merge ou produção. Recuperação por reversão do commit e republicação do artefato anterior preservado.
+
+## Publicação de revisão verificada
+Fonte `b04b110`, staging `ae83303`; [deploy](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52819440679), duas CIs e quatro HTTP200/hash conferidos. Produção intacta. Revisão editorial humana pendente; página web não inspecionada visualmente nesta etapa.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · Os mistérios gnósticos da Pistis Sophia: EPUB integral
+
+- EPUB integral verificado; PDF textual com restauração dirigida.
+- DOCX e fontes arquivados; [evidências e limites](docs/PISTIS-SOPHIA-FORMATOS.md). Revisão humana pendente; sem produção.
+
 ## 2026.12.30 · A Gnose em sua atual manifestação: EPUB integral
 
 - EPUB integral verificado; PDF textual original preservado.

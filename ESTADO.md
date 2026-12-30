@@ -160,3 +160,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## A Gnose em sua atual manifestação: formatos para revisão
 
 [PDF textual preservado e EPUB integral](docs/GNOSE-ATUAL-FORMATOS.md); DOCX e fontes arquivados. Revisão técnica não é revisão linguística ou aprovação editorial. Sem produção.
+
+## Os mistérios gnósticos da Pistis Sophia: formatos para revisão
+
+[PDF textual e EPUB integral](docs/PISTIS-SOPHIA-FORMATOS.md); DOCX e fontes arquivados. Revisão técnica não é revisão linguística ou aprovação editorial. Sem produção.
