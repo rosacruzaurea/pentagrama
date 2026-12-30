@@ -1,5 +1,7 @@
 # Reconstruções integrais para revisão
 
+Atualização posterior adicional: [O mistério da vida e da morte, PDF v2 e EPUB](MISTERIO-VIDA-MORTE-FORMATOS.md), corrigindo a ordem de leitura sem mudar a aparência.
+
 Atualização posterior: [Shamballa PDF v2 e EPUB](SHAMBALLA-FORMATOS.md), com uma correção de acento confirmada no original. O CSV de hashes aponta para a revisão vigente; as afirmações de escopo sem HTML/EPUB abaixo descrevem o lote inicial de sete PDFs.
 
 29/12/2026. Ampliação do candidato do PR13: além dos29metadados, sete provas recompostas substituem os PDFs correspondentes apenas no candidato e no staging para revisão. Produção depende de aceite e merge autorizado. [Arquivos, hashes e tamanhos](PDF-RECONSTRUCOES-2026-12-29.csv).

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.30 · O mistério da vida e da morte: PDF v2 e EPUB
+
+- EPUB integral refluível, cinco notas e navegação; fonte cotejada de 2006.
+- Ordem textual da folha 76 corrigida no PDF/DOCX/EPUB; aparência das 96 páginas preservada.
+- Mesmo PDF, novo EPUB, editáveis arquivados e cadastro atualizado. [Escopo e limites](docs/MISTERIO-VIDA-MORTE-FORMATOS.md). Sem produção.
+
 ## 2026.12.29 · Não há espaço vazio: EPUB integral
 
 - EPUB refluível da fonte cotejada, com duas notas, sumário navegável e provas de leitura verificadas.
