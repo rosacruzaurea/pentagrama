@@ -128,3 +128,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## A veste-de-luz: formatos para revisão
 
 [PDF restaurado e EPUB integral](docs/VESTE-DE-LUZ-FORMATOS.md) da edição eBook de 2017. 52 restaurações confirmadas; 66 folhas e fontes originais preservadas fora das linhas corrigidas. DOCX/fontes arquivados, leitura em três tamanhos e regeneração verificadas. Falhas impressas restantes sinalizadas. Sem revisão linguística geral, aceite editorial ou produção.
+
+## A Fraternidade Mundial: formatos para revisão
+
+[PDF recomposto e EPUB integral](docs/FRATERNIDADE-MUNDIAL-FORMATOS.md), edição de 2010, 58 folhas. DOCX e fontes arquivados; texto completo em três tamanhos e regeneração verificados. Original intacto; datas conflitantes e erros impressos sinalizados. Sem revisão linguística geral, homologação ou produção.

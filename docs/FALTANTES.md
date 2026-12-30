@@ -243,3 +243,7 @@ Novo PDF textual recomposto e EPUB integral verificado; DOCX bruto/estruturado a
 ### L021: formatos integrais de 2017
 
 PDF textual com 52 restaurações dirigidas e EPUB integral verificado; DOCX bruto/estruturado arquivados. Originais preservados. [Escopo e pendências](VESTE-DE-LUZ-FORMATOS.md). Revisão editorial das restaurações e das falhas impressas restantes pendente. Sem produção.
+
+### L022: formatos integrais de 2010
+
+Novo PDF textual de 58 folhas e EPUB verificado; DOCX bruto/estruturado arquivados. [Escopo e pendências](FRATERNIDADE-MUNDIAL-FORMATOS.md). Original e restrições preservados. Datas conflitantes e grafias impressas sinalizadas para revisão humana. Sem produção.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · A Fraternidade Mundial: PDF recomposto e EPUB
+
+- Prova PDF de 58 folhas com fontes livres e EPUB integral da edição de 2010, duas notas navegáveis.
+- Original, versões e DOCX arquivados; cadastro atualizado. [Escopo e pendências](docs/FRATERNIDADE-MUNDIAL-FORMATOS.md). Sem revisão linguística geral ou produção.
+
 ## 2026.12.30 · A veste-de-luz: PDF restaurado e EPUB
 
 - PDF de 66 folhas com 52 restaurações dirigidas e EPUB integral da edição eBook de 2017.
