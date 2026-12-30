@@ -20,3 +20,7 @@ EPUBCheck, Word/Writer e inspeção da página web em navegador não executados 
 - EPUB SHA256: `2a8a853d1c3cd34c80d96b1618114bb6a7fb971102cba3e1301d29b8cd4d16b6`. Novo download `/assets/media/2a8a853d1c3c-a-gnosis-universal.epub`.
 - Página `/produto/a-gnosis-universal-ebook/` e alias `/produto/gnosis-universal/` preservados. Nenhuma URL removida ou nova página/sitemap; somente novo download EPUB.
 - [Cadastro principal](ACERVO-EPUB.csv). DOCX e fontes editáveis no acervo interno. Recuperação por reversão do commit e republicação do artefato anterior.
+
+## Publicação de revisão verificada
+
+Fonte `7b84887c`, staging `6bf80ca9`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52769278302), duas CIs e quatro arquivos HTTP/hash conferidos. Produção anterior intacta. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/produto/a-gnosis-universal-ebook/). Revisão humana pendente.
