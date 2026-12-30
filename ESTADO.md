@@ -64,3 +64,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## O mistério da vida e da morte: formatos para revisão
 
 [PDF v2 e EPUB integral](docs/MISTERIO-VIDA-MORTE-FORMATOS.md), com ordem textual corrigida por cotejo da folha 76; aparência preservada. EPUB integral verificado, DOCX sincronizado e fontes arquivadas. Aceite editorial e produção continuam separados.
+
+## O mistério das bem-aventuranças: formatos para revisão
+
+[PDF v2 e EPUB integral](docs/MISTERIO-BEM-AVENTURANCAS-FORMATOS.md), acento corrigido por cotejo da folha 58, DOCX sincronizado e fontes arquivadas. Aceite editorial e produção continuam separados.

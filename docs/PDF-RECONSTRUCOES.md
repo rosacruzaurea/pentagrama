@@ -26,3 +26,5 @@ Os nomes/URLs dos sete downloads são mantidos; o prefixohash do nome continua s
 As sete reconstruções autorizadas estão entregues como provas para revisão humana. Isso não homologa os textos nem resolve outros títulos ausentes ou parciais. Os bloqueios de cópia e demais faltantes permanecem no [controle do acervo](FALTANTES.md). O quadro de nove arquivos em PDF-METADADOS descreve o limite do primeiro lote; estas sete novas provas são outra etapa, não correções diretas daqueles originais protegidos.
 
 Revisão em staging: abrir os sete downloads a partir de Livros, conferir o conteúdo e a aparência. Preservar noindex e ausência deCNAME no staging. Recuperação: reverter o commit desta ampliação porPR e republicar o artefato anterior. Nenhummerge automático.
+
+Atualização posterior: [O mistério das bem-aventuranças, PDF v2 e EPUB](MISTERIO-BEM-AVENTURANCAS-FORMATOS.md), com acento recuperado por cotejo da folha 58.

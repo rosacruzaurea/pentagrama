@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.30 · O mistério das bem-aventuranças: PDF v2 e EPUB
+
+- EPUB integral refluível da fonte cotejada de 2007, com sumário e nota navegáveis.
+- Acento recuperado na folha 58 conforme a imagem original, sincronizado em PDF/DOCX/EPUB.
+- Mesmo PDF, novo EPUB, editáveis arquivados e cadastro atualizado. [Escopo e limites](docs/MISTERIO-BEM-AVENTURANCAS-FORMATOS.md). Sem produção.
+
 ## 2026.12.30 · O mistério da vida e da morte: PDF v2 e EPUB
 
 - EPUB integral refluível, cinco notas e navegação; fonte cotejada de 2006.
