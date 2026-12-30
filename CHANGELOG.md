@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · Caos exterior, despertar interior: EPUB integral
+
+- PDF textual de 418 folhas preservado. EPUB com 55 capítulos, 66 notas/67 chamadas, ilustrações e leitura em três tamanhos verificados.
+- DOCX estruturado e editáveis arquivados; cadastro atualizado. [Escopo e limites](docs/CAOS-EXTERIOR-FORMATOS.md). Sem produção.
+
 ## 2026.12.30 · Rosacruz Áurea: PDF textual corrigido e EPUB
 
 - 545 ligaturas recuperadas, aparência das 180 folhas preservada. EPUB integral com 24 notas, sumário e leitura em três tamanhos verificados.

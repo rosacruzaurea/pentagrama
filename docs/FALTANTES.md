@@ -199,3 +199,7 @@ Conferência técnica e reconciliação de exemplares; não leitura editorial pa
 ### L001: formatos integrais de 2025
 
 PDF textual com mapeamento corrigido e EPUB integral verificados; DOCX bruto/estruturado e fontes arquivados. Inspeção visual amostral, sem revisão geral de português; original editorial editável não confirmado. [Escopo e limites](ROSACRUZ-AUREA-FORMATOS.md). Sem produção.
+
+### L004: formatos integrais de 2021
+
+PDF textual preservado e EPUB integral verificado; DOCX bruto/estruturado e editáveis arquivados. [Escopo, verificação e pendências editoriais](CAOS-EXTERIOR-FORMATOS.md). Sem revisão geral de português nem produção.

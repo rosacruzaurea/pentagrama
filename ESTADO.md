@@ -84,3 +84,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## Rosacruz Áurea: formatos integrais para revisão
 
 [PDF textual e EPUB](docs/ROSACRUZ-AUREA-FORMATOS.md), edição de 2025. Mapeamento corrigido sem alteração visual, texto estruturado e navegação verificados. Editáveis arquivados; sem revisão linguística geral ou aceite editorial. Produção intacta.
+
+## Caos exterior, despertar interior: EPUB para revisão
+
+[EPUB integral](docs/CAOS-EXTERIOR-FORMATOS.md) da edição de 2021; PDF textual e DOCX bruto anteriores preservados. Texto, notas, sumário e imagens verificados; novo DOCX estruturado e editáveis arquivados. Inspeção visual amostral, sem revisão linguística geral ou aceite editorial. Produção intacta.
