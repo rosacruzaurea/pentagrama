@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · A senda libertadora: PDF recomposto e EPUB
+
+- Novo PDF textual de 130 folhas com fontes livres substitutas e EPUB integral; capas/fotografia preservadas, original intacto.
+- DOCX bruto/estruturado e fontes arquivados; cadastro atualizado. [Escopo e limites](docs/SENDA-LIBERTADORA-FORMATOS.md). Sem revisão linguística geral ou produção.
+
 ## 2026.12.30 · Os sinais poderosos: PDF recomposto e EPUB
 
 - Novo PDF textual de 58 folhas com fontes livres substitutas e EPUB integral; capas preservadas, original intacto.

@@ -235,3 +235,7 @@ PDF textual com mapeamento corrigido e EPUB integral verificado; DOCX bruto/estr
 ### L019: formatos integrais de 2010
 
 Novo PDF textual recomposto e EPUB integral verificado; DOCX bruto/estruturado arquivados, original e restrições preservados. [Escopo, verificação e pendências](SINAIS-PODEROSOS-FORMATOS.md). Fontes livres substitutas; divergência de ISBN e erros impressos exigem revisão editorial. Sem revisão linguística geral ou produção.
+
+### L020: formatos integrais de 2012
+
+Novo PDF textual recomposto e EPUB integral verificado; DOCX bruto/estruturado arquivados, original e restrições preservados. [Escopo e pendências](SENDA-LIBERTADORA-FORMATOS.md). Fontes livres substitutas; grafias impressas preservadas, revisão humana pendente. Sem produção.

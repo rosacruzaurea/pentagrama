@@ -120,3 +120,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## Os sinais poderosos: formatos para revisão
 
 [PDF recomposto e EPUB integral](docs/SINAIS-PODEROSOS-FORMATOS.md) da edição de 2010; 58 folhas com fontes livres substitutas, original preservado. DOCX e fontes arquivados, leitura em três tamanhos e regeneração verificadas. ISBNs divergentes e erros impressos preservados e sinalizados. Sem revisão linguística geral, aceite editorial ou produção.
+
+## A senda libertadora: formatos para revisão
+
+[PDF recomposto e EPUB integral](docs/SENDA-LIBERTADORA-FORMATOS.md) da edição de 2012; 130 folhas com fontes livres substitutas, original preservado. DOCX e fontes arquivados, leitura em três tamanhos e regeneração verificadas. Grafias impressas preservadas e sinalizadas. Sem revisão linguística geral, aceite editorial ou produção.
