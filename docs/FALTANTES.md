@@ -283,3 +283,7 @@ Primeira edição digital, de 2018, de J. van Rijckenborgh, com prefácio de Cat
 ### L040: formatos integrais
 
 Segunda edição brasileira revisada e corrigida, de 2003, de J. van Rijckenborgh. PDF textual original de 74 folhas preservado; EPUB refluível com oito capítulos, índice e quatro notas navegáveis. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](REMEDIO-UNIVERSAL-FORMATOS.md). Revisão humana pendente; sem produção.
+
+### L046: formatos integrais
+
+Primeira edição eBook, de 2016, do Lectorium Rosicrucianum, Série Renovação 1. PDF textual original de 63 folhas preservado; EPUB integral com navegação e legendas ampliáveis das figuras. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](SETE-RAIOS-FORMATOS.md). Revisão humana pendente; sem produção.

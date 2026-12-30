@@ -168,3 +168,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## O remédio universal: formatos para revisão
 
 [PDF textual e EPUB integral](docs/REMEDIO-UNIVERSAL-FORMATOS.md); DOCX e fontes arquivados. Revisão técnica não é revisão linguística ou aprovação editorial. Sem produção.
+
+## Os Sete Raios do Espírito e a transformação da vida humana: formatos para revisão
+
+[PDF textual e EPUB integral](docs/SETE-RAIOS-FORMATOS.md); DOCX e fontes arquivados. Revisão técnica não é revisão linguística ou aprovação editorial. Sem produção.

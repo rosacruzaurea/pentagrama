@@ -14,3 +14,6 @@ PDF SHA256 `c69ca33a8df85baab6f73eebee7d99c831639cb8255fad0ef6bd0f5d44b7744a`, e
 EPUB SHA256 `07efb93eeac66f17b1ac50704ed4cdde09e612e179bd4df84ab954894d5aabb4`, novo arquivo `/assets/media/07efb93eeac6-o-remedio-universal.epub`.
 Página `/produto/o-remedio-universal-ebook/` e aliases /produto/o-remedio-universal/ preservados. Sem nova página ou remoção de rota; sitemap preservado.
 [Cadastro](ACERVO-EPUB.csv). Somente PR/staging, sem merge ou produção. Recuperação por reversão do commit e republicação do artefato anterior preservado.
+
+## Publicação de revisão verificada
+Fonte `6c7de09`, staging `157ec6d`; [deploy](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52833037288), duas CIs e quatro HTTP200/hash conferidos. Produção intacta. Revisão editorial humana pendente; página web não inspecionada visualmente nesta etapa.
