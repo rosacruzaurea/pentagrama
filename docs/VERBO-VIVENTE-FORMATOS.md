@@ -25,3 +25,7 @@ EPUBCheck, Word/Writer e homologação universal de leitores não executados. Se
 - Página `/livros/o-verbo-vivente/` e aliases `/produto/o-verbo-vivente-ebook/` e `/produto/o-verbo-vivente/` preservados. Sem rota removida ou nova página/sitemap.
 - [Cadastro principal](ACERVO-EPUB.csv). DOCX bruto/estruturado, fontes e histórico no acervo interno.
 - Somente PR/staging, sem merge/produção. Recuperação por reversão do commit e republicação do artefato anterior.
+
+## Publicação de revisão verificada
+
+Fonte `3a525bab`, staging `6d2fe0da`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52667079474), duas CIs e cinco arquivos HTTP/hash conferidos. Produção anterior intacta. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/livros/o-verbo-vivente/). Revisão humana pendente.
