@@ -188,3 +188,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## Saúde e Espiritualidade: A Cura: formatos para revisão
 
 [PDF textual e EPUB integral](docs/SAUDE-CURA-FORMATOS.md); DOCX e fontes arquivados. Revisão técnica não é revisão linguística ou aprovação editorial. Sem produção.
+
+## Entre o silêncio e a luz: reflexões de uma jornada espiritual: formatos para revisão
+
+[PDF textual e EPUB do miolo sem capa](docs/ENTRE-SILENCIO-LUZ-FORMATOS.md); DOCX e fontes arquivados. Revisão técnica não é revisão linguística ou aprovação editorial. Sem produção.

@@ -303,3 +303,7 @@ Primeira edição digital, de 2020, do Lectorium Rosicrucianum, Série Renovaç�
 ### L051: formatos integrais
 
 Primeira edição Versão eBook, de 2018, do Lectorium Rosicrucianum, Série Renovação 2. PDF textual original de 65 folhas preservado; EPUB integral com sete capítulos, textos intercalados, apêndice e três notas navegáveis. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](SAUDE-CURA-FORMATOS.md). Revisão humana pendente; sem produção.
+
+### L052: formatos do miolo sem capa
+
+Série Renovação 6, Pentagrama Publicações. Rosto e expediente de 2025; ficha catalográfica de 2024. Autor individual não identificado nos créditos. PDF textual selecionado de 272 folhas preservado; EPUB com prefácio, 35 capítulos, bibliografia e 19 notas. Capa externa não fornecida. A página 232 da fonte tem uma frase interrompida, preservada sem completar por conjectura. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](ENTRE-SILENCIO-LUZ-FORMATOS.md). Revisão humana pendente; sem produção.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · Entre o silêncio e a luz: reflexões de uma jornada espiritual: EPUB do miolo sem capa
+
+- EPUB do miolo sem capa verificado; PDF textual selecionado preservado.
+- DOCX e fontes arquivados; [evidências e limites](docs/ENTRE-SILENCIO-LUZ-FORMATOS.md). Revisão humana pendente; sem produção.
+
 ## 2026.12.30 · Saúde e Espiritualidade: A Cura: EPUB integral
 
 - EPUB integral verificado; PDF textual original preservado.

@@ -14,3 +14,6 @@ PDF SHA256 `d9d6be5f9aa153d73a26cff7ba70853b0cfe13eb3a863834b6eddf4b9022c1e7`, e
 EPUB SHA256 `a02c67ecb2af7f2d6f9f1fee0de1f3efb2b9b51ea556d3bf152ea845fc5a2658`, novo arquivo `/assets/media/a02c67ecb2af-saude-e-espiritualidade-a-cura.epub`.
 Página `/livros/saude-e-espiritualidade-a-cura/` e aliases (nenhum registrado) preservados. Sem nova página ou remoção de rota; sitemap preservado.
 [Cadastro](ACERVO-EPUB.csv). Somente PR/staging, sem merge ou produção. Recuperação por reversão do commit e republicação do artefato anterior preservado.
+
+## Publicação de revisão verificada
+Fonte `fc6d356`, staging `597f1a7`; [deploy](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52854592677), duas CIs e 3 HTTP200/hash conferidos. Produção intacta. Revisão editorial humana pendente; página web não inspecionada visualmente nesta etapa.
