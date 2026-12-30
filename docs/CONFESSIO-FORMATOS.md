@@ -14,3 +14,6 @@ PDF SHA256 `2f04074de5c268754ace5d90724aaba33c1a250c4a6d344fc6ca19f9c859bcdc`, e
 EPUB SHA256 `7b3ca7a50d19e5bcf4ae6d7798fd6f87d8d26729039358cc55241060a3e0aef5`, novo arquivo `/assets/media/7b3ca7a50d19-a-confessio-da-fraternidade-da-rosacruz.epub`.
 Página `/produto/confessio-da-fraternidade-da-rosacruz-2/` e aliases (nenhum registrado) preservados. Sem nova página ou remoção de rota; sitemap preservado.
 [Cadastro](ACERVO-EPUB.csv). Somente PR/staging, sem merge ou produção. Recuperação por reversão do commit e republicação do artefato anterior preservado.
+
+## Publicação de revisão verificada
+Fonte `aed7dea`, staging `89f1bfe`; [deploy](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52848621083), duas CIs e 3 HTTP200/hash conferidos. Produção intacta. Revisão editorial humana pendente; página web não inspecionada visualmente nesta etapa.

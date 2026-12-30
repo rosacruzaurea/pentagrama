@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · A Busca da Nova Consciência: EPUB integral
+
+- EPUB integral verificado; PDF textual original preservado.
+- DOCX e fontes arquivados; [evidências e limites](docs/BUSCA-CONSCIENCIA-FORMATOS.md). Revisão humana pendente; sem produção.
+
 ## 2026.12.30 · A Confessio da Fraternidade da Rosacruz: EPUB integral
 
 - EPUB integral verificado; PDF integral com metadados identificados substitui amostra anterior.

@@ -180,3 +180,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## A Confessio da Fraternidade da Rosacruz: formatos para revisão
 
 [PDF textual e EPUB integral](docs/CONFESSIO-FORMATOS.md); DOCX e fontes arquivados. Revisão técnica não é revisão linguística ou aprovação editorial. Sem produção.
+
+## A Busca da Nova Consciência: formatos para revisão
+
+[PDF textual e EPUB integral](docs/BUSCA-CONSCIENCIA-FORMATOS.md); DOCX e fontes arquivados. Revisão técnica não é revisão linguística ou aprovação editorial. Sem produção.
