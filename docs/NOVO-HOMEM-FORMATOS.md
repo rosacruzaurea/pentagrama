@@ -14,3 +14,6 @@ PDF SHA256 `e313108ce5f0ca998857e6d379e61a26a014a2591986221913665557422dcc8e`, e
 EPUB SHA256 `1e173f7849512cf3f134313b3127a86e35bec43ec462b3a7a50507fed88d0da7`, novo arquivo `/assets/media/1e173f784951-o-novo-homem.epub`.
 Página `/produto/o-novo-homem/` e aliases /produto/o-novo-homem-ebook/ preservados. Sem nova página ou remoção de rota; sitemap preservado.
 [Cadastro](ACERVO-EPUB.csv). Somente PR/staging, sem merge ou produção. Recuperação por reversão do commit e republicação do artefato anterior preservado.
+
+## Publicação de revisão verificada
+Fonte `afa04a5`, staging `38b3a05`; [deploy](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52845464313), duas CIs e 4 HTTP200/hash conferidos. Produção intacta. Revisão editorial humana pendente; página web não inspecionada visualmente nesta etapa.

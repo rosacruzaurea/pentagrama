@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · A Confessio da Fraternidade da Rosacruz: EPUB integral
+
+- EPUB integral verificado; PDF integral com metadados identificados substitui amostra anterior.
+- DOCX e fontes arquivados; [evidências e limites](docs/CONFESSIO-FORMATOS.md). Revisão humana pendente; sem produção.
+
 ## 2026.12.30 · O novo homem: EPUB integral
 
 - EPUB integral verificado; PDF textual com restauração dirigida.

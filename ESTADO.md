@@ -176,3 +176,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## O novo homem: formatos para revisão
 
 [PDF textual e EPUB integral](docs/NOVO-HOMEM-FORMATOS.md); DOCX e fontes arquivados. Revisão técnica não é revisão linguística ou aprovação editorial. Sem produção.
+
+## A Confessio da Fraternidade da Rosacruz: formatos para revisão
+
+[PDF textual e EPUB integral](docs/CONFESSIO-FORMATOS.md); DOCX e fontes arquivados. Revisão técnica não é revisão linguística ou aprovação editorial. Sem produção.
