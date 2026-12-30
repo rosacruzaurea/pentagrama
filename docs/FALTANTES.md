@@ -231,3 +231,7 @@ PDF textual com mapeamento corrigido e EPUB integral verificado; DOCX bruto/estr
 ### L018: formatos integrais de 2013
 
 PDF textual com mapeamento corrigido e EPUB integral verificado; DOCX bruto/estruturado arquivados, originais preservados. [Escopo, verificação e pendências](NOVO-CADUCEU-FORMATOS.md). Sem capa externa no exemplar; erros já impressos exigem revisão editorial. Sem revisão linguística geral ou produção.
+
+### L019: formatos integrais de 2010
+
+Novo PDF textual recomposto e EPUB integral verificado; DOCX bruto/estruturado arquivados, original e restrições preservados. [Escopo, verificação e pendências](SINAIS-PODEROSOS-FORMATOS.md). Fontes livres substitutas; divergência de ISBN e erros impressos exigem revisão editorial. Sem revisão linguística geral ou produção.

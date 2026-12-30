@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · Os sinais poderosos: PDF recomposto e EPUB
+
+- Novo PDF textual de 58 folhas com fontes livres substitutas e EPUB integral; capas preservadas, original intacto.
+- DOCX bruto/estruturado e fontes arquivados; cadastro atualizado. [Escopo e limites](docs/SINAIS-PODEROSOS-FORMATOS.md). Divergência de ISBN e erros impressos sinalizados; sem produção.
+
 ## 2026.12.30 · O novo caduceu de Mercúrio: PDF textual e EPUB
 
 - PDF de 74 folhas com mapeamento textual corrigido, aparência preservada; EPUB com cinco capítulos, orações e 13 notas navegáveis.
