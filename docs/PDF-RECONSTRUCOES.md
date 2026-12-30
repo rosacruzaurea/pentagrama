@@ -28,3 +28,5 @@ As sete reconstruções autorizadas estão entregues como provas para revisão h
 Revisão em staging: abrir os sete downloads a partir de Livros, conferir o conteúdo e a aparência. Preservar noindex e ausência deCNAME no staging. Recuperação: reverter o commit desta ampliação porPR e republicar o artefato anterior. Nenhummerge automático.
 
 Atualização posterior: [O mistério das bem-aventuranças, PDF v2 e EPUB](MISTERIO-BEM-AVENTURANCAS-FORMATOS.md), com acento recuperado por cotejo da folha 58.
+
+Atualização posterior: [Dei gloria intacta, EPUB integral](DEI-GLORIA-FORMATOS.md), sem alteração do PDF/DOCX cotejado.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · Dei gloria intacta: EPUB integral
+
+- Fonte cotejada de 2003, índice e três notas navegáveis, texto integral verificado em três tamanhos.
+- PDF/DOCX anteriores preservados, EPUB/fontes arquivados e cadastro atualizado. [Escopo e limites](docs/DEI-GLORIA-FORMATOS.md). Sem produção.
+
 ## 2026.12.30 · O mistério das bem-aventuranças: PDF v2 e EPUB
 
 - EPUB integral refluível da fonte cotejada de 2007, com sumário e nota navegáveis.

@@ -68,3 +68,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## O mistério das bem-aventuranças: formatos para revisão
 
 [PDF v2 e EPUB integral](docs/MISTERIO-BEM-AVENTURANCAS-FORMATOS.md), acento corrigido por cotejo da folha 58, DOCX sincronizado e fontes arquivadas. Aceite editorial e produção continuam separados.
+
+## Dei gloria intacta: EPUB para revisão
+
+[EPUB integral](docs/DEI-GLORIA-FORMATOS.md), fonte cotejada de 2003; PDF e DOCX anteriores preservados. Três notas, índice e leitura ampliada verificados. Editáveis arquivados; uma grafia histórica pendente de decisão editorial. Sem produção.
