@@ -88,3 +88,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## Caos exterior, despertar interior: EPUB para revisão
 
 [EPUB integral](docs/CAOS-EXTERIOR-FORMATOS.md) da edição de 2021; PDF textual e DOCX bruto anteriores preservados. Texto, notas, sumário e imagens verificados; novo DOCX estruturado e editáveis arquivados. Inspeção visual amostral, sem revisão linguística geral ou aceite editorial. Produção intacta.
+
+## A grande revolução: formatos para revisão
+
+[EPUB integral](docs/GRANDE-REVOLUCAO-FORMATOS.md) da edição de 2011; PDF original e DOCX bruto preservados. Extração conciliada, notas, sumário e glossário verificados. DOCX estruturado e fontes arquivados. Inspeção visual amostral, sem revisão linguística geral ou aceite editorial. Produção intacta.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · A grande revolução: EPUB integral
+
+- PDF original de 178 folhas preservado; EPUB com 18 capítulos, glossário e notas. Extrações conciliadas e leitura em três tamanhos verificadas.
+- DOCX estruturado e editáveis arquivados; cadastro atualizado. [Escopo e limites](docs/GRANDE-REVOLUCAO-FORMATOS.md). Sem produção.
+
 ## 2026.12.30 · Caos exterior, despertar interior: EPUB integral
 
 - PDF textual de 418 folhas preservado. EPUB com 55 capítulos, 66 notas/67 chamadas, ilustrações e leitura em três tamanhos verificados.

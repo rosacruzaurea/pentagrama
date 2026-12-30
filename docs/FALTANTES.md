@@ -203,3 +203,7 @@ PDF textual com mapeamento corrigido e EPUB integral verificados; DOCX bruto/est
 ### L004: formatos integrais de 2021
 
 PDF textual preservado e EPUB integral verificado; DOCX bruto/estruturado e editáveis arquivados. [Escopo, verificação e pendências editoriais](CAOS-EXTERIOR-FORMATOS.md). Sem revisão geral de português nem produção.
+
+### L008: formatos integrais de 2011
+
+PDF original textual preservado e EPUB integral verificado; extração conciliada em DOCX estruturado, além do bruto histórico. [Escopo, verificação e pendências](GRANDE-REVOLUCAO-FORMATOS.md). Sem revisão geral de português nem produção.
