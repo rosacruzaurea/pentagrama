@@ -112,3 +112,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## O novo sinal: formatos para revisão
 
 [PDF textual e EPUB integral](docs/NOVO-SINAL-FORMATOS.md) da edição de 2014; 180 letras recuperadas no mapeamento, aparência de 164 folhas preservada. DOCX e fontes arquivados, leitura em três tamanhos e regeneração verificadas. Fonte sem capa externa; erros impressos preservados e sinalizados. Sem revisão linguística geral, aceite editorial ou produção.
+
+## O novo caduceu de Mercúrio: formatos para revisão
+
+[PDF textual e EPUB integral](docs/NOVO-CADUCEU-FORMATOS.md) da edição de 2013; 63 letras recuperadas no mapeamento, aparência de 74 folhas preservada. DOCX e fontes arquivados, leitura em três tamanhos e regeneração verificadas. Fonte sem capa externa; erros impressos preservados e sinalizados. Sem revisão linguística geral, aceite editorial ou produção.

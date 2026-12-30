@@ -227,3 +227,7 @@ PDF com miolo em texto e EPUB integral; DOCX bruto/cotejado e fontes arquivados.
 ### L016: formatos integrais de 2014
 
 PDF textual com mapeamento corrigido e EPUB integral verificado; DOCX bruto/estruturado arquivados, originais preservados. [Escopo, verificação e pendências](NOVO-SINAL-FORMATOS.md). Sem capa externa no exemplar; erros já impressos exigem revisão editorial. Sem revisão linguística geral ou produção.
+
+### L018: formatos integrais de 2013
+
+PDF textual com mapeamento corrigido e EPUB integral verificado; DOCX bruto/estruturado arquivados, originais preservados. [Escopo, verificação e pendências](NOVO-CADUCEU-FORMATOS.md). Sem capa externa no exemplar; erros já impressos exigem revisão editorial. Sem revisão linguística geral ou produção.
