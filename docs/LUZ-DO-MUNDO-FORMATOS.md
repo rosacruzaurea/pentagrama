@@ -14,3 +14,6 @@ PDF SHA256 `74c8b183fbbacbdb17064af32d5e4fa5e532073ca8dd3e9d209387cf84209006`, e
 EPUB SHA256 `c3d7cbea9d161715803d6675f3fbe60e01ef42cfde1e426bcade0cc9060b4990`, novo arquivo `/assets/media/c3d7cbea9d16-a-luz-do-mundo.epub`.
 Página `/produto/luz-do-mundo-ebook/` e aliases /produto/luz-do-mundo/ preservados. Sem nova página ou remoção de rota; sitemap preservado.
 [Cadastro](ACERVO-EPUB.csv). Somente PR/staging, sem merge ou produção. Recuperação por reversão do commit e republicação do artefato anterior preservado.
+
+## Publicação de revisão verificada
+Fonte `6864957`, staging `91b4f55`; [deploy](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52813246933), duas CIs e quatro HTTP200/hash conferidos. Produção intacta. Revisão editorial humana pendente; página web não inspecionada visualmente nesta etapa.

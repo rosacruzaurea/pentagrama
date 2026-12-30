@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · A Gnose em sua atual manifestação: EPUB integral
+
+- EPUB integral verificado; PDF textual original preservado.
+- DOCX e fontes arquivados; [evidências e limites](docs/GNOSE-ATUAL-FORMATOS.md). Revisão humana pendente; sem produção.
+
 ## 2026.12.30 · A luz do mundo: EPUB integral
 
 - EPUB integral verificado; PDF textual original preservado.

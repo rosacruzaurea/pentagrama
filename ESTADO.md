@@ -156,3 +156,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## A luz do mundo: formatos para revisão
 
 [PDF textual preservado e EPUB integral](docs/LUZ-DO-MUNDO-FORMATOS.md); DOCX e fontes arquivados. Revisão técnica não é revisão linguística ou aprovação editorial. Sem produção.
+
+## A Gnose em sua atual manifestação: formatos para revisão
+
+[PDF textual preservado e EPUB integral](docs/GNOSE-ATUAL-FORMATOS.md); DOCX e fontes arquivados. Revisão técnica não é revisão linguística ou aprovação editorial. Sem produção.

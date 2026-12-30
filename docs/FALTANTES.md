@@ -271,3 +271,7 @@ Quarta edição brasileira, de 2011, comentada por J. van Rijckenborgh. PDF text
 ### L034: formatos integrais
 
 Segunda edição brasileira, de 2012, de J. van Rijckenborgh. PDF textual original de 90 folhas preservado; EPUB refluível com notas, sumário e glossário navegáveis. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](LUZ-DO-MUNDO-FORMATOS.md). Revisão humana pendente; sem produção.
+
+### L035: formatos integrais
+
+Segunda edição brasileira, de 2007, de J. van Rijckenborgh, corrigida e revisada pela edição holandesa de 1989. PDF textual original de 290 folhas preservado; EPUB refluível com notas, sumário e glossário navegáveis. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](GNOSE-ATUAL-FORMATOS.md). Revisão humana pendente; sem produção.
