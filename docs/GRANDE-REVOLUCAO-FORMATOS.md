@@ -15,7 +15,7 @@ J. van Rijckenborgh e Catharose de Petri. Segunda edição, Lectorium Rosicrucia
 
 Não foi feita revisão geral de português nem cotejo visual integral. Preservados os problemas impressos, como “pre-cedida”, “Em seu conjuntos” e um título do catálogo com “no dias atuais”. A autoria incorreta nos metadados do PDF não foi alterada; os créditos do EPUB/DOCX seguem a folha de rosto. O texto selecionável do PDF pode variar conforme o extrator; as recuperações estão no EPUB/DOCX derivado, não no original.
 
-EPUBCheck, Word/Writer e homologação universal de leitores não executados. Navegador de testes web indisponível na etapa, sem nova inspeção visual da página. Capas permanecem como imagens, sem transcrição integral. Original editorial editável da editora não confirmado. Prova técnica não é aprovação editorial, revisão linguística ou autorização de produção.
+EPUBCheck, Word/Writer e homologação universal de leitores não executados. Não foi executada nova inspeção visual da página web nesta etapa. Capas permanecem como imagens, sem transcrição integral. Original editorial editável da editora não confirmado. Prova técnica não é aprovação editorial, revisão linguística ou autorização de produção.
 
 ## Arquivos e recuperação
 
@@ -24,3 +24,7 @@ EPUBCheck, Word/Writer e homologação universal de leitores não executados. Na
 - Página `/livros/a-grande-revolucao/` e aliases `/produto/a-grande-revolucao-ebook/` e `/produto/grande-revolucao/` preservados. Sem rota removida ou nova página/sitemap.
 - [Cadastro principal](ACERVO-EPUB.csv). DOCX bruto/estruturado, fontes e histórico no acervo interno.
 - Somente PR/staging, sem merge/produção. Recuperação por reversão do commit e republicação do artefato anterior.
+
+## Publicação de revisão verificada
+
+Fonte `d629eb4d`, staging `8dfd954e`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52663530350), duas CIs e cinco arquivos HTTP/hash conferidos. Produção anterior intacta. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/livros/a-grande-revolucao/). Revisão humana pendente.
