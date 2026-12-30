@@ -92,3 +92,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## A grande revolução: formatos para revisão
 
 [EPUB integral](docs/GRANDE-REVOLUCAO-FORMATOS.md) da edição de 2011; PDF original e DOCX bruto preservados. Extração conciliada, notas, sumário e glossário verificados. DOCX estruturado e fontes arquivados. Inspeção visual amostral, sem revisão linguística geral ou aceite editorial. Produção intacta.
+
+## O Verbo Vivente: formatos para revisão
+
+[PDF textual e EPUB integral](docs/VERBO-VIVENTE-FORMATOS.md) da edição de 2006; 185 letras recuperadas no mapeamento, aparência de 256 folhas preservada. DOCX e fontes arquivados, leitura em três tamanhos e regeneração verificadas. Fonte sem capa externa; sem revisão linguística geral ou aceite editorial. Produção intacta.

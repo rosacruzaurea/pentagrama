@@ -207,3 +207,7 @@ PDF textual preservado e EPUB integral verificado; DOCX bruto/estruturado e edit
 ### L008: formatos integrais de 2011
 
 PDF original textual preservado e EPUB integral verificado; extração conciliada em DOCX estruturado, além do bruto histórico. [Escopo, verificação e pendências](GRANDE-REVOLUCAO-FORMATOS.md). Sem revisão geral de português nem produção.
+
+### L010: formatos integrais de 2006
+
+PDF textual com mapeamento corrigido e EPUB integral verificado; DOCX bruto/estruturado arquivados, originais preservados. [Escopo, verificação e pendências](VERBO-VIVENTE-FORMATOS.md). Sem capa externa no exemplar, revisão linguística geral ou produção.

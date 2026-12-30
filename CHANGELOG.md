@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · O Verbo Vivente: PDF textual e EPUB
+
+- PDF de 256 folhas com mapeamento de ligaturas corrigido, aparência preservada; EPUB com 46 capítulos e cinco notas.
+- DOCX bruto/estruturado e editáveis arquivados; cadastro atualizado. [Escopo e limites](docs/VERBO-VIVENTE-FORMATOS.md). Sem produção.
+
 ## 2026.12.30 · A grande revolução: EPUB integral
 
 - PDF original de 178 folhas preservado; EPUB com 18 capítulos, glossário e notas. Extrações conciliadas e leitura em três tamanhos verificadas.
