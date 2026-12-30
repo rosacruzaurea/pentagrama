@@ -172,3 +172,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## Os Sete Raios do Espírito e a transformação da vida humana: formatos para revisão
 
 [PDF textual e EPUB integral](docs/SETE-RAIOS-FORMATOS.md); DOCX e fontes arquivados. Revisão técnica não é revisão linguística ou aprovação editorial. Sem produção.
+
+## O novo homem: formatos para revisão
+
+[PDF textual e EPUB integral](docs/NOVO-HOMEM-FORMATOS.md); DOCX e fontes arquivados. Revisão técnica não é revisão linguística ou aprovação editorial. Sem produção.

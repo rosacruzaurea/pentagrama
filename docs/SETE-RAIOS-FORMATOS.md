@@ -14,3 +14,6 @@ PDF SHA256 `e583a0e31942a99a07b743271f7f19f3ae103d231ad3942cac3fc5490953a44d`, e
 EPUB SHA256 `f84d129b50c3fa4d7b2169130884701f8c19d034f82f6f7cd3789b154d68143e`, novo arquivo `/assets/media/f84d129b50c3-os-sete-raios-do-espirito.epub`.
 Página `/produto/os-sete-raios-do-espirito-e-transformacao-da-vida-humana/` e aliases (nenhum registrado) preservados. Sem nova página ou remoção de rota; sitemap preservado.
 [Cadastro](ACERVO-EPUB.csv). Somente PR/staging, sem merge ou produção. Recuperação por reversão do commit e republicação do artefato anterior preservado.
+
+## Publicação de revisão verificada
+Fonte `139349a`, staging `8c29bce`; [deploy](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52837341311), duas CIs e 3 HTTP200/hash conferidos. Produção intacta. Revisão editorial humana pendente; página web não inspecionada visualmente nesta etapa.
