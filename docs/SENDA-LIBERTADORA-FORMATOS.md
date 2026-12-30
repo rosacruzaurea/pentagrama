@@ -25,3 +25,7 @@ Capas, símbolo e fotografia são imagens, não texto editável. DOCX estruturad
 - Página `/livros/a-senda-libertadora-da-rosa-cruz/` e aliases `/produto/senda-libertadora-da-rosa-cruz-ebook/` e `/produto/senda-libertadora-da-rosa-cruz/` preservados. Nenhuma página/rota removida; sitemap de páginas inalterado.
 - [Cadastro principal](ACERVO-EPUB.csv), DOCX bruto/estruturado, fontes e histórico preservados.
 - Somente PR/staging. Recuperação por reversão do commit e republicação do artefato anterior. Sem merge ou produção.
+
+## Publicação de revisão verificada
+
+Fonte `fef4f7d3`, staging `85672a13`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52722565212), duas CIs e cinco arquivos HTTP/hash conferidos. Produção anterior intacta. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/livros/a-senda-libertadora-da-rosa-cruz/). Revisão humana pendente.
