@@ -148,3 +148,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## A Tríplice Aliança da Luz: formatos para revisão
 
 [PDF textual e EPUB integral](docs/TRIPLICE-ALIANCA-FORMATOS.md), edição de 2014,72 folhas sem capa externa. DOCX/editáveis arquivados; leitura em três tamanhos e regeneração verificadas. Sem revisão linguística geral ou aceite editorial; produção intacta.
+
+## O Nuctemeron de Apolônio de Tiana: formatos para revisão
+
+[PDF textual preservado e EPUB integral](docs/NUCTEMERON-FORMATOS.md); DOCX e fontes arquivados. Revisão técnica não é revisão linguística ou aprovação editorial. Sem produção.

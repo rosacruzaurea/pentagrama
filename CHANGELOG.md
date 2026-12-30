@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · O Nuctemeron de Apolônio de Tiana: EPUB integral
+
+- EPUB integral verificado; PDF textual original preservado.
+- DOCX e fontes arquivados; [evidências e limites](docs/NUCTEMERON-FORMATOS.md). Revisão humana pendente; sem produção.
+
 ## 2026.12.30 · A Tríplice Aliança da Luz: PDF e EPUB
 
 - PDF de 72 folhas com aparência preservada e mapeamento textual corrigido; EPUB integral com notas e sumário.

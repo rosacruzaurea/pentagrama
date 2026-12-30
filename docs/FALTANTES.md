@@ -263,3 +263,7 @@ PDF original textual preservado e EPUB integral verificado; extração conciliad
 ### L031: formatos integrais de 2014
 
 PDF textual com aparência preservada e EPUB integral verificados. DOCX bruto/estruturado e editáveis arquivados. [Escopo e pendências](TRIPLICE-ALIANCA-FORMATOS.md). Fonte sem capa externa; revisão humana pendente. Semprodução.
+
+### L033: formatos integrais
+
+Quarta edição brasileira, de 2011, comentada por J. van Rijckenborgh. PDF textual original de 162 folhas preservado; EPUB refluível com notas, sumário e glossário navegáveis. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](NUCTEMERON-FORMATOS.md). Revisão humana pendente; sem produção.

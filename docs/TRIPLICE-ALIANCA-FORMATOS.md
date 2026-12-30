@@ -15,3 +15,6 @@ PDF SHA256 `d154cee3d2425156337ef41caf062e9ac0250d82bc6fa6f98252f466da763aa3`; e
 Novo EPUB SHA256 `30a2f9a37415fde1101ec1ce7f65ebf0ed96442364f6eb22cf1e0af9ae6d998d`, em `/assets/media/30a2f9a37415-a-triplice-alianca-da-luz.epub`.
 Página `/produto/triplice-alianca-da-luz-ebook/` e alias `/produto/triplice-alianca-da-luz/` preservados, sem nova página ou remoção de rota. Sitemap preservado.
 [Cadastro](ACERVO-EPUB.csv). Somente PR/staging, sem merge/produção. Recuperação por reversão do commit e republicação do artefato anterior preservado.
+
+## Publicação de revisão verificada
+Fonte `bafa3b0`, staging `78fe8bf`; [deploy](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52810370700), duas CIs e quatro HTTP200/hash conferidos. Produção intacta. Revisão editorial humana pendente; página web não inspecionada visualmente nesta etapa.
