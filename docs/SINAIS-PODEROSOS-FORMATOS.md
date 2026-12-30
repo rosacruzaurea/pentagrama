@@ -25,3 +25,7 @@ Capas e símbolo permanecem imagens, não texto recomposto. DOCX não reproduz d
 - Página `/livros/os-sinais-poderosos-do-conselho-de-deus/` e aliases `/produto/os-sinais-poderosos-do-conselho-de-deus-ebook/` e `/produto/os-sinais-poderosos-do-conselho-de-deus/` preservados. Nenhuma página ou rota removida; sitemap de páginas inalterado.
 - [Cadastro principal](ACERVO-EPUB.csv). DOCX bruto/estruturado, fontes e histórico preservados no acervo interno.
 - Somente PR/staging. Recuperação por reversão do commit e republicação do artefato anterior. Sem merge ou produção.
+
+## Publicação de revisão verificada
+
+Fonte `e97a85ae`, staging `1b54345b`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52713920031), duas CIs e cinco arquivos HTTP/hash conferidos. Produção anterior intacta. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/livros/os-sinais-poderosos-do-conselho-de-deus/). Revisão humana pendente.
