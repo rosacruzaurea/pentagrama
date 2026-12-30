@@ -20,3 +20,7 @@ EPUBCheck, Word/Writer e inspeção da página web em navegador não executados 
 - EPUB SHA256: `6672121a6e5b74f0910125e819108ed112099ca46124c5a8a4c5231c06aa5eb6`. Novo download `/assets/media/6672121a6e5b-filosofia-elementar-da-rosacruz-moderna.epub`.
 - Página `/livros/filosofia-elementar-da-rosacruz-moderna/` e aliases `/produto/filosofia-elementar-da-rosacruz-moderna-ebook/` e `/produto/filosofia-elementar-da-rosacruz-moderna/` preservados. Nenhuma URL removida ou nova página/sitemap.
 - [Cadastro principal](ACERVO-EPUB.csv). DOCX e fontes editáveis no acervo interno. Recuperação por reversão do commit e republicação do artefato anterior.
+
+## Publicação de revisão verificada
+
+Fonte `cc9ea978`, staging `ad0df4c5`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52687188683), duas CIs e cinco arquivos HTTP/hash conferidos. Produção anterior intacta. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/livros/filosofia-elementar-da-rosacruz-moderna/). Revisão humana pendente.
