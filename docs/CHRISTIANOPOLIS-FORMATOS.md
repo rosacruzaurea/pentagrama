@@ -22,3 +22,7 @@ EPUBCheck, Word/Writer e inspeção da página web em navegador não executados 
 - EPUB SHA256: `693cb8c7cd336c45e10c59f5d2d652ceccfada078b4dcc55fdf7e9af18aded4c`. Novo download `/assets/media/693cb8c7cd33-christianopolis.epub`.
 - Página `/livros/christianopolis/` e aliases `/produto/christianopolis-ebook/` e `/produto/christianopolis/` preservados. Nenhuma URL removida ou nova página/sitemap.
 - [Cadastro principal](ACERVO-EPUB.csv). DOCX e fontes editáveis no acervo interno. Recuperação por reversão do commit e republicação do artefato anterior.
+
+## Publicação de revisão verificada
+
+Fonte `b5142b5f`, staging `403627f3`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52700776777), duas CIs e cinco arquivos HTTP/hash conferidos. Produção anterior intacta. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/livros/christianopolis/). Revisão humana pendente.
