@@ -6,6 +6,10 @@ Site estático de livros, revistas e leituras LOGON.
 - Staging: https://rosacruzaurea.github.io/pentagrama-staging/
 - [Contexto técnico](ESTADO.md) · [Changelog](CHANGELOG.md) · [Pendências do acervo](docs/FALTANTES.md) · [Planejamento EPUB](docs/ACERVO-EPUB.md) · [SEO e indexação](docs/SEO.md)
 
+## Acervo prioritário para revisão
+
+[Fechamento técnico dos 35 livros com fonte utilizável](docs/ACERVO-PRIORITARIOS-FECHAMENTO.md): PDF/EPUB em staging, DOCX e editáveis arquivados; dois prioritários dependem de fonte. Revisão editorial e produção pendentes.
+
 ## Desenvolvimento
 
 Python 3.12+ e biblioteca padrão, sem framework ou backend:

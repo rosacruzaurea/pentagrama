@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.30 · Conferência geral do acervo prioritário
+
+- 35 conjuntos publicados em staging e conferidos; dois prioritários permanecem dependentes de fonte utilizável. [Mapa e limites](docs/ACERVO-PRIORITARIOS-FECHAMENTO.md).
+- CSV conciliado, incluindo autoria não identificada, anos divergentes e lacuna da fonte de Entre o silêncio e a luz. Preservados os campos históricos.
+- Fechamento somente documental: sem alteração de URLs, downloads, produção ou novos formatos fora do recorte.
+
 ## 2026.12.30 · Entre o silêncio e a luz: reflexões de uma jornada espiritual: EPUB do miolo sem capa
 
 - EPUB do miolo sem capa verificado; PDF textual selecionado preservado.

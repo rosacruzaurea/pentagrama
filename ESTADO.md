@@ -1,5 +1,9 @@
 # Contexto técnico
 
+## Estado vigente do lote prioritário
+
+[Conferência geral concluída](docs/ACERVO-PRIORITARIOS-FECHAMENTO.md): 35/37 com PDF textual e EPUB em staging; L007/L069 aguardam fonte utilizável. DOCX/editáveis arquivados. PR #13 permanece aberto, sem merge/produção. As descrições de fases abaixo são históricas quando divergirem deste fechamento. Próxima etapa: revisão editorial humana, não conversão automática de outros livros.
+
 - Stack: HTML/CSS/JavaScript, geração com Python 3.12+; sem backend ou banco.
 - Produção: `main` → GitHub Actions → `site/` → https://pentagrama.org.br/.
 - Staging: repositório `pentagrama-staging`, branch `gh-pages`, raiz; artefato com base `/pentagrama-staging`, `noindex` e sem domínio próprio.

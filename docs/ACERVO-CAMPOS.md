@@ -4,7 +4,7 @@ O controle principal é [ACERVO-EPUB.csv](ACERVO-EPUB.csv): uma linha por obra/t
 
 ## Dimensões independentes
 
-- `autor`, `fonte_autoria`, `serie`, `grupo_autoria`: autoria declarada no catálogo ou fonte bibliográfica identificada. Autoria coletiva não é autoria pessoal inferida. Obras comentadas podem estar creditadas ao comentador no catálogo. Coautorias contam uma única vez.
+- `autor`, `fonte_autoria`, `serie`, `grupo_autoria`: autoria declarada no catálogo ou fonte bibliográfica identificada. Autoria coletiva exige evidência; não deve ser usada como preenchimento automático quando os créditos não identificam autor. Série não equivale a autoria. Obras comentadas podem estar creditadas ao comentador no catálogo. Coautorias contam uma única vez.
 - Colunas preexistentes `pagina` até `observacao_extracao`: retrato do download auditado, não do melhor exemplar interno. `folhas_pdf` é a contagem do PDF público nessa auditoria; os campos antigos foram preservados. Registros externos não recebem URL ou download fictício.
 - `exemplar_publicado_editora_preservado`: presença de uma cópia publicada ou de exemplar interno/backup. Não comprova posse de original editorial editável.
 - `original_editorial_editavel_status`: status do arquivo de produção editorial, por exemplo InDesign ou Word de origem. Ausência de confirmação não equivale a perda. Um DOCX extraído ou reconstruído não passa a ser original da editora.

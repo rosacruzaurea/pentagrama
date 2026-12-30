@@ -14,3 +14,6 @@ PDF SHA256 `a12ee40333f03ebe2c254c956ed5c87393bd019c48f21d5caaa1f2ff501c3717`, e
 EPUB SHA256 `77c9eff0093250cd7d747c50db51974d35a1a0e2b63587cda876715f02890201`, novo arquivo `/assets/media/77c9eff00932-entre-o-silencio-e-a-luz-miolo.epub`.
 Página `/livros/entre-o-silencio-e-a-luz/` e aliases (nenhum registrado) preservados. Sem nova página ou remoção de rota; sitemap preservado.
 [Cadastro](ACERVO-EPUB.csv). Somente PR/staging, sem merge ou produção. Recuperação por reversão do commit e republicação do artefato anterior preservado.
+
+## Publicação de revisão verificada
+Fonte `e6fa9f2`, staging `4fdc2db`; [deploy](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52857196636), duas CIs e 3 HTTP200/hash conferidos. Produção intacta. Revisão editorial humana pendente; página web não inspecionada visualmente nesta etapa.

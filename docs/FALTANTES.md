@@ -1,5 +1,11 @@
 # Pentagrama: pendências do acervo de livros
 
+## Estado vigente das conversões, 30/12/2026
+
+[Conferência geral dos prioritários](ACERVO-PRIORITARIOS-FECHAMENTO.md): 35 de 37 com PDF textual e EPUB em staging; L007 e L069 dependem de fonte utilizável. DOCX/fontes arquivados. Revisão editorial pendente, inclusive as ressalvas próprias de cada exemplar. Restante do acervo fora desta etapa; sem produção.
+
+**As contagens abaixo são o inventário histórico datado dos downloads, não a disponibilidade atual no staging.** O CSV preserva aquelas colunas e registra o estado atual em campos separados.
+
 **Atualização editorial: 29/12/2026. Auditoria dos downloads: 22/12/2026.** Base do catálogo: commit `0b1d2b4596a19746cba9eee346e81a74a871362a`. Escopo:** 70 fichas da seção Livros = 69 livros/tomos + Agenda 2016**. Agenda excluída das contagens editoriais. Não é inventário completo dos lançamentos da editora.
 
 Esta revisão substitui a lista anterior para **livros**. Revistas/avisos abaixo conservam a data original. Esta atualização documental não altera PDFs, EPUBs, vínculos ou páginas. O lote separado de 29 correções de metadados está descrito em [PDF-METADADOS](PDF-METADADOS.md).
@@ -15,7 +21,7 @@ O [CSV principal](ACERVO-EPUB.csv) também reúne três registros externos ao ca
 
 As categorias se cruzam: os 6 PDFs sem texto são também amostras; dos 9 com OCR, 8 são integrais estruturais (um com duplicação) e 1 é amostra. Não somar essas listas como faltantes distintos. Integralidade não garante OCR correto nem EPUB pronto.
 
-[Inventário completo e método](ACERVO-EPUB.md) · [Planilha CSV dos 69 livros](ACERVO-EPUB.csv).
+[Inventário completo e método](ACERVO-EPUB.md) · [CSV de 72 obras: 69 do catálogo e três externas](ACERVO-EPUB.csv).
 
 ## 1. Sem arquivo de livro vinculado: 5
 
