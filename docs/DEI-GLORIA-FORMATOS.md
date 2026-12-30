@@ -25,3 +25,7 @@ Prova refluível da terceira edição brasileira revisada e corrigida de 2003, J
 - Novo EPUB: `/assets/media/6f9c28b75e21-dei-gloria-intacta.epub`.
 - Páginas mantidas: `/produto/o-misterio-iniciatico-cristao-dei-gloria-intacta-ebook/` e seu alias sem `-ebook`. Nenhuma URL removida.
 - Editáveis e histórico arquivados; controle em [ACERVO-EPUB.csv](ACERVO-EPUB.csv). PR/staging para revisão, sem merge ou produção. Recuperação por reversão do commit e republicação do artefato anterior.
+
+## Publicação de revisão verificada
+
+Fonte `6a92ddf3`, staging `8f27ff75`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52648537903), duas CIs e quatro arquivos HTTP/hash conferidos, incluindo o PDF preservado. Produção anterior intacta. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/produto/o-misterio-iniciatico-cristao-dei-gloria-intacta-ebook/). Revisão humana pendente.
