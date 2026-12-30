@@ -19,3 +19,7 @@ Prova integral da segunda edição revista e corrigida de 2006, de J. van Rijcke
 - Novo EPUB: `/assets/media/f2e181b7c7f3-nao-ha-espaco-vazio.epub`.
 - Mesmas páginas: `/produto/nao-ha-espaco-vazio-ebook/` e alias `/produto/nao-ha-espaco-vazio/`, com aviso de prova e link EPUB. Nenhuma URL removida.
 - Controle principal: [ACERVO-EPUB.csv](ACERVO-EPUB.csv). Editáveis, provas e histórico no acervo interno. Revisão em PR/staging; produção depende de autorização específica de merge. Recuperação por reversão do commit e republicação do artefato anterior.
+
+## Publicação de revisão verificada
+
+Fonte `1141f43`, staging `f2ab9bc`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52640805513), duas CIs aprovadas e quatro arquivos HTTP/hash conferidos. Produção anterior preservada. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/produto/nao-ha-espaco-vazio-ebook/). Prova técnica; revisão humana pendente.
