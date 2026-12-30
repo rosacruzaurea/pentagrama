@@ -267,3 +267,7 @@ PDF textual com aparência preservada e EPUB integral verificados. DOCX bruto/es
 ### L033: formatos integrais
 
 Quarta edição brasileira, de 2011, comentada por J. van Rijckenborgh. PDF textual original de 162 folhas preservado; EPUB refluível com notas, sumário e glossário navegáveis. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](NUCTEMERON-FORMATOS.md). Revisão humana pendente; sem produção.
+
+### L034: formatos integrais
+
+Segunda edição brasileira, de 2012, de J. van Rijckenborgh. PDF textual original de 90 folhas preservado; EPUB refluível com notas, sumário e glossário navegáveis. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](LUZ-DO-MUNDO-FORMATOS.md). Revisão humana pendente; sem produção.

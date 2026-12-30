@@ -14,3 +14,6 @@ PDF SHA256 `f2692ae2bce2b8643b505108522b38f4c8fc139e23ff2919e88b87a88c5c0a83`, e
 EPUB SHA256 `4a2a80e2b1ad808876299ab24ceddec0e8860d6661c774931808fb6523f79258`, novo arquivo `/assets/media/4a2a80e2b1ad-o-nuctemeron-de-apolonio-de-tiana.epub`.
 Página `/produto/o-nuctemeron-de-apolonio-de-tiana-ebook/` e aliases /produto/o-nuctemeron-de-apolonio-de-tiana/ preservados. Sem nova página ou remoção de rota; sitemap preservado.
 [Cadastro](ACERVO-EPUB.csv). Somente PR/staging, sem merge ou produção. Recuperação por reversão do commit e republicação do artefato anterior preservado.
+
+## Publicação de revisão verificada
+Fonte `58232ce`, staging `ecf17a1`; [deploy](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52812030590), duas CIs e quatro HTTP200/hash conferidos. Produção intacta. Revisão editorial humana pendente; página web não inspecionada visualmente nesta etapa.
