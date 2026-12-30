@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · A veste-de-luz: PDF restaurado e EPUB
+
+- PDF de 66 folhas com 52 restaurações dirigidas e EPUB integral da edição eBook de 2017.
+- DOCX bruto/estruturado e fontes arquivados; cadastro atualizado. [Escopo e pendências](docs/VESTE-DE-LUZ-FORMATOS.md). Erros tipográficos remanescentes sinalizados; sem produção.
+
 ## 2026.12.30 · A senda libertadora: PDF recomposto e EPUB
 
 - Novo PDF textual de 130 folhas com fontes livres substitutas e EPUB integral; capas/fotografia preservadas, original intacto.

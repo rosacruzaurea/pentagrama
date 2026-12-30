@@ -124,3 +124,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## A senda libertadora: formatos para revisão
 
 [PDF recomposto e EPUB integral](docs/SENDA-LIBERTADORA-FORMATOS.md) da edição de 2012; 130 folhas com fontes livres substitutas, original preservado. DOCX e fontes arquivados, leitura em três tamanhos e regeneração verificadas. Grafias impressas preservadas e sinalizadas. Sem revisão linguística geral, aceite editorial ou produção.
+
+## A veste-de-luz: formatos para revisão
+
+[PDF restaurado e EPUB integral](docs/VESTE-DE-LUZ-FORMATOS.md) da edição eBook de 2017. 52 restaurações confirmadas; 66 folhas e fontes originais preservadas fora das linhas corrigidas. DOCX/fontes arquivados, leitura em três tamanhos e regeneração verificadas. Falhas impressas restantes sinalizadas. Sem revisão linguística geral, aceite editorial ou produção.

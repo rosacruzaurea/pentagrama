@@ -239,3 +239,7 @@ Novo PDF textual recomposto e EPUB integral verificado; DOCX bruto/estruturado a
 ### L020: formatos integrais de 2012
 
 Novo PDF textual recomposto e EPUB integral verificado; DOCX bruto/estruturado arquivados, original e restrições preservados. [Escopo e pendências](SENDA-LIBERTADORA-FORMATOS.md). Fontes livres substitutas; grafias impressas preservadas, revisão humana pendente. Sem produção.
+
+### L021: formatos integrais de 2017
+
+PDF textual com 52 restaurações dirigidas e EPUB integral verificado; DOCX bruto/estruturado arquivados. Originais preservados. [Escopo e pendências](VESTE-DE-LUZ-FORMATOS.md). Revisão editorial das restaurações e das falhas impressas restantes pendente. Sem produção.
