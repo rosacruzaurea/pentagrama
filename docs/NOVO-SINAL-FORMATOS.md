@@ -24,3 +24,7 @@ A fonte não inclui capa externa, e nenhuma foi inventada. DOCX não reproduz di
 - Página `/livros/o-novo-sinal/` e aliases `/produto/o-novo-sinal-ebook/` e `/produto/o-novo-sinal/` preservados. Nenhuma página ou rota removida; sitemap de páginas inalterado.
 - [Cadastro principal](ACERVO-EPUB.csv). DOCX bruto/estruturado, fontes e histórico preservados no acervo interno.
 - Somente PR/staging. Recuperação por reversão do commit e republicação do artefato anterior. Sem merge ou produção.
+
+## Publicação de revisão verificada
+
+Fonte `d71e0c37`, staging `bfc5fe19`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52705461645), duas CIs e cinco arquivos HTTP/hash conferidos. Produção anterior intacta. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/livros/o-novo-sinal/). Revisão humana pendente.
