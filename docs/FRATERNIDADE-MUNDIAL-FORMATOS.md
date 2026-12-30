@@ -24,3 +24,7 @@ Não é cotejo visual integral com a edição original nem revisão geral de por
 - Página `/produto/fraternidade-mundial-da-rosa-cruz-ebook/` e alias `/produto/fraternidade-mundial-da-rosa-cruz/` preservados. Nenhuma página/rota removida; sitemap de páginas inalterado.
 - [Cadastro principal](ACERVO-EPUB.csv). Versões, DOCX bruto/estruturado e fontes preservados no acervo.
 - Apenas PR/staging. Recuperação por reversão do commit e republicação do artefato anterior. Sem merge ou produção.
+
+## Publicação de revisão verificada
+
+Fonte `065f9511`, staging `4905e4fe`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52732081620), duas CIs e quatro arquivos HTTP/hash conferidos. Produção anterior intacta. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/produto/fraternidade-mundial-da-rosa-cruz-ebook/). Revisão humana pendente.
