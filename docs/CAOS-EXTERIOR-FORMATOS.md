@@ -26,3 +26,7 @@ EPUBCheck, Word/Writer e homologação universal de leitores não executados. Na
 - Página preservada: `/livros/caos-exterior-despertar-interior/`. Nenhuma URL removida e nenhum novo caminho de página/sitemap.
 - Cadastro em [ACERVO-EPUB.csv](ACERVO-EPUB.csv). DOCX bruto/estruturado, fontes e histórico conservados no acervo interno.
 - PR/staging autorizados, sem merge ou produção. Recuperação por reversão do commit e republicação do artefato anterior.
+
+## Publicação de revisão verificada
+
+Fonte `9e326852`, staging `669f5ca6`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52660204187), duas CIs e três arquivos HTTP/hash conferidos. Produção anterior intacta. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/livros/caos-exterior-despertar-interior/). Revisão humana pendente.
