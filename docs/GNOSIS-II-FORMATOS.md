@@ -25,3 +25,7 @@ Prova refluível da recomposição cotejada de A Arquignosis Egípcia e o seu ch
 - Novo EPUB: `/assets/media/2663fdd79572-gnosis-original-egipcia-tomo-2.epub`.
 - Página `/produto/gnosis-original-egipcia-tomo-2-ebook/` e alias sem `-ebook` preservados. Nenhuma URL removida.
 - Editáveis e histórico arquivados; controle em [ACERVO-EPUB.csv](ACERVO-EPUB.csv). PR/staging para revisão, sem merge ou produção. Recuperação por reversão do commit e republicação do artefato anterior.
+
+## Publicação de revisão verificada
+
+Fonte `11df0bfa`, staging `7db53b0c`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52651762799), duas CIs e quatro arquivos HTTP/hash conferidos, incluindo PDF preservado. Produção anterior intacta. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/produto/gnosis-original-egipcia-tomo-2-ebook/). Revisão humana pendente.
