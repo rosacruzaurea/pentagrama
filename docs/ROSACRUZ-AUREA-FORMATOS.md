@@ -29,3 +29,7 @@ O PDF já era digital e textual. Foram corrigidos apenas 38 mapas ToUnicode: 545
 - Página preservada: `/livros/rosacruz-aurea-uma-escola-iniciatica-para-o-seculo-xxi/`. Nenhuma URL removida; sem alteração do sitemap de páginas.
 - Cadastro em [ACERVO-EPUB.csv](ACERVO-EPUB.csv), editáveis e versões no arquivo interno. Original editorial editável da editora não confirmado.
 - PR/staging autorizados para revisão; sem merge nem produção. Recuperação por reversão do commit e republicação do artefato anterior.
+
+## Publicação de revisão verificada
+
+Fonte `b592de2b`, staging `2e0f72d9`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52656875585), duas CIs e três arquivos HTTP/hash conferidos. Produção anterior intacta. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/livros/rosacruz-aurea-uma-escola-iniciatica-para-o-seculo-xxi/). Revisão humana pendente.
