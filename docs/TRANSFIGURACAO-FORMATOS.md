@@ -18,3 +18,7 @@ Não revisão geral de português nem cotejo visual integral. Redação, grafia 
 - EPUB SHA256: `efa89af3a9f9570e017a970ffc2ac1a759960f666c580a85c145f1abd8e1ae78`. Novo download `/assets/media/efa89af3a9f9-transfiguracao.epub`.
 - Página `/livros/transfiguracao/` e aliases `/produto/transfiguracao-ebook/` e `/produto/transfiguracao/` preservados. Sem remoção de URL ou nova página/sitemap.
 - [Cadastro principal](ACERVO-EPUB.csv). DOCX bruto/estruturado e fontes no acervo interno. Recuperação por reversão do commit e republicação do artefato anterior.
+
+## Publicação de revisão verificada
+
+Fonte `97b7e837`, staging `3818bf29`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52668887333), duas CIs e cinco arquivos HTTP/hash conferidos. Produção anterior intacta. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/livros/transfiguracao/). Revisão humana pendente.
