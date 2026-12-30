@@ -80,3 +80,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## Gnosis IV: EPUB para revisão
 
 [EPUB integral](docs/GNOSIS-IV-FORMATOS.md) da fonte cotejada de 1991; PDF/DOCX preservados. Texto completo, dez notas, índice e leitura ampliada verificados. Editáveis arquivados; duplicação de páginas, ressalvas históricas e revisão humana pendentes. Sem produção.
+
+## Rosacruz Áurea: formatos integrais para revisão
+
+[PDF textual e EPUB](docs/ROSACRUZ-AUREA-FORMATOS.md), edição de 2025. Mapeamento corrigido sem alteração visual, texto estruturado e navegação verificados. Editáveis arquivados; sem revisão linguística geral ou aceite editorial. Produção intacta.

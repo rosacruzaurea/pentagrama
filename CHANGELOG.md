@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · Rosacruz Áurea: PDF textual corrigido e EPUB
+
+- 545 ligaturas recuperadas, aparência das 180 folhas preservada. EPUB integral com 24 notas, sumário e leitura em três tamanhos verificados.
+- DOCX bruto/estruturado e fontes arquivados; cadastro atualizado. [Escopo e limites](docs/ROSACRUZ-AUREA-FORMATOS.md). Sem produção.
+
 ## 2026.12.30 · Gnosis IV: EPUB integral
 
 - Fonte cotejada de 1991, índice, dez notas com 14 chamadas e texto integral verificados em três tamanhos.

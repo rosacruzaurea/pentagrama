@@ -195,3 +195,7 @@ O conteúdo identificado era somente “Temporariamente indisponível”. Preser
 ## Limites
 
 Conferência técnica e reconciliação de exemplares; não leitura editorial palavra a palavra de todos os livros. Catálogo, downloads, integralidade, edição, representação gráfica e direito de publicação são campos distintos. Não afirma cobertura de lançamentos ainda fora do site. As novas reconstruções internas estão discriminadas acima; conversão EPUB e publicação são etapas separadas, não executadas por esta atualização documental. Sem URLs novas, alteradas ou removidas no site.
+
+### L001: formatos integrais de 2025
+
+PDF textual com mapeamento corrigido e EPUB integral verificados; DOCX bruto/estruturado e fontes arquivados. Inspeção visual amostral, sem revisão geral de português; original editorial editável não confirmado. [Escopo e limites](ROSACRUZ-AUREA-FORMATOS.md). Sem produção.
