@@ -299,3 +299,7 @@ Primeira edição digital, de 2017, de J. van Rijckenborgh. PDF textual integral
 ### L050: formatos integrais
 
 Primeira edição digital, de 2020, do Lectorium Rosicrucianum, Série Renovação 3. PDF textual original de 83 folhas preservado; EPUB integral com dez capítulos, textos intercalados, apêndice e quinze notas navegáveis. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](BUSCA-CONSCIENCIA-FORMATOS.md). Revisão humana pendente; sem produção.
+
+### L051: formatos integrais
+
+Primeira edição Versão eBook, de 2018, do Lectorium Rosicrucianum, Série Renovação 2. PDF textual original de 65 folhas preservado; EPUB integral com sete capítulos, textos intercalados, apêndice e três notas navegáveis. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](SAUDE-CURA-FORMATOS.md). Revisão humana pendente; sem produção.

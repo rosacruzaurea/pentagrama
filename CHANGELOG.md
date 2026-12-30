@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · Saúde e Espiritualidade: A Cura: EPUB integral
+
+- EPUB integral verificado; PDF textual original preservado.
+- DOCX e fontes arquivados; [evidências e limites](docs/SAUDE-CURA-FORMATOS.md). Revisão humana pendente; sem produção.
+
 ## 2026.12.30 · A Busca da Nova Consciência: EPUB integral
 
 - EPUB integral verificado; PDF textual original preservado.

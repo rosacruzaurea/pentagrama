@@ -14,3 +14,6 @@ PDF SHA256 `7f002cc378a37f4ac958ebf967f741ccb989001cac16f085b948f5527af17e16`, e
 EPUB SHA256 `2cdd1f23f39b14489416b26798b4bd7e52982c81f4a4e4dc3489285720c71945`, novo arquivo `/assets/media/2cdd1f23f39b-a-busca-da-nova-consciencia.epub`.
 Página `/livros/a-busca-da-nova-consciencia/` e aliases (nenhum registrado) preservados. Sem nova página ou remoção de rota; sitemap preservado.
 [Cadastro](ACERVO-EPUB.csv). Somente PR/staging, sem merge ou produção. Recuperação por reversão do commit e republicação do artefato anterior preservado.
+
+## Publicação de revisão verificada
+Fonte `4991d1d`, staging `a30bf69`; [deploy](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52851656719), duas CIs e 3 HTTP200/hash conferidos. Produção intacta. Revisão editorial humana pendente; página web não inspecionada visualmente nesta etapa.
