@@ -25,3 +25,7 @@ Prova técnica da terceira edição revista e corrigida de 2007, J. van Rijckenb
 - Novo EPUB: `/assets/media/0e0309f90e48-misterio-bem-aventurancas.epub`.
 - Páginas mantidas: `/produto/o-misterio-das-bem-aventurancas-ebook/` e alias `/produto/o-misterio-das-bem-aventurancas/`. Nenhuma URL removida.
 - Controle: [ACERVO-EPUB.csv](ACERVO-EPUB.csv). Histórico/editáveis no acervo interno. PR e staging são revisão; produção depende de autorização de merge. Recuperação por reversão do commit e republicação do artefato anterior.
+
+## Publicação de revisão verificada
+
+Fonte `642dd8d`, staging `c23ad82`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52645880122), duas CIs e quatro arquivos HTTP/hash conferidos. Produção anterior preservada. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/produto/o-misterio-das-bem-aventurancas-ebook/). Revisão humana pendente.
