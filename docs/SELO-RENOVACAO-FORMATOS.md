@@ -24,3 +24,7 @@ Não houve revisão linguística geral nem cotejo visual integral. EPUBCheck, Wo
 - Página `/produto/o-selo-da-renovacao-ebook/` e alias `/produto/o-selo-da-renovacao/` preservados. Nenhuma página removida ou rota renomeada. Sitemap de páginas sem alteração.
 - [Cadastro principal](ACERVO-EPUB.csv). Originais, variantes e DOCX preservados no acervo.
 - Somente PR/staging. Retorno por reversão do commit e republicação do artefato anterior; sem merge ou produção.
+
+## Publicação de revisão verificada
+
+Fonte `a5ee5f5c`, staging `2b7fa88c`; [deploy concluído](https://github.com/rosacruzaurea/pentagrama-staging/actions/runs/52735843937), duas CIs e quatro arquivos HTTP/hash conferidos. Produção anterior intacta. [Página de revisão](https://rosacruzaurea.github.io/pentagrama-staging/produto/o-selo-da-renovacao-ebook/). Revisão humana pendente.
