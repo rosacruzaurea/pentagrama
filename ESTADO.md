@@ -96,3 +96,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## O Verbo Vivente: formatos para revisão
 
 [PDF textual e EPUB integral](docs/VERBO-VIVENTE-FORMATOS.md) da edição de 2006; 185 letras recuperadas no mapeamento, aparência de 256 folhas preservada. DOCX e fontes arquivados, leitura em três tamanhos e regeneração verificadas. Fonte sem capa externa; sem revisão linguística geral ou aceite editorial. Produção intacta.
+
+## Transfiguração: formatos para revisão
+
+[PDF textual e EPUB integral](docs/TRANSFIGURACAO-FORMATOS.md) da segunda edição de 2003. Autoria corrigida, 64 folhas preservadas; DOCX/fontes arquivados, leitura em três tamanhos e regeneração verificadas. Fonte sem capa externa; revisão humana pendente. Produção intacta.

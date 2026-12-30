@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · Transfiguração: PDF textual e EPUB
+
+- PDF textual de 64 folhas com autoria corrigida e aparência/texto preservados; EPUB integral, sete capítulos e duas notas.
+- DOCX bruto/estruturado e fontes arquivados; cadastro atualizado. [Escopo e limites](docs/TRANSFIGURACAO-FORMATOS.md). Sem produção.
+
 ## 2026.12.30 · O Verbo Vivente: PDF textual e EPUB
 
 - PDF de 256 folhas com mapeamento de ligaturas corrigido, aparência preservada; EPUB com 46 capítulos e cinco notas.
