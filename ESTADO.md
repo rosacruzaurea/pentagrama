@@ -104,3 +104,7 @@ PR13 ampliado com as provas verificadas de Shamballa, Não há espaço vazio, O 
 ## Filosofia elementar: formatos para revisão
 
 [PDF recomposto e EPUB integral](docs/FILOSOFIA-ELEMENTAR-FORMATOS.md) da quinta edição de 2003, 235 folhas cotejadas. DOCX/fontes arquivados, leitura em três tamanhos e regeneração verificadas. Redação e grafia preservadas; revisão editorial humana pendente. Sem produção.
+
+## Christianopolis: formatos para revisão
+
+[PDF recomposto e EPUB integral](docs/CHRISTIANOPOLIS-FORMATOS.md), edição de 1985, 121 folhas cotejadas. DOCX/fontes arquivados, leitura em três tamanhos e regeneração verificadas. Redação e grafia preservadas; revisão editorial humana pendente. Sem produção.

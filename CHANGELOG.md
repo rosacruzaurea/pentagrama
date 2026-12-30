@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 · Christianopolis: PDF recomposto e EPUB
+
+- PDF textual de 121 folhas e EPUB integral da edição de 1985, com comentários, glossário, ilustrações e notas.
+- DOCX bruto/cotejado e fontes arquivados; cadastro atualizado. [Escopo e limites](docs/CHRISTIANOPOLIS-FORMATOS.md). Revisão humana pendente; sem produção.
+
 ## 2026.12.30 · Filosofia elementar: PDF recomposto e EPUB
 
 - PDF textual de 235 folhas e EPUB integral, com texto cotejado, glossário, apêndice e notas.

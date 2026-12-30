@@ -219,3 +219,7 @@ PDF textual com autoria corrigida e EPUB integral; DOCX bruto/estruturado e font
 ### L012: recomposição integral de 2003
 
 PDF com miolo em texto e EPUB integral; DOCX bruto/cotejado e fontes arquivados. [Escopo, paginação e pendências editoriais](FILOSOFIA-ELEMENTAR-FORMATOS.md). A condição de digitalização do inventário anterior refere-se ao original, preservado no histórico. A nova prova não equivale a revisão de português ou homologação. Sem produção.
+
+### L014: recomposição integral de 1985
+
+PDF com miolo em texto e EPUB integral; DOCX bruto/cotejado e fontes arquivados. [Escopo, paginação e pendências editoriais](CHRISTIANOPOLIS-FORMATOS.md). A classificação de digitalização do inventário anterior refere-se ao original, preservado no histórico. A nova prova não equivale a revisão de português ou homologação. Sem produção.
