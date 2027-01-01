@@ -1,0 +1,812 @@
+[
+  {
+    "id": "L001",
+    "title": "Rosacruz Áurea: Uma Escola Iniciática para o século XXI",
+    "page": "/livros/rosacruz-aurea-uma-escola-iniciatica-para-o-seculo-xxi/",
+    "path": "site/assets/media/587a8221bac3-rosacruz-aurea-uma-escola-iniciatica-para-o-seculo-xxi.epub",
+    "sha256": "13b1e4c4963e0db5f4cf49bbab4d4260c9a2158f6ce89062912ca4147714f702",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L001",
+    "title": "Rosacruz Áurea: Uma Escola Iniciática para o século XXI",
+    "page": "/livros/rosacruz-aurea-uma-escola-iniciatica-para-o-seculo-xxi/",
+    "path": "site/assets/media/156843d8083c-rosacruz-aurea-uma-escola-iniciatica-para-o-seculo-xxi.pdf",
+    "sha256": "823a252edc71402fef662618756402bdf72e898a831be13632c8575b53f9e007",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L004",
+    "title": "Caos Exterior, Despertar Interior",
+    "page": "/livros/caos-exterior-despertar-interior/",
+    "path": "site/assets/media/c6461fbbf424-caos-exterior-despertar-interior.epub",
+    "sha256": "c27f584fcc9d45b9d2d2d677c5b0674f061b66205d3e1e91ed00d965c5dafc18",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L004",
+    "title": "Caos Exterior, Despertar Interior",
+    "page": "/livros/caos-exterior-despertar-interior/",
+    "path": "site/assets/media/2b9085ea757d-caos-exterior-despertar-interior.pdf",
+    "sha256": "bb93ad7907df8d2ade391bf9b8bb61a447777bfca4a01acd7c78c7598ed9fc99",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L005",
+    "title": "Gnosis, religião interior",
+    "page": "/livros/gnosis-religiao-interior/",
+    "path": "site/assets/media/3ed437957ac5-gnosis-religiao-interior.pdf",
+    "sha256": "edf45eddc494a965f178f56b8edee8f0f18b962819f0dc60c0ae83eff6aa7539",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L006",
+    "title": "Rosa-Cruzes ontem e hoje",
+    "page": "/livros/rosa-cruzes-ontem-e-hoje/",
+    "path": "site/assets/media/3bb1e4324800-rosacruzes-ontem-hoje.pdf",
+    "sha256": "b0cf141d92370ef8d51127252f5c013fdfde09f1f269cda90583787bea9d5a73",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L008",
+    "title": "A grande revolução",
+    "page": "/livros/a-grande-revolucao/",
+    "path": "site/assets/media/625867b64c8a-a-grande-revolucao.epub",
+    "sha256": "01b595c2e4d5391169a9dd9fa07ae70aea9a2b4e0c25abbe1349a1389dd0fd6d",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L009",
+    "title": "Do castigo da alma",
+    "page": "/livros/do-castigo-da-alma/",
+    "path": "site/assets/media/05b34a240ea1-castigo-alma.pdf",
+    "sha256": "5495429f7417d8ce684186422d59bb303c18d770eb1fcb5f8929b052bf2db43a",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L010",
+    "title": "O Verbo Vivente",
+    "page": "/livros/o-verbo-vivente/",
+    "path": "site/assets/media/f2f1a0f9f4d4-o-verbo-vivente.epub",
+    "sha256": "a826205b51218862abe24d13d95371ba3111d7782ff381faab48140247e311a7",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L010",
+    "title": "O Verbo Vivente",
+    "page": "/livros/o-verbo-vivente/",
+    "path": "site/assets/media/bca414827a9e-o-verbo-vivente.pdf",
+    "sha256": "6ab22893ec2917db2d4c18c308a13e0bec9760a3539aa2a2cf0a2fa005b94439",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L011",
+    "title": "Transfiguração",
+    "page": "/livros/transfiguracao/",
+    "path": "site/assets/media/efa89af3a9f9-transfiguracao.epub",
+    "sha256": "7383d13315cc8e87d0049aca81e579ab0b930f4be514f1b6fcb86b6c88564d01",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L011",
+    "title": "Transfiguração",
+    "page": "/livros/transfiguracao/",
+    "path": "site/assets/media/1e8e5fb4a4c6-transfiguracao.pdf",
+    "sha256": "7b2b050c3c48d09d2181656f06c7d4bef91ab804346a9760385dd8e232e6678c",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L012",
+    "title": "Filosofia elementar da Rosacruz moderna",
+    "page": "/livros/filosofia-elementar-da-rosacruz-moderna/",
+    "path": "site/assets/media/6672121a6e5b-filosofia-elementar-da-rosacruz-moderna.epub",
+    "sha256": "8367dfd9b60373057c458394811bdf1b4e359a3694f4e6f68fad62268438500a",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L012",
+    "title": "Filosofia elementar da Rosacruz moderna",
+    "page": "/livros/filosofia-elementar-da-rosacruz-moderna/",
+    "path": "site/assets/media/1dd38bb7e3b8-filosofia-elementar-da-rosacruz-moderna.pdf",
+    "sha256": "7f06a1ed5fdaa9f9ecd3c156448f458eb44b6171128b10471c67b0d9ff50070a",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L014",
+    "title": "Christianopolis",
+    "page": "/livros/christianopolis/",
+    "path": "site/assets/media/693cb8c7cd33-christianopolis.epub",
+    "sha256": "26b54e6ce0c6e4f3aeba9213eb97d585803ef4e4c8a5269abd203d20c0777abd",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L014",
+    "title": "Christianopolis",
+    "page": "/livros/christianopolis/",
+    "path": "site/assets/media/6623a2496161-christianopolis.pdf",
+    "sha256": "f78f188fada8dbd93fd9f3135e276b286319e706bbaf42a44fb559d415a3362a",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L016",
+    "title": "O novo sinal",
+    "page": "/livros/o-novo-sinal/",
+    "path": "site/assets/media/6be8dbba8137-o-novo-sinal.epub",
+    "sha256": "fca11219db178fdf4d8402910866af1f6d746a520dec699303c0aa2ce7b6520d",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L016",
+    "title": "O novo sinal",
+    "page": "/livros/o-novo-sinal/",
+    "path": "site/assets/media/a3f1845c229a-novo-sinal.pdf",
+    "sha256": "78bd34fb94cc9a1f75032aa3dbffe855ef73527fb4f097643aea3fc9af2bc7e1",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L017",
+    "title": "No caminho do Santo Graal",
+    "page": "/livros/no-caminho-do-santo-graal/",
+    "path": "site/assets/media/21fb0ffdb57f-caminho-santo-graal.pdf",
+    "sha256": "c5e34c32670716f379b297197ce51a13bc7f6ed79493ce6329db1de8e341b1cb",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L018",
+    "title": "O novo caduceu de Mercúrio",
+    "page": "/livros/o-novo-caduceu-de-mercurio/",
+    "path": "site/assets/media/220f1901192e-o-novo-caduceu-de-mercurio.epub",
+    "sha256": "8621d9efe6becc59be48b9efbdea5c858e348e04a6d6bdb693aeef1285364d8b",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L018",
+    "title": "O novo caduceu de Mercúrio",
+    "page": "/livros/o-novo-caduceu-de-mercurio/",
+    "path": "site/assets/media/45109947f280-novo-caduceu-mercurio.pdf",
+    "sha256": "dc76e888f46e24c08bc416960e777185124669e3d160b8eb9d90927176ea27dc",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L019",
+    "title": "Os sinais poderosos do conselho de Deus",
+    "page": "/livros/os-sinais-poderosos-do-conselho-de-deus/",
+    "path": "site/assets/media/0502ae9f9a2a-os-sinais-poderosos-do-conselho-de-deus.epub",
+    "sha256": "d934f0344bc7b50f47bb82361f2bc1791837c72055f8cb52dd4ab8cce6c6b2d5",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L019",
+    "title": "Os sinais poderosos do conselho de Deus",
+    "page": "/livros/os-sinais-poderosos-do-conselho-de-deus/",
+    "path": "site/assets/media/ba254a8a1672-sinais-poderosos-conselho-deus.pdf",
+    "sha256": "c81452fbbf3a935e58f332232807ad2df1ea2dbded30870fd3aece9dc63b881f",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L020",
+    "title": "A senda libertadora da Rosa-Cruz",
+    "page": "/livros/a-senda-libertadora-da-rosa-cruz/",
+    "path": "site/assets/media/85dc410bdebc-a-senda-libertadora-da-rosa-cruz.epub",
+    "sha256": "0da9bcd485e4880191000c08f7efbb108cf48087639901f28227dabf4bf0b736",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L020",
+    "title": "A senda libertadora da Rosa-Cruz",
+    "page": "/livros/a-senda-libertadora-da-rosa-cruz/",
+    "path": "site/assets/media/f873c931bfa8-senda-libertadora-rosa-cruz.pdf",
+    "sha256": "c37e34991003e56249d15c03d60a70c045ad2faf9ed455ab6c8c705812ed1f9e",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L021",
+    "title": "A veste-de-luz do novo homem",
+    "page": "/produto/veste-de-luz-do-novo-homem-ebook/",
+    "path": "site/assets/media/7e1f0380d9db-a-veste-de-luz-do-novo-homem.epub",
+    "sha256": "72712715f3b73e049a5b434458ed39e80f89a25536c16730479fa943877e9d66",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L021",
+    "title": "A veste-de-luz do novo homem",
+    "page": "/produto/veste-de-luz-do-novo-homem-ebook/",
+    "path": "site/assets/media/a3c216daea7c-a-veste-de-luz-do-novo-homem.pdf",
+    "sha256": "65c84b42759a83b6ce1e3bbfc5dd717531e0c61c15520458486fdca521743b70",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L022",
+    "title": "A Fraternidade Mundial da Rosa-Cruz",
+    "page": "/produto/fraternidade-mundial-da-rosa-cruz-ebook/",
+    "path": "site/assets/media/bb6a95eade9e-a-fraternidade-mundial-da-rosa-cruz.epub",
+    "sha256": "360a2a94253650731ff4b34e165dd39605aab27253c20b4fb7486f2d5880cabe",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L022",
+    "title": "A Fraternidade Mundial da Rosa-Cruz",
+    "page": "/produto/fraternidade-mundial-da-rosa-cruz-ebook/",
+    "path": "site/assets/media/b446b72be06b-fraternidade-mundial-rosa-cruz.pdf",
+    "sha256": "0e48930525b6b7b986da0ec2e9867058c52825ea913dae13a8880289eafd0da8",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L023",
+    "title": "A Gnosis original egípcia, tomo 2",
+    "page": "/produto/gnosis-original-egipcia-tomo-2-ebook/",
+    "path": "site/assets/media/2663fdd79572-gnosis-original-egipcia-tomo-2.epub",
+    "sha256": "5361f47063f7c477f2a5296d4a6cd2a155979d479d2b0df424f33a682dad3a09",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L023",
+    "title": "A Gnosis original egípcia, tomo 2",
+    "page": "/produto/gnosis-original-egipcia-tomo-2-ebook/",
+    "path": "site/assets/media/3ce3c41980c0-gnosis-original-egipcia-tomo-2.pdf",
+    "sha256": "b1afb7d14fbdf00583655067ad65da56770e22cf1437d939230e1aba83cc6a81",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L024",
+    "title": "A Gnosis original egípcia, tomo 4",
+    "page": "/produto/gnosis-original-egipcia-tomo-4-ebook/",
+    "path": "site/assets/media/87c30eba0c39-gnosis-original-egipcia-tomo-4.epub",
+    "sha256": "07d1b41b865f80578c415502b1eb8abdaee15d0306570972141cdd18a0893a98",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L024",
+    "title": "A Gnosis original egípcia, tomo 4",
+    "page": "/produto/gnosis-original-egipcia-tomo-4-ebook/",
+    "path": "site/assets/media/9c1dd66b2f40-gnosis-original-egipcia-tomo-4.pdf",
+    "sha256": "e8f2bb85c82335b2b3c331295bf7a6db983fe79f84363129e015f3c9cc2631b0",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L025",
+    "title": "Histórias do roseiral",
+    "page": "/produto/historias-do-roseiral-ebook/",
+    "path": "site/assets/media/12fc763e2715-historias-roseiral.pdf",
+    "sha256": "c669ef995210afe1c4d00bb26301885ead1ae387103169acf70e99e675796bd7",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L026",
+    "title": "João Ultimonascido",
+    "page": "/produto/joao-ultimonascido-ebook/",
+    "path": "site/assets/media/da15c007788d-joao_ultimonascido.pdf",
+    "sha256": "42f2a46a9877e06e1ba245232b8b935d0b3176e72637d7ead4c83cfec526f25b",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L027",
+    "title": "O selo da renovação",
+    "page": "/produto/o-selo-da-renovacao-ebook/",
+    "path": "site/assets/media/0c643141a788-o-selo-da-renovacao.epub",
+    "sha256": "e752b7acdb6be4ee6be3c3dd567fc3db6d2b1419832e85376d1c1423cbf8cfc6",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L027",
+    "title": "O selo da renovação",
+    "page": "/produto/o-selo-da-renovacao-ebook/",
+    "path": "site/assets/media/5c06b4e1aa13-selo-renovacao_0.pdf",
+    "sha256": "2b718396c3977a07e757ae0deb266b1b4685bad01f837c115157d4651a782b70",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L028",
+    "title": "A Fraternidade de Shamballa",
+    "page": "/produto/fraternidade-de-shamballa-ebook/",
+    "path": "site/assets/media/946ffb38fd4b-fraternidade-shamballa.epub",
+    "sha256": "d8e29f0d7bfe68cfda26e2ea19310a73d3acf08202d7554657b079c64df165af",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L028",
+    "title": "A Fraternidade de Shamballa",
+    "page": "/produto/fraternidade-de-shamballa-ebook/",
+    "path": "site/assets/media/ac3c2b7d5d95-fraternidade-shamballa.pdf",
+    "sha256": "ccb987faa1e3d403e6ddb579590b58207efd90084920335f6e1c28ea55d301d0",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L029",
+    "title": "A Gnosis universal",
+    "page": "/produto/a-gnosis-universal-ebook/",
+    "path": "site/assets/media/2a8a853d1c3c-a-gnosis-universal.epub",
+    "sha256": "46153fa445d08b71ffb74c0b13153e6348ea06c87801f396eedff7dfd75c71f5",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L029",
+    "title": "A Gnosis universal",
+    "page": "/produto/a-gnosis-universal-ebook/",
+    "path": "site/assets/media/09d726587deb-gnosis-universal.pdf",
+    "sha256": "5af76a25c9a5865f429eaf9ebb3085a3ab9aee7747988d2d7e129800634f609e",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L030",
+    "title": "A Gnosis Chinesa",
+    "page": "/produto/a-gnosis-chinesa-ebook/",
+    "path": "site/assets/media/171392c317cf-a-gnosis-chinesa.epub",
+    "sha256": "d3af73b1f44267fcc23a85b303521ac209715108567f639758051504db8fefd5",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L031",
+    "title": "A Tríplice Aliança da Luz",
+    "page": "/produto/triplice-alianca-da-luz-ebook/",
+    "path": "site/assets/media/30a2f9a37415-a-triplice-alianca-da-luz.epub",
+    "sha256": "01730a3881322b5b0b4f4fbb456db0a423990e753b6960bcad8985ce998266a0",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L031",
+    "title": "A Tríplice Aliança da Luz",
+    "page": "/produto/triplice-alianca-da-luz-ebook/",
+    "path": "site/assets/media/5bebbdbbd1a7-a-triplice-alianca-da-luz.pdf",
+    "sha256": "cce3d186eca85b12a70919b870aa1a1345186cdb3c91f3f4db15212fc9c55b4f",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L032",
+    "title": "O mistério das bem-aventuranças",
+    "page": "/produto/o-misterio-das-bem-aventurancas-ebook/",
+    "path": "site/assets/media/0e0309f90e48-misterio-bem-aventurancas.epub",
+    "sha256": "df3b92874a7ad3e26c851cbea0cf167a6f23f03dafa6f2422067581870d4c22d",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L032",
+    "title": "O mistério das bem-aventuranças",
+    "page": "/produto/o-misterio-das-bem-aventurancas-ebook/",
+    "path": "site/assets/media/d873a931b2cd-misterio-bem-aventurancas.pdf",
+    "sha256": "73e42ac92f5a3c285255fc7303043138fbd24f9a63779ab19847d743a7fb0001",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L033",
+    "title": "O Nuctemeron de Apolônio de Tiana",
+    "page": "/produto/o-nuctemeron-de-apolonio-de-tiana-ebook/",
+    "path": "site/assets/media/4a2a80e2b1ad-o-nuctemeron-de-apolonio-de-tiana.epub",
+    "sha256": "02a9713ca36761ed0a2dc3747460340cbaced8680d96aec34ae8c9550adf59ab",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L034",
+    "title": "A luz do mundo",
+    "page": "/produto/luz-do-mundo-ebook/",
+    "path": "site/assets/media/c3d7cbea9d16-a-luz-do-mundo.epub",
+    "sha256": "ebe0bd331b04933f3f6914816558428539b43659391d97e23fc7975d26002b45",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L035",
+    "title": "A Gnose em sua atual manifestação",
+    "page": "/produto/gnose-em-sua-atual-manifestacao-ebook/",
+    "path": "site/assets/media/ed3542b66cad-a-gnose-em-sua-atual-manifestacao.epub",
+    "sha256": "33643d41af2818fd8630ce819ce44742fe11788ad46accf54d0c24fbc9344213",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L036",
+    "title": "O mistério da vida e da morte",
+    "page": "/produto/o-misterio-da-vida-e-da-morte-ebook/",
+    "path": "site/assets/media/205c4b2e3ac8-misterio-vida-morte.epub",
+    "sha256": "28c6e75cce72775262917c1465ec0383c34687d66b0ca175c9a1e3f077d503ac",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L036",
+    "title": "O mistério da vida e da morte",
+    "page": "/produto/o-misterio-da-vida-e-da-morte-ebook/",
+    "path": "site/assets/media/448fba841c4e-misterio-vida-morte.pdf",
+    "sha256": "153931d89ba1c5478e1742e603ce3e7cb00160377840eb026cbb55dfa4fddc74",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L037",
+    "title": "O mistério iniciático cristão: Dei gloria intacta",
+    "page": "/produto/o-misterio-iniciatico-cristao-dei-gloria-intacta-ebook/",
+    "path": "site/assets/media/6f9c28b75e21-dei-gloria-intacta.epub",
+    "sha256": "968982b7f819a7ffd9b0b2ed625f1c3c47139a9d03502050ebc0d8b2f618184f",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L037",
+    "title": "O mistério iniciático cristão: Dei gloria intacta",
+    "page": "/produto/o-misterio-iniciatico-cristao-dei-gloria-intacta-ebook/",
+    "path": "site/assets/media/98c3a0a0721c-o-misterio-iniciatico-cristao-dei-gloria-intacta.pdf",
+    "sha256": "fa719a3e099a93da0f68c37635780ca492c7ab7d8aff42fbbe3933f454a80a1b",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L038",
+    "title": "Os mistérios gnósticos da Pistis Sophia",
+    "page": "/produto/os-misterios-gnosticos-da-pistis-sophia-ebook/",
+    "path": "site/assets/media/06f898669a42-os-misterios-gnosticos-da-pistis-sophia.epub",
+    "sha256": "238579cf24e9cfc548d8ef98686aa167b269b5f6bc1bb7031abc8679c5d6351d",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L038",
+    "title": "Os mistérios gnósticos da Pistis Sophia",
+    "page": "/produto/os-misterios-gnosticos-da-pistis-sophia-ebook/",
+    "path": "site/assets/media/9086351299c4-os-misterios-gnosticos-da-pistis-sophia.pdf",
+    "sha256": "a7719775b281370e9cf56706146d56438e4d84387732a9a2929638c461360de4",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L039",
+    "title": "Não há espaço vazio",
+    "page": "/produto/nao-ha-espaco-vazio-ebook/",
+    "path": "site/assets/media/f2e181b7c7f3-nao-ha-espaco-vazio.epub",
+    "sha256": "ff6edc2ac0439d5eb0b6ab15bd166d0378b6a9d689749cfb6efea09c414ae25f",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L039",
+    "title": "Não há espaço vazio",
+    "page": "/produto/nao-ha-espaco-vazio-ebook/",
+    "path": "site/assets/media/5ac11958da4f-nao-ha-espaco-vazio.pdf",
+    "sha256": "4410b499ca84b9245347fd8969d27ae25dc92850057f68052c7bea8e27f87e39",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L040",
+    "title": "O remédio universal",
+    "page": "/produto/o-remedio-universal-ebook/",
+    "path": "site/assets/media/07efb93eeac6-o-remedio-universal.epub",
+    "sha256": "3d6edc0a72a86390aae127c859d3587fc7916a201834e4bd64daf28383319706",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L044",
+    "title": "Iniciação. Iluminação. Libertação.",
+    "page": "/produto/iniciacao-iluminacao-libertacao-ebook/",
+    "path": "site/assets/media/ca18de32ce64-iniciacao_iluminacao_libertacao.pdf",
+    "sha256": "68ccc92ebf6760216c97ac7457e6463b4ad94e49a0fa3e4472004e1c8c5636f0",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L046",
+    "title": "Os Sete Raios do Espírito e a transformação da vida humana",
+    "page": "/produto/os-sete-raios-do-espirito-e-transformacao-da-vida-humana/",
+    "path": "site/assets/media/f84d129b50c3-os-sete-raios-do-espirito.epub",
+    "sha256": "a1896ac48a5b6786ec5f19f569ce7a19e3c843219cd6a99d060dedf4d60b3885",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L047",
+    "title": "O novo homem",
+    "page": "/produto/o-novo-homem/",
+    "path": "site/assets/media/1e173f784951-o-novo-homem.epub",
+    "sha256": "d7ea767b9354ea5772daebfd55ff9c614f8126a55fd20bb49c00d80c487105df",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L047",
+    "title": "O novo homem",
+    "page": "/produto/o-novo-homem/",
+    "path": "site/assets/media/0d58e3709cb9-o-novo-homem.pdf",
+    "sha256": "fdafc290d1ba06d0f435defc1ba618bdce25ee8d48cf1090c4420cc7147c242a",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L049",
+    "title": "A Confessio da Fraternidade da Rosacruz",
+    "page": "/produto/confessio-da-fraternidade-da-rosacruz-2/",
+    "path": "site/assets/media/7b3ca7a50d19-a-confessio-da-fraternidade-da-rosacruz.epub",
+    "sha256": "87fb6ce50b9a0f7684eecfb9cc0b8d9756bd42eb17dc0b4bd94cd6b138a0f7dc",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L049",
+    "title": "A Confessio da Fraternidade da Rosacruz",
+    "page": "/produto/confessio-da-fraternidade-da-rosacruz-2/",
+    "path": "site/assets/media/3fd547d0d3a8-a-confessio-da-fraternidade-da-rosacruz.pdf",
+    "sha256": "d45d56492c275763189498df8194a4791634142982b3860ed7ad523383359c34",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L050",
+    "title": "A Busca da Nova Consciência",
+    "page": "/livros/a-busca-da-nova-consciencia/",
+    "path": "site/assets/media/2cdd1f23f39b-a-busca-da-nova-consciencia.epub",
+    "sha256": "6abd7170ab9c31b2a9c240498e5c5907b982540cb0e822aeca3212ef2e61e2ab",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L051",
+    "title": "Saúde e Espiritualidade: A Cura",
+    "page": "/livros/saude-e-espiritualidade-a-cura/",
+    "path": "site/assets/media/a02c67ecb2af-saude-e-espiritualidade-a-cura.epub",
+    "sha256": "0954e28bb0b81e458452d820c5ce3087aa8e14699fa72287c520602c86852086",
+    "kind": "epub",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L052",
+    "title": "Entre o silêncio e a luz: reflexões de uma jornada espiritual",
+    "page": "/livros/entre-o-silencio-e-a-luz/",
+    "path": "site/assets/media/77c9eff00932-entre-o-silencio-e-a-luz-miolo.epub",
+    "sha256": "12df5831c65e92b784009d067bceed749b5ca1b14b3053b6c880742b3b3a48d0",
+    "kind": "epub",
+    "cover_configured": false,
+    "changed": true
+  },
+  {
+    "id": "L052",
+    "title": "Entre o silêncio e a luz: reflexões de uma jornada espiritual",
+    "page": "/livros/entre-o-silencio-e-a-luz/",
+    "path": "site/assets/media/5ff7a2a8f750-entre-o-silencio-e-a-luz-miolo.pdf",
+    "sha256": "a12ee40333f03ebe2c254c956ed5c87393bd019c48f21d5caaa1f2ff501c3717",
+    "kind": "pdf",
+    "cover_configured": false,
+    "changed": false
+  },
+  {
+    "id": "L054",
+    "title": "As núpcias alquímicas de Christian Rosenkreuz I",
+    "page": "/produto/as-nupcias-alquimicas-de-christian-rosenkreuz-i/",
+    "path": "site/assets/media/0d179c57dd5a-nupcias-alquimicas-christian-rosenkreuz-i.pdf",
+    "sha256": "28247d4375f892ae44d4f41fa6d31dd3da19f788fc71a681ac14558fb4ab505a",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L055",
+    "title": "As núpcias alquímicas de Christian Rosenkreuz II",
+    "page": "/produto/as-nupcias-alquimicas-de-christian-rosenkreuz-ii/",
+    "path": "site/assets/media/ff918547ba15-nupcias-alquimicas-christian-rosenkreuz-ii.pdf",
+    "sha256": "e0df47f67b28758324a769453b8ee230a25a59bee5e214fa98e4ef2c0713718f",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L056",
+    "title": "Os animais dos mistérios",
+    "page": "/produto/os-animais-dos-misterios/",
+    "path": "site/assets/media/84e2705e5a19-animais-misterios.pdf",
+    "sha256": "92fffaeb32a99e68022f9254a59bf46ed0896b545b8a96b56fa870d4c2520e8f",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L057",
+    "title": "O Evangelho da Verdade e O Evangelho de Maria - O conhecimento que ilumina",
+    "page": "/produto/o-evangelho-da-verdade-e-o-evangelho-de-maria-o-conhecimento-que-ilumina/",
+    "path": "site/assets/media/c0c2971d36d0-conhecimento-ilumina-evangelho-verdade-evangelho-maria.pdf",
+    "sha256": "902395c8b272aed532b86588e2444d3fd7cced5ec80cf7aebd4d0c3e9fc79155",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L058",
+    "title": "O livro secreto de João: O evangelho apócrifo de João",
+    "page": "/produto/o-livro-secreto-de-joao-o-evangelho-apocrifo-de-joao/",
+    "path": "site/assets/media/d5fcb748b871-livro-secreto-joao-evangelho-apocrifo-joao.pdf",
+    "sha256": "4cb7cc36dd46c4be41c7f7a1e763dac46252d26fc3f45f68c10a2a7cccbad4c4",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L059",
+    "title": "Paracelso - Sua filosofia e sua medicina atemporais",
+    "page": "/produto/paracelso-sua-filosofia-e-sua-medicina-atemporais/",
+    "path": "site/assets/media/979d42d3714b-paracelso-sua-filosofia-sua-medicina-atemporais.pdf",
+    "sha256": "b504df3438497bd89b52917f71a9ab1a9d01f02912204dcba716f353a276d119",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L060",
+    "title": "O Graal e a Rosacruz",
+    "page": "/produto/o-graal-e-rosacruz/",
+    "path": "site/assets/media/1ad1b84707ff-graal-rosacruz.pdf",
+    "sha256": "d48e09423237b376e4e9a2ad9abe7e0cd96da1badab073520492af985c8cba8d",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L062",
+    "title": "Sete vozes falam",
+    "page": "/produto/sete-vozes-falam/",
+    "path": "site/assets/media/91134e6a1871-sete-vozes-falam.pdf",
+    "sha256": "c7d089a6fce6ac851313a361747ede3a40be7bfd5bb351ee69965ac576d4b4b8",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L063",
+    "title": "O caminho universal",
+    "page": "/produto/o-caminho-universal/",
+    "path": "site/assets/media/b6d052aed305-caminho-universal.pdf",
+    "sha256": "2befd2e2496f683fdb8995f196ab97d7ada4a1c3bce658e9f3094ba084c48241",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L064",
+    "title": "Jacob Boehme - Pensamentos",
+    "page": "/produto/jacob-boehme-pensamentos-2/",
+    "path": "site/assets/media/c9edf3e85d9d-jacob-boehme-pensamentos.pdf",
+    "sha256": "358ea6fa2bbaa3fe91dee9ba975ef1c20a7b7707ecc7ed9af01549eedd6098be",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L065",
+    "title": "Algumas palavras do mais profundo do ser",
+    "page": "/produto/algumas-palavras-do-mais-profundo-do-ser/",
+    "path": "site/assets/media/8a6b0c2ded15-algumas-palavras-mais-profundo-ser.pdf",
+    "sha256": "f27f9a1af5329686db3f395c6fda48de8ae7b5bad6ea1676ec2e8b43d8820e9a",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L066",
+    "title": "O livro de Mirdad",
+    "page": "/produto/o-livro-de-mirdad/",
+    "path": "site/assets/media/52827eced909-livro-mirdad.pdf",
+    "sha256": "5617e0a50b04918000560a51ce0e97a7a7437ab1a06ff39df8fa617f7f7004fb",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  },
+  {
+    "id": "L070",
+    "title": "Das forças mágicas da natureza",
+    "page": "/produto/das-forcas-magicas-da-natureza/",
+    "path": "site/assets/media/aa748629cf9f-forcas-magicas-natureza.pdf",
+    "sha256": "c10dee1a4fed7ca4cd4111da3d78c0f20395ad01fdbcf9ff90e71b8c416f81b9",
+    "kind": "pdf",
+    "cover_configured": true,
+    "changed": true
+  }
+]

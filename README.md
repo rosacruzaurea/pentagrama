@@ -1,10 +1,18 @@
 # Pentagrama Publicações
 
+## Versões de leitura com capas
+
+[Escopo e verificações](docs/EDICOES-LEITURA.md): 35 EPUBs e 46 PDFs conferidos, avisos técnicos fora da leitura pública e capas configuradas onde disponíveis. Capa de Entre o silêncio e a luz pendente. PR/staging, sem merge ou produção. Os marcos abaixo descrevem etapas anteriores.
+
 Site estático de livros, revistas e leituras LOGON.
 
 - Produção: https://pentagrama.org.br/
 - Staging: https://rosacruzaurea.github.io/pentagrama-staging/
 - [Contexto técnico](ESTADO.md) · [Changelog](CHANGELOG.md) · [Pendências do acervo](docs/FALTANTES.md) · [Planejamento EPUB](docs/ACERVO-EPUB.md) · [SEO e indexação](docs/SEO.md)
+
+## Acervo prioritário para revisão
+
+[Fechamento técnico dos 35 livros com fonte utilizável](docs/ACERVO-PRIORITARIOS-FECHAMENTO.md): PDF/EPUB em staging, DOCX e editáveis arquivados; dois prioritários dependem de fonte. Revisão editorial e produção pendentes.
 
 ## Desenvolvimento
 

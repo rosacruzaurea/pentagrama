@@ -1,5 +1,7 @@
 # Inventário de livros para planejamento EPUB
 
+**Cadastro principal ampliado em 29/12/2026:** [CSV](ACERVO-EPUB.csv) com 72 registros, 69 do catálogo e 3 externos, autoria, folhas, procedência, formatos e níveis de revisão. [Dicionário de campos e manutenção](ACERVO-CAMPOS.md). As seções abaixo conservam o levantamento dos 69 downloads de 22/12; não representam a extensão atual do arquivo interno. Colunas históricas preservadas.
+
 Data: 22/12/2026. [Pendências e prioridades](FALTANTES.md) · [CSV editável](ACERVO-EPUB.csv) · [Qualidade de extração e cópia](QUALIDADE-TEXTO.md).
 
 ## Universo e identidade

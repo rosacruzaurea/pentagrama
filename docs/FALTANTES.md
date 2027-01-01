@@ -1,19 +1,27 @@
 # Pentagrama: pendências do acervo de livros
 
-Atualização:** 22/12/2026**. Base do catálogo: commit `0b1d2b4596a19746cba9eee346e81a74a871362a`. Escopo:** 70 fichas da seção Livros = 69 livros/tomos + Agenda 2016**. Agenda excluída das contagens editoriais. Não é inventário completo dos lançamentos da editora.
+## Estado vigente das conversões, 30/12/2026
 
-Esta revisão substitui a lista anterior para **livros**. Revistas/avisos abaixo conservam a data original. Nenhum PDF, EPUB, vínculo, página ou publicação foi alterado.
+[Conferência geral dos prioritários](ACERVO-PRIORITARIOS-FECHAMENTO.md): 35 de 37 com PDF textual e EPUB em staging; L007 e L069 dependem de fonte utilizável. DOCX/fontes arquivados. Revisão editorial pendente, inclusive as ressalvas próprias de cada exemplar. Restante do acervo fora desta etapa; sem produção.
+
+**As contagens abaixo são o inventário histórico datado dos downloads, não a disponibilidade atual no staging.** O CSV preserva aquelas colunas e registra o estado atual em campos separados.
+
+**Atualização editorial: 29/12/2026. Auditoria dos downloads: 22/12/2026.** Base do catálogo: commit `0b1d2b4596a19746cba9eee346e81a74a871362a`. Escopo:** 70 fichas da seção Livros = 69 livros/tomos + Agenda 2016**. Agenda excluída das contagens editoriais. Não é inventário completo dos lançamentos da editora.
+
+Esta revisão substitui a lista anterior para **livros**. Revistas/avisos abaixo conservam a data original. Esta atualização documental não altera PDFs, EPUBs, vínculos ou páginas. O lote separado de 29 correções de metadados está descrito em [PDF-METADADOS](PDF-METADADOS.md).
+
+O [CSV principal](ACERVO-EPUB.csv) também reúne três registros externos ao catálogo, identificados separadamente, e campos internos de formatos e revisão. [Definições e manutenção](ACERVO-CAMPOS.md). As contagens públicas abaixo mantêm o universo e a data da auditoria.
 
 ## Resumo e dimensões independentes
 
 - **Disponibilidade:** 5 livros sem download; 62 com PDF; 2 com EPUB.
 - **Integralidade dos 62 PDFs publicados:** 40 integrais por conferência estrutural (um deles com duplicação); 1 miolo integral sem capa; 21 amostras/parciais.
 - **Representação dos 62 PDFs:** 6 em imagem sem texto; 9 em imagem com camada textual/OCR; 44 com texto extraível sem predomínio de imagem; 3 com cópia restrita, sem extração textual nesta rodada.
-- **Recuperação interna:** 2 das 21 amostras têm candidato integral já localizado; 19 ainda precisam de exemplar integral nas fontes examinadas. Uma terceira alternativa interna é edição diferente de um livro já integral no site.
+- **Recuperação interna:** 2 das 21 amostras têm candidato integral já localizado; 19 ainda não têm edição integral homologada nas fontes examinadas; entre eles, Reveille tem uma prova recebida posteriormente, conforme o estado interno abaixo. Uma terceira alternativa interna é edição diferente de um livro já integral no site.
 
 As categorias se cruzam: os 6 PDFs sem texto são também amostras; dos 9 com OCR, 8 são integrais estruturais (um com duplicação) e 1 é amostra. Não somar essas listas como faltantes distintos. Integralidade não garante OCR correto nem EPUB pronto.
 
-[Inventário completo e método](ACERVO-EPUB.md) · [Planilha CSV dos 69 livros](ACERVO-EPUB.csv).
+[Inventário completo e método](ACERVO-EPUB.md) · [CSV de 72 obras: 69 do catálogo e três externas](ACERVO-EPUB.csv).
 
 ## 1. Sem arquivo de livro vinculado: 5
 
@@ -97,7 +105,7 @@ A relação abaixo considera o **arquivo que o público recebe**, não uma cópi
 | A Confessio da Fraternidade da Rosacruz |15 folhas, amostra |100 folhas, edição digital 2017 |Integral estrutural localizado; exige cotejo/aceite antes de substituir/publicar |
 | O evangelho dos doze santos |36 folhas, amostra 2012 |203 folhas, edição digital 2016 |Integral estrutural localizado; exige cotejo/aceite antes de substituir/publicar |
 
-Os candidatos internos foram reconferidos por hash. Localização não significa autorização de publicação; arquivos e caminhos privados não são incluídos no repositório. As outras 19 amostras continuam sem candidato integral confirmado nas fontes examinadas.
+Os candidatos internos foram reconferidos por hash. Localização não significa autorização de publicação; arquivos e caminhos privados não são incluídos no repositório. As outras 19 amostras continuam sem edição integral homologada. Reveille passou a ter uma prova interna de 94 folhas, sem homologação integral contra a edição histórica; isso não altera o download público.
 
 ## 5. Pendências de edição, capa e reutilização
 
@@ -135,6 +143,24 @@ Não são livros faltantes. Validar conteúdo, edição, sumário, metadados, na
 A extração integral encontrou hifens de fim de linha em 50 desses PDFs, caracteres de controle em 2, uso privado em 14 e ligaturas em 13. As categorias se cruzam; hifenização e ligaturas não são erros por si. A conferência visual confirmou exemplos de letras perdidas, símbolos não portáveis e rodapé entrando no texto corrido.
 
 [Análise, exemplos e limites](QUALIDADE-TEXTO.md). O [CSV](ACERVO-EPUB.csv) agora inclui indicadores por livro e próximas ações. Sem teste de copiar/colar em todos os aplicativos e sem certificação editorial palavra a palavra; nenhum PDF foi modificado.
+
+## Estado interno atualizado em 29/12/2026
+
+As sete provas verificadas de Shamballa, Não há espaço vazio, O mistério da vida e da morte, O mistério das bem-aventuranças, Dei gloria intacta, Gnosis II e Gnosis IV integram o candidato do PR13 para revisão em staging. [Escopo e verificações](PDF-RECONSTRUCOES.md). A auditoria de produção abaixo continua datada; ainda não houve merge.
+
+Este controle continua sendo a referência de faltantes e parciais. Os campos públicos acima e no CSV conservam a data da auditoria: receber, recompor ou entregar uma prova internamente não significa substituir o arquivo público. Os novos campos `data_estado_interno`, `estado_interno` e `proxima_acao_interna` do mesmo CSV distinguem essas dimensões.
+
+- **L028, A Fraternidade de Shamballa:** prova integral recomposta de 98 folhas, com DOCX cotejado e fonte editável, entregue para revisão. Referências e páginas recompostas inspecionadas; pacote regenerado e comparado. Falta aceite editorial humano. Não publicada em produção. Autoria visualmente conferida: J. van Rijckenborgh e Catharose de Petri. EPUB integral e PDF v2 preparados e verificados; acento corrigido na folha 8, com histórico preservado. [Formatos e limites](SHAMBALLA-FORMATOS.md).
+- **L039, Não há espaço vazio:** prova integral recomposta de 82 folhas, com DOCX cotejado e fonte editável, entregue para revisão. Referências e páginas recompostas inspecionadas; pacote regenerado e comparado. Falta aceite editorial humano. Não publicada em produção. EPUB integral verificado e arquivado, sem mudar o PDF/DOCX. [Formatos e limites](NAO-HA-ESPACO-VAZIO-FORMATOS.md).
+- **L036, O mistério da vida e da morte:** prova integral recomposta de 96 folhas da terceira edição revista de 2006; PDF, DOCX cotejado e fonte editável entregues. Cotejo por folha e regeneração do pacote verificados. Revisão editorial humana pendente; sem publicação em produção. PDF v2 e EPUB integral verificados; corrigida a ordem textual da folha 76, com DOCX sincronizado e histórico preservado. [Formatos e limites](MISTERIO-VIDA-MORTE-FORMATOS.md).
+- **L032, O mistério das bem-aventuranças:** prova integral recomposta de104 folhas da terceira edição revista e corrigida de2007; PDF, DOCX cotejado e fonte editável entregues. Cotejo por folha e regeneração do pacote verificados. Revisão editorial humana pendente; sem publicação em produção. PDF v2 e EPUB integral verificados; acento da folha 58 corrigido conforme imagem, DOCX sincronizado e histórico preservado. [Formatos e limites](MISTERIO-BEM-AVENTURANCAS-FORMATOS.md).
+- **L037, Dei gloria intacta:** prova integral recomposta de239 folhas da terceira edição brasileira revisada e corrigida de 2003; PDF, DOCX e fonte editável entregues. Extração digital sem OCR; fontes/provas inspecionadas, texto e regeneração verificados. Revisão humana pendente; sem publicação em produção. EPUB integral verificado e editáveis arquivados, reutilizando PDF/DOCX cotejados. Uma grafia de hífen permanece para revisão humana. [Formatos e limites](DEI-GLORIA-FORMATOS.md).
+- **L023, Gnosis original egípcia II:** prova integral recomposta354folhas, edição1986; PDF, DOCX e fonte editável entregues, regeneração354/354verificada. Saltos de numeração e divergências do índice histórico registrados. Revisão humana pendente; sem produção. EPUB integral verificado e editáveis arquivados; PDF/DOCX cotejados preservados. Ressalvas históricas e revisão humana pendentes. [Formatos e limites](GNOSIS-II-FORMATOS.md).
+- **L024, Gnosis original egípcia IV:** prova integral recomposta de236folhas, edição1991; PDF, DOCX e fonte editável entregues, regeneração236/236verificada. Duplicação150–151 preservada,19números pares ausentes registrados e sete destinos divergentes do sumário documentados. Leitura danificada na folha74 depende de revisão editorial. Sem produção. EPUB integral verificado e editáveis arquivados; PDF/DOCX cotejados preservados. Ressalvas históricas e revisão humana pendentes. [Formatos e limites](GNOSIS-IV-FORMATOS.md).
+- **L015, Reveille:** prova Rev3 recebida, PDF de 94 folhas, DOCX e EPUB preservados; proposta posterior de correções em DOCX, sem PDF correspondente. Comparação integral com a edição histórica ainda pendente. Não confundir a amostra pública, a prova Rev3 e a proposta de texto corrigido.
+- **Ausências, parciais e bloqueios:** nenhum novo exemplar dos cinco livros sem download foi recuperado nesta etapa. Os três bloqueios de cópia continuam pendentes. Reconstruir sete livros já integrais não resolve as amostras restantes.
+
+**Manutenção:** a cada entrada ou entrega, reconciliar por ID de obra, edição e hash; atualizar este documento e os campos internos do CSV, mantendo a evidência e a data dos downloads públicos. O acervo interno guarda os caminhos e versões; caminhos privados, transcrições e documentos internos não entram no repositório. Só encerrar uma pendência de publicação após autorização e verificação do arquivo efetivamente servido. Revistas não foram reauditadas nesta atualização.
 
 ## 10. Pendências históricas de revistas e avisos
 
@@ -174,4 +200,116 @@ O conteúdo identificado era somente “Temporariamente indisponível”. Preser
 
 ## Limites
 
-Conferência técnica e reconciliação de exemplares; não leitura editorial palavra a palavra de todos os livros. Catálogo, downloads, integralidade, edição, representação gráfica e direito de publicação são campos distintos. Não afirma cobertura de lançamentos ainda fora do site. OCR/conversão/publicação são etapas futuras, não executadas nesta atualização. Sem URLs novas, alteradas ou removidas no site.
+Conferência técnica e reconciliação de exemplares; não leitura editorial palavra a palavra de todos os livros. Catálogo, downloads, integralidade, edição, representação gráfica e direito de publicação são campos distintos. Não afirma cobertura de lançamentos ainda fora do site. As novas reconstruções internas estão discriminadas acima; conversão EPUB e publicação são etapas separadas, não executadas por esta atualização documental. Sem URLs novas, alteradas ou removidas no site.
+
+### L001: formatos integrais de 2025
+
+PDF textual com mapeamento corrigido e EPUB integral verificados; DOCX bruto/estruturado e fontes arquivados. Inspeção visual amostral, sem revisão geral de português; original editorial editável não confirmado. [Escopo e limites](ROSACRUZ-AUREA-FORMATOS.md). Sem produção.
+
+### L004: formatos integrais de 2021
+
+PDF textual preservado e EPUB integral verificado; DOCX bruto/estruturado e editáveis arquivados. [Escopo, verificação e pendências editoriais](CAOS-EXTERIOR-FORMATOS.md). Sem revisão geral de português nem produção.
+
+### L008: formatos integrais de 2011
+
+PDF original textual preservado e EPUB integral verificado; extração conciliada em DOCX estruturado, além do bruto histórico. [Escopo, verificação e pendências](GRANDE-REVOLUCAO-FORMATOS.md). Sem revisão geral de português nem produção.
+
+### L010: formatos integrais de 2006
+
+PDF textual com mapeamento corrigido e EPUB integral verificado; DOCX bruto/estruturado arquivados, originais preservados. [Escopo, verificação e pendências](VERBO-VIVENTE-FORMATOS.md). Sem capa externa no exemplar, revisão linguística geral ou produção.
+
+### L011: formatos integrais de 2003
+
+PDF textual com autoria corrigida e EPUB integral; DOCX bruto/estruturado e fontes arquivados. [Escopo e pendências](TRANSFIGURACAO-FORMATOS.md). Sem capa externa no exemplar, revisão geral de português ou produção.
+
+### L012: recomposição integral de 2003
+
+PDF com miolo em texto e EPUB integral; DOCX bruto/cotejado e fontes arquivados. [Escopo, paginação e pendências editoriais](FILOSOFIA-ELEMENTAR-FORMATOS.md). A condição de digitalização do inventário anterior refere-se ao original, preservado no histórico. A nova prova não equivale a revisão de português ou homologação. Sem produção.
+
+### L014: recomposição integral de 1985
+
+PDF com miolo em texto e EPUB integral; DOCX bruto/cotejado e fontes arquivados. [Escopo, paginação e pendências editoriais](CHRISTIANOPOLIS-FORMATOS.md). A classificação de digitalização do inventário anterior refere-se ao original, preservado no histórico. A nova prova não equivale a revisão de português ou homologação. Sem produção.
+
+### L016: formatos integrais de 2014
+
+PDF textual com mapeamento corrigido e EPUB integral verificado; DOCX bruto/estruturado arquivados, originais preservados. [Escopo, verificação e pendências](NOVO-SINAL-FORMATOS.md). Sem capa externa no exemplar; erros já impressos exigem revisão editorial. Sem revisão linguística geral ou produção.
+
+### L018: formatos integrais de 2013
+
+PDF textual com mapeamento corrigido e EPUB integral verificado; DOCX bruto/estruturado arquivados, originais preservados. [Escopo, verificação e pendências](NOVO-CADUCEU-FORMATOS.md). Sem capa externa no exemplar; erros já impressos exigem revisão editorial. Sem revisão linguística geral ou produção.
+
+### L019: formatos integrais de 2010
+
+Novo PDF textual recomposto e EPUB integral verificado; DOCX bruto/estruturado arquivados, original e restrições preservados. [Escopo, verificação e pendências](SINAIS-PODEROSOS-FORMATOS.md). Fontes livres substitutas; divergência de ISBN e erros impressos exigem revisão editorial. Sem revisão linguística geral ou produção.
+
+### L020: formatos integrais de 2012
+
+Novo PDF textual recomposto e EPUB integral verificado; DOCX bruto/estruturado arquivados, original e restrições preservados. [Escopo e pendências](SENDA-LIBERTADORA-FORMATOS.md). Fontes livres substitutas; grafias impressas preservadas, revisão humana pendente. Sem produção.
+
+### L021: formatos integrais de 2017
+
+PDF textual com 52 restaurações dirigidas e EPUB integral verificado; DOCX bruto/estruturado arquivados. Originais preservados. [Escopo e pendências](VESTE-DE-LUZ-FORMATOS.md). Revisão editorial das restaurações e das falhas impressas restantes pendente. Sem produção.
+
+### L022: formatos integrais de 2010
+
+Novo PDF textual de 58 folhas e EPUB verificado; DOCX bruto/estruturado arquivados. [Escopo e pendências](FRATERNIDADE-MUNDIAL-FORMATOS.md). Original e restrições preservados. Datas conflitantes e grafias impressas sinalizadas para revisão humana. Sem produção.
+
+### L027: formatos integrais de 2011
+
+PDF de 104 folhas com mapeamento corrigido e EPUB verificado; DOCX bruto/estruturado arquivados. [Escopo e limites](SELO-RENOVACAO-FORMATOS.md). Sem capa externa na fonte; divergências bibliográficas e tipográficas preservadas. Revisão editorial pendente; sem produção.
+
+### L029: recomposição integral de 1985
+
+PDF com miolo em texto e EPUB integral; DOCX bruto/cotejado e fontes arquivados. [Escopo, paginação e pendências editoriais](GNOSIS-UNIVERSAL-FORMATOS.md). A classificação de digitalização do inventário anterior refere-se ao original preservado. A nova prova não equivale a revisão de português ou homologação. Sem produção.
+
+### L030: formatos integrais de 2010
+
+PDF original textual preservado e EPUB integral verificado; extração conciliada em DOCX estruturado, além do bruto histórico. [Escopo, verificação e pendências](GNOSIS-CHINESA-FORMATOS.md). Sem revisão geral de português ou produção.
+
+### L031: formatos integrais de 2014
+
+PDF textual com aparência preservada e EPUB integral verificados. DOCX bruto/estruturado e editáveis arquivados. [Escopo e pendências](TRIPLICE-ALIANCA-FORMATOS.md). Fonte sem capa externa; revisão humana pendente. Semprodução.
+
+### L033: formatos integrais
+
+Quarta edição brasileira, de 2011, comentada por J. van Rijckenborgh. PDF textual original de 162 folhas preservado; EPUB refluível com notas, sumário e glossário navegáveis. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](NUCTEMERON-FORMATOS.md). Revisão humana pendente; sem produção.
+
+### L034: formatos integrais
+
+Segunda edição brasileira, de 2012, de J. van Rijckenborgh. PDF textual original de 90 folhas preservado; EPUB refluível com notas, sumário e glossário navegáveis. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](LUZ-DO-MUNDO-FORMATOS.md). Revisão humana pendente; sem produção.
+
+### L035: formatos integrais
+
+Segunda edição brasileira, de 2007, de J. van Rijckenborgh, corrigida e revisada pela edição holandesa de 1989. PDF textual original de 290 folhas preservado; EPUB refluível com notas, sumário e glossário navegáveis. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](GNOSE-ATUAL-FORMATOS.md). Revisão humana pendente; sem produção.
+
+### L038: formatos integrais
+
+Primeira edição digital, de 2018, de J. van Rijckenborgh, com prefácio de Catharose de Petri. PDF textual de 320 folhas com restaurações dirigidas; EPUB refluível com notas, sumário e glossário navegáveis. O exemplar anterior permanece arquivado. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](PISTIS-SOPHIA-FORMATOS.md). Revisão humana pendente; sem produção.
+
+### L040: formatos integrais
+
+Segunda edição brasileira revisada e corrigida, de 2003, de J. van Rijckenborgh. PDF textual original de 74 folhas preservado; EPUB refluível com oito capítulos, índice e quatro notas navegáveis. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](REMEDIO-UNIVERSAL-FORMATOS.md). Revisão humana pendente; sem produção.
+
+### L046: formatos integrais
+
+Primeira edição eBook, de 2016, do Lectorium Rosicrucianum, Série Renovação 1. PDF textual original de 63 folhas preservado; EPUB integral com navegação e legendas ampliáveis das figuras. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](SETE-RAIOS-FORMATOS.md). Revisão humana pendente; sem produção.
+
+### L047: formatos integrais
+
+Terceira edição, de 2016, de J. van Rijckenborgh. PDF textual de 385 folhas com cinco travessões e autor dos metadados corrigidos, sem mudança visual; EPUB integral com notas, sumário e glossário navegáveis. Original preservado. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](NOVO-HOMEM-FORMATOS.md). Revisão humana pendente; sem produção.
+
+### L049: formatos integrais
+
+Primeira edição digital, de 2017, de J. van Rijckenborgh. PDF textual integral de 100 folhas substitui a amostra anterior de 15 folhas; título/autoria preenchidos nos metadados, sem alterar conteúdo ou aparência. EPUB integral com manifesto, oito capítulos e quatro notas navegáveis. Amostra e original integral preservados. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](CONFESSIO-FORMATOS.md). Revisão humana pendente; sem produção.
+
+### L050: formatos integrais
+
+Primeira edição digital, de 2020, do Lectorium Rosicrucianum, Série Renovação 3. PDF textual original de 83 folhas preservado; EPUB integral com dez capítulos, textos intercalados, apêndice e quinze notas navegáveis. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](BUSCA-CONSCIENCIA-FORMATOS.md). Revisão humana pendente; sem produção.
+
+### L051: formatos integrais
+
+Primeira edição Versão eBook, de 2018, do Lectorium Rosicrucianum, Série Renovação 2. PDF textual original de 65 folhas preservado; EPUB integral com sete capítulos, textos intercalados, apêndice e três notas navegáveis. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](SAUDE-CURA-FORMATOS.md). Revisão humana pendente; sem produção.
+
+### L052: formatos do miolo sem capa
+
+Série Renovação 6, Pentagrama Publicações. Rosto e expediente de 2025; ficha catalográfica de 2024. Autor individual não identificado nos créditos. PDF textual selecionado de 272 folhas preservado; EPUB com prefácio, 35 capítulos, bibliografia e 19 notas. Capa externa não fornecida. A página 232 da fonte tem uma frase interrompida, preservada sem completar por conjectura. DOCX bruto/estruturado e editáveis arquivados; [escopo e pendências](ENTRE-SILENCIO-LUZ-FORMATOS.md). Revisão humana pendente; sem produção.
