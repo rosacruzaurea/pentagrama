@@ -1,5 +1,9 @@
 # Pentagrama Publicações
 
+## Versões de leitura com capas
+
+[Escopo e verificações](docs/EDICOES-LEITURA.md): 35 EPUBs e 46 PDFs conferidos, avisos técnicos fora da leitura pública e capas configuradas onde disponíveis. Capa de Entre o silêncio e a luz pendente. PR/staging, sem merge ou produção. Os marcos abaixo descrevem etapas anteriores.
+
 Site estático de livros, revistas e leituras LOGON.
 
 - Produção: https://pentagrama.org.br/

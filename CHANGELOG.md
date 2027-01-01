@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027.01.01 · Capas e versões de leitura
+
+[Escopo e verificações](docs/EDICOES-LEITURA.md): 35 EPUBs e 46 PDFs conferidos, avisos técnicos fora da leitura pública e capas configuradas onde disponíveis. Capa de Entre o silêncio e a luz pendente. PR/staging, sem merge ou produção. Os marcos abaixo descrevem etapas anteriores.
+
 ## 2026.12.30 · Conferência geral do acervo prioritário
 
 - 35 conjuntos publicados em staging e conferidos; dois prioritários permanecem dependentes de fonte utilizável. [Mapa e limites](docs/ACERVO-PRIORITARIOS-FECHAMENTO.md).

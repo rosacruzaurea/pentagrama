@@ -1,5 +1,9 @@
 # Contexto técnico
 
+## Candidato atual: versões de leitura com capas
+
+[Escopo e verificações](docs/EDICOES-LEITURA.md): 35 EPUBs e 46 PDFs conferidos, avisos técnicos fora da leitura pública e capas configuradas onde disponíveis. Capa de Entre o silêncio e a luz pendente. PR/staging, sem merge ou produção. Os marcos abaixo descrevem etapas anteriores.
+
 ## Estado vigente do lote prioritário
 
 [Conferência geral concluída](docs/ACERVO-PRIORITARIOS-FECHAMENTO.md): 35/37 com PDF textual e EPUB em staging; L007/L069 aguardam fonte utilizável. DOCX/editáveis arquivados. PR #13 permanece aberto, sem merge/produção. As descrições de fases abaixo são históricas quando divergirem deste fechamento. Próxima etapa: revisão editorial humana, não conversão automática de outros livros.
